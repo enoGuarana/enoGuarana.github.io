@@ -112,8 +112,8 @@ window.PROJECTS = [
     tags: ["data", "social"],
     stack: ["Python", "Folium", "Plotly", "Streamlit"],
     role: "Volunteer",
-    pt: "Dashboard geoespacial de resíduos marinhos em Marselha, feito como voluntário para uma ONG e pensado para tablets em campo.",
-    en: "Geospatial dashboard of marine debris in Marseille, built as a volunteer for an NGO and designed for tablets in the field."
+    pt: "Protótipo de dashboard geoespacial de resíduos marinhos em Marselha, feito como voluntário para uma ONG e pensado para tablets em campo. Usa dados de exemplo.",
+    en: "Prototype geospatial dashboard of marine debris in Marseille, built as a volunteer for an NGO and designed for tablets in the field. Uses sample data."
   },
   {
     id: "espigoladors",
@@ -122,8 +122,8 @@ window.PROJECTS = [
     tags: ["data", "social"],
     stack: ["Python", "Pandas", "Streamlit"],
     role: "Volunteer",
-    pt: "Plataforma de análise do impacto de atividades de aproveitamento de excedentes agrícolas, transformando dados brutos em métricas de impacto.",
-    en: "Analytics platform for the impact of agricultural-surplus recovery activities, turning raw data into impact metrics."
+    pt: "Protótipo de plataforma para uma organização que combate o desperdício de alimentos: registro de coletas em tablet e dashboard de impacto. A leitura de planilhas por IA ainda é simulada.",
+    en: "Prototype platform for an organisation fighting food waste: tablet-friendly collection records and an impact dashboard. The AI sheet-scanning step is still mocked."
   },
   {
     id: "imagina",
