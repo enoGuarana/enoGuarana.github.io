@@ -178,31 +178,36 @@ window.PROJECTS = [
     repo: "enoGuarana/MerTerre-Impact-Dashboard",
     demo: "https://merterre-impact-dashboard.streamlit.app/",
     tags: ["data", "social"],
-    stack: ["Python", "Folium", "Plotly", "Streamlit"],
+    stack: ["Python", "Streamlit", "SQLite"],
     role: "Volunteer",
-    pt: "Protótipo de dashboard geoespacial de resíduos marinhos em Marselha, feito como voluntário para uma ONG e pensado para tablets em campo. Usa dados de exemplo.",
-    en: "Prototype geospatial dashboard of marine debris in Marseille, built as a volunteer for an NGO and designed for tablets in the field. Uses sample data."
+    preview: "assets/projects/merterre.png",
+    metric: { pt: "Kg removidos · ações concluídas · kg por hora", en: "Kg removed · completed cleanups · kg per hour" },
+    pt: "Planeje limpezas, registre o peso dos resíduos e acompanhe os pontos no mapa. Dados salvos localmente, com filtros e exportação.",
+    en: "Plan cleanups, record waste weight and explore locations on a map. Local storage, filters and exports."
   },
   {
     id: "espigoladors",
     title: "Espigoladors Barcelona",
     repo: "enoGuarana/Espigoladors_Barcelona",
     tags: ["data", "social"],
-    stack: ["Python", "Pandas", "Streamlit"],
+    stack: ["Python", "Streamlit", "SQLite"],
     role: "Volunteer",
-    pt: "Protótipo de plataforma para uma organização que combate o desperdício de alimentos: registro de coletas em tablet e dashboard de impacto. A leitura de planilhas por IA ainda é simulada.",
-    en: "Prototype platform for an organisation fighting food waste: tablet-friendly collection records and an impact dashboard. The AI sheet-scanning step is still mocked."
+    preview: "assets/projects/espigoladors.png",
+    metric: { pt: "Kg recuperados · taxa de entrega · saldo a conferir", en: "Kg recovered · delivery rate · balance to check" },
+    pt: "Acompanhe o alimento da coleta à entrega. Registre quantidades, confira o saldo e exporte os resultados do período.",
+    en: "Track food from collection to delivery. Record quantities, check the balance and export results for the selected period."
   },
   {
     id: "imagina",
-    title: "Imagina_ai",
-    repo: null,
-    private: true,
+    title: "Imagina · Oficinas criativas",
+    repo: "enoGuarana/Imagina_ai",
     tags: ["ai", "social"],
-    stack: ["Python", "Generative AI"],
+    stack: ["Python", "Streamlit", "SQLite"],
     role: "Volunteer",
-    pt: "IA generativa para interpretar e aprimorar desenhos de crianças atendidas por ONGs. Repositório privado por envolver dados de menores.",
-    en: "Generative AI to interpret and enhance drawings by children supported by NGOs. Private repository because it involves minors' data."
+    preview: "assets/projects/imagina.png",
+    metric: { pt: "Atividades · devoluções · tempo de facilitação", en: "Activities · returned creations · facilitation time" },
+    pt: "Organize oficinas e compare desenhos com os resultados enviados. Acompanhe cada atividade até a devolução. A geração automática por IA ainda não está integrada.",
+    en: "Organize workshops and compare drawings with uploaded results. Track each activity through delivery. Automatic AI generation is not integrated yet."
   },
   {
     id: "poc-tcu",

@@ -538,6 +538,12 @@ a.row-link:hover i { transform: translate(3px, -3px); }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 10px; }
 .tag { font: 0.76rem var(--mono); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; color: var(--blue-700); }
 .dialog-links { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-top: 16px; }
+.project-actions { margin-bottom: 20px; }
+.project-actions .btn { min-height: 44px; white-space: normal; text-align: center; }
+.project-preview { margin: 0 0 18px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface); }
+.project-preview img { display: block; width: 100%; height: auto; }
+.project-preview figcaption { padding: 10px 14px; font-size: .85rem; color: var(--muted); }
+@media (max-width: 480px) { .project-actions .btn { width: 100%; justify-content: center; } }
 
 .visual { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin: 14px 0; font: 0.78rem var(--mono); }
 .visual span { background: var(--bg); border: 1px solid var(--blue-200); border-radius: 6px; padding: 5px 10px; color: var(--blue-700); }

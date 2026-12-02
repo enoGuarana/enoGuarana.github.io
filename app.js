@@ -334,6 +334,21 @@
     const body = $("[data-dialog-body]", dlg);
     body.textContent = "";
     body.append(el("p", "kicker", `${p.role} · ${p.tags.map((t) => ui(t)).join(" / ")}`), el("h3", null, p.title), el("p", "dialog-desc", tr(p)));
+    if (p.preview) {
+      const actions = el("div", "dialog-links project-actions");
+      const repoLink = el("a", "btn solid", lang() === "pt" ? "Abrir projeto no GitHub" : "Open project on GitHub");
+      repoLink.href = "https://github.com/" + p.repo;
+      repoLink.target = "_blank"; repoLink.rel = "noopener noreferrer";
+      const screenLink = el("a", "btn", lang() === "pt" ? "Ampliar tela" : "Enlarge screenshot");
+      screenLink.href = p.preview; screenLink.target = "_blank"; screenLink.rel = "noopener noreferrer";
+      actions.append(repoLink, screenLink); body.append(actions);
+      const figure = el("figure", "project-preview");
+      const img = el("img"); img.src = p.preview;
+      img.alt = (lang() === "pt" ? "Painel de " : "Dashboard for ") + p.title;
+      img.width = 1440; img.height = 1100; img.decoding = "async";
+      figure.append(img, el("figcaption", null, lang() === "pt" ? "Tela real da aplicação · dados fictícios de demonstração" : "Actual application screen · fictional demo data"));
+      body.append(figure);
+    }
     if (p.metric) body.append(el("span", "metric", tr(p.metric)));
     if (p.detail) { const dl = el("dl", "detail"); tr(p.detail).forEach(([k, v]) => { const d = el("div"); d.append(el("dt", null, k), el("dd", null, v)); dl.append(d); }); body.append(dl); }
     if (p.chart) body.append(buildChart(p.chart));
@@ -342,7 +357,7 @@
     const gh = p.repo && live.repos[p.repo];
     if (gh) body.append(el("p", "hint", `★ ${gh.stargazers_count} · ${ui("updated")} ${new Date(gh.pushed_at).toLocaleDateString(lang() === "pt" ? "pt-BR" : "en-US", { month: "short", year: "numeric" })}`));
     const links = el("div", "dialog-links");
-    if (p.repo) { const a = el("a", "btn solid", ui("repo") + " ↗"); a.href = "https://github.com/" + p.repo; a.target = "_blank"; a.rel = "noreferrer"; links.append(a); }
+    if (p.repo && !p.preview) { const a = el("a", "btn solid", ui("repo") + " ↗"); a.href = "https://github.com/" + p.repo; a.target = "_blank"; a.rel = "noreferrer"; links.append(a); }
     if (p.demo) { const a = el("a", "btn", ui("demo") + " ↗"); a.href = p.demo; a.target = "_blank"; a.rel = "noreferrer"; links.append(a); }
     if (p.private) links.append(el("span", "hint", "🔒 " + ui("priv")));
     body.append(links);
