@@ -121,6 +121,8 @@ i { font-style: normal; }
 .hero-in { max-width: var(--max); width: 100%; margin: 0 auto; padding: clamp(36px, 6vw, 72px) var(--pad) 26px; display: grid; gap: clamp(24px, 3.4vw, 40px); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
 .status { display: inline-flex; align-items: center; gap: 9px; font: 500 0.76rem var(--mono); letter-spacing: 0.04em; color: #cfe2ff; background: rgba(12, 28, 54, .7); border: 1px solid var(--line); border-radius: 999px; padding: 6px 13px; backdrop-filter: blur(6px); }
+.status-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.status.eu { color: #fff; border-color: rgba(143, 188, 255, .55); }
 .status i, .live { width: 8px; height: 8px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 0 0 rgba(74, 222, 128, .7); animation: pulse 2s infinite; }
 .live { background: #ff5d5d; display: inline-block; animation-name: pulse-r; }
 @keyframes pulse { 70% { box-shadow: 0 0 0 9px rgba(74, 222, 128, 0); } 100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); } }
