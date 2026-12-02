@@ -636,7 +636,7 @@
     github: () => { out("opening github.com/enoGuarana …"); open("https://github.com/enoGuarana", "_blank", "noopener"); },
     experience: () => XP.forEach((e) => out(`${period(e).split(" · ")[0].padEnd(22)} ${tr(e.role)} @ ${e.short || e.org}`)),
     motto: () => { out("Non attendere il destino. Costruiscilo."); out(I18N[lang()].mottoTr, "dim"); },
-    contact: () => { out("LinkedIn  linkedin.com/in/joaoenomoto"); out("GitHub    github.com/enoGuarana"); },
+    contact: () => { out("Email     contato.joaoenomoto@gmail.com"); out("LinkedIn  linkedin.com/in/joaoenomoto"); out("GitHub    github.com/enoGuarana"); },
     theme: () => { $("[data-theme-toggle]").click(); out("theme: " + document.documentElement.dataset.theme); },
     lang: () => { langToggle.click(); out("lang: " + lang()); },
     clear: () => { termOut.textContent = ""; },
