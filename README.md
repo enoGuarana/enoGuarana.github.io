@@ -10,6 +10,7 @@ Static site: HTML, CSS and vanilla JavaScript, no build step and no framework.
 | `styles.css` | Design tokens (light and dark), layout and components |
 | `data.js` | Projects, experience (timeline), system map and facts: the single source for the cards, index, search, terminal and palette |
 | `app.js` | i18n (PT/EN), project explorer, in-browser TF-IDF retrieval, playground tabs, terminal, command palette |
+| `graph.js` | Connection graph (me → experiences → projects → technologies): force-directed layout in SVG, draggable |
 | `wumpus.js` | Playable Wumpus World with a propositional-logic agent that logs each inference |
 
 ## Run locally

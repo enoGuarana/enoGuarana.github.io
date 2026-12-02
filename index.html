@@ -33,6 +33,7 @@
       <a class="wordmark" href="#top" aria-label="Home"><b>JE</b>João Enomoto</a>
       <nav class="nav-links" data-nav>
         <a href="#work" data-i18n="navWork">Trabalho</a>
+        <a href="#graph" data-i18n="navGraph">Grafo</a>
         <a href="#playground" data-i18n="navPlay">Playground</a>
         <a href="#about" data-i18n="navAbout">Sobre</a>
         <a href="#writing" data-i18n="navWriting">Escrita</a>
@@ -130,6 +131,21 @@
           <input class="search" type="search" data-proj-search aria-label="Search projects" placeholder="Buscar…" />
         </div>
         <div class="index" data-proj-grid></div>
+      </section>
+
+      <section class="section" id="graph">
+        <div class="sec-head">
+          <p class="kicker" data-i18n="graphKicker">Grafo de conexões</p>
+          <h2 data-i18n="graphTitle">Como experiências, projetos e tecnologias se conectam.</h2>
+          <p class="panel-lead" data-i18n="graphLead">Cada nó é uma experiência, um projeto ou uma tecnologia. Arraste os nós, passe o mouse para ver as ligações e clique para abrir.</p>
+        </div>
+        <div class="graph" data-graph>
+          <div class="graph-stage">
+            <div class="chips graph-legend" data-graph-legend></div>
+            <svg data-graph-svg role="group" aria-label="Connection graph"></svg>
+          </div>
+          <aside class="graph-info" data-graph-info aria-live="polite"></aside>
+        </div>
       </section>
 
       <section class="section" id="playground">
@@ -269,5 +285,6 @@
     <script src="data.js"></script>
     <script src="app.js"></script>
     <script src="wumpus.js"></script>
+    <script src="graph.js"></script>
   </body>
 </html>

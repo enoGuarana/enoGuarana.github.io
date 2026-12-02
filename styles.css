@@ -241,6 +241,40 @@ mark { background: var(--blue-100); color: inherit; border-radius: 4px; padding:
 .index-row:hover .ir-main strong { color: var(--accent); }
 .ir-role { text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.68rem; color: var(--blue-700); }
 
+/* ---------- connection graph ---------- */
+.sec-head .panel-lead { margin: 4px 0 0; }
+.graph { display: grid; grid-template-columns: minmax(0, 1fr) 300px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+.graph-stage { position: relative; background-image: radial-gradient(var(--blue-200) 1px, transparent 1px); background-size: 22px 22px; }
+.graph-legend { position: absolute; top: 14px; left: 14px; z-index: 2; }
+.graph svg { display: block; width: 100%; height: auto; aspect-ratio: 960 / 560; touch-action: none; }
+.g-edges line { stroke: var(--blue-400); stroke-opacity: .32; stroke-width: 1; transition: stroke-opacity .2s; }
+.g-edges line.on { stroke: var(--accent); stroke-opacity: 1; stroke-width: 1.8; }
+.g-edges line.off { stroke-opacity: .07; }
+.g-node { cursor: grab; outline: none; transition: opacity .2s; }
+.g-node:active { cursor: grabbing; }
+.g-node circle { stroke: var(--bg); stroke-width: 2; transition: r .2s, stroke .2s; }
+.g-node text { font: 500 12px var(--sans); fill: var(--muted); pointer-events: none; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; }
+.g-me circle { fill: var(--blue-900); }
+.g-me text { font: 700 14px var(--sans); fill: var(--ink); }
+.g-xp circle { fill: var(--blue-700); }
+.g-xp text { font-weight: 600; fill: var(--ink); }
+.g-proj circle { fill: var(--blue-400); }
+.g-tech circle { fill: var(--bg); stroke: var(--blue-400); }
+.g-tech text { font-family: var(--mono); font-size: 11px; }
+.g-node.off { opacity: .16; }
+.g-node.on text { fill: var(--ink); }
+.g-node.sel circle, .g-node:focus-visible circle { stroke: var(--accent); stroke-width: 3.5; }
+.graph-info { border-left: 1px solid var(--line); background: var(--bg); padding: 20px; display: grid; gap: 10px; align-content: start; justify-items: start; }
+.graph-info h4 { font: 600 1.25rem/1.2 var(--sans); letter-spacing: -0.015em; }
+.graph-info .chip { font-size: 0.78rem; padding: 4px 9px; }
+.g-chip-xp { border-color: var(--blue-700); color: var(--blue-700); }
+.g-chip-tech { font-family: var(--mono); }
+.g-leg::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 7px; background: var(--blue-400); vertical-align: middle; }
+.g-leg-xp::before { background: var(--blue-700); }
+.g-leg-tech::before { background: var(--bg); border: 1.5px solid var(--blue-400); }
+.g-leg.active { background: var(--bg); color: var(--ink); border-color: var(--blue-200); }
+.g-leg:not(.active) { opacity: .55; text-decoration: line-through; }
+
 /* ---------- playground ---------- */
 .tabs { display: inline-flex; gap: 4px; background: var(--sunk); border-radius: 12px; padding: 4px; margin-bottom: 20px; max-width: 100%; overflow-x: auto; }
 .tab { background: transparent; border: 0; border-radius: 9px; padding: 9px 18px; font-weight: 600; font-size: 0.9rem; color: var(--muted); cursor: pointer; white-space: nowrap; transition: all .2s; }
@@ -415,9 +449,13 @@ a.row-link:hover i { transform: translate(3px, -3px); }
   .nav-links.open { display: flex; }
   .nav-links a { padding: 12px 4px; font-size: 1.1rem; color: var(--ink); background: transparent !important; }
   .nav-tools { margin-left: auto; }
-  .hero-grid, .pillars, .traits, .w-shell, .about-bio, .stack-body, .writing { grid-template-columns: 1fr; }
+  .hero-grid, .pillars, .traits, .graph, .w-shell, .about-bio, .stack-body, .writing { grid-template-columns: 1fr; }
   .stats { grid-column: 1; grid-row: auto; grid-template-columns: repeat(4, 1fr); }
   .sysmap-stage { aspect-ratio: auto; height: 250px; }
+  .graph-info { border-left: 0; border-top: 1px solid var(--line); }
+  .graph svg { aspect-ratio: 960 / 620; }
+  .g-node text { font-size: 14px; }
+  .g-tech text { font-size: 13px; }
   .traits > div + div { border-left: 0; border-top: 1px solid var(--line); }
   .card, .card.s1, .card.s2, .card.s3, .card.s4 { grid-column: span 12; }
   .index-row { grid-template-columns: 26px minmax(0, 1fr) 30px; gap: 12px; }

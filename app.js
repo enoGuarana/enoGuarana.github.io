@@ -44,6 +44,7 @@
       contactKicker: "Contato", contactTitle: "Vamos construir algo útil.",
       footNote: "Feito à mão em HTML, CSS e JavaScript. Sem framework.", backTop: "Voltar ao topo ↑",
       palHint: "Buscar ou ir para… (Ctrl+K)",
+      navGraph: "Grafo", graphKicker: "Grafo de conexões", graphTitle: "Como experiências, projetos e tecnologias se conectam.", graphLead: "Cada nó é uma experiência, um projeto ou uma tecnologia. Arraste os nós, passe o mouse para ver as ligações e clique para abrir.",
       p3s: "Setor público · ONGs · Startups · Pesquisa", t1t: "Técnico", t1d: "Pipeline RAG soberano, mensageria com Kafka e ETL para um datalake nacional no Ministério dos Transportes.", t2t: "Comunicativo", t2d: "Palestras, minicursos e artigos; guias técnicos e treinamento institucional para adoção segura de IA no CIIA.", t3t: "Gestor", t3d: "Vice-presidente da UnDTECH, coordenando mais de 10 desenvolvedores com Scrum; tech lead de uma equipe de estudantes na Liia.", mottoTag: "lema", mottoTr: "Não espere o destino. Construa-o.", mottoWait: "✗ timeout: nada acontece", mottoOk: "✓ costruito",
       heroProjects: "Ver projetos", buildKicker: "O que eu faço", buildTitle: "Sistemas que conectam IA, dados e produto.", p1t: "IA aplicada", p1d: "RAG, agentes e aplicações com LLM, com avaliação, rastreabilidade e governança desde o desenho.", p2t: "Backend & Dados", p2d: "ETL, análise e modelos de ML: de benchmarks reproduzíveis a dashboards que apoiam decisões.", p3t: "Sistemas de IA confiáveis", p3d: "Trabalho junto de quem usa: entendo o problema no contexto real e levo a solução do protótipo à produção.", xpHint: "Clique em uma experiência para ver os detalhes. Barras sobrepostas são atividades simultâneas."
     },
@@ -74,6 +75,7 @@
       contactKicker: "Contact", contactTitle: "Let's build something useful.",
       footNote: "Hand-built with HTML, CSS and JavaScript. No framework.", backTop: "Back to top ↑",
       palHint: "Search or jump to… (Ctrl+K)",
+      navGraph: "Graph", graphKicker: "Connection graph", graphTitle: "How experiences, projects and technologies connect.", graphLead: "Each node is an experience, a project or a technology. Drag the nodes, hover to see the links and click to open.",
       p3s: "Public sector · NGOs · Startups · Research", t1t: "Technical", t1d: "Sovereign RAG pipeline, Kafka messaging and ETL for a national datalake at the Ministry of Transport.", t2t: "Communicator", t2d: "Talks, mini-courses and articles; technical guides and institutional training for safe AI adoption at CIIA.", t3t: "Leader", t3d: "Vice President of UnDTECH, coordinating 10+ developers with Scrum; tech lead of a student team at Liia.", mottoTag: "motto", mottoTr: "Don't wait for destiny. Build it.", mottoWait: "✗ timeout: nothing happens", mottoOk: "✓ costruito",
       heroProjects: "View projects", buildKicker: "What I do", buildTitle: "Systems that connect AI, data and product.", p1t: "Applied AI", p1d: "RAG, agents and LLM applications, with evaluation, traceability and governance built in from the design.", p2t: "Backend & Data", p2d: "ETL, analysis and ML models: from reproducible benchmarks to dashboards that support decisions.", p3t: "Reliable AI systems", p3d: "I work next to the people who use the system: I learn the problem in its real context and take the solution from prototype to production.", xpHint: "Click an experience to see the details. Overlapping bars are simultaneous activities."
     }
@@ -140,7 +142,7 @@
     ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); revealIO.unobserve(e.target); } }), { threshold: 0.1 })
     : null;
   function reveal(root = document) {
-    $$(".sec-head, .card, .index-row, .panel-lead, .pillars article, .traits > div, .about > *, .xp, .stack, .writing > *, .contact > *", root).forEach((n, i) => {
+    $$(".sec-head, .card, .index-row, .panel-lead, .pillars article, .traits > div, .graph, .about > *, .xp, .stack, .writing > *, .contact > *", root).forEach((n, i) => {
       if (n.classList.contains("reveal")) return;
       n.classList.add("reveal");
       n.style.transitionDelay = Math.min(i % 6, 5) * 50 + "ms";
@@ -621,7 +623,7 @@
   let palItems = [], palSel = 0;
   const jump = (h) => () => { location.hash = h; route(); };
   const buildPalette = () => [
-    ...[["#top", "Home"], ["#ask", "Ask my portfolio"], ["#systems", "What I build"], ["#work", "Selected work"], ["#projects", "Full project index"], ["#wumpus", "Play Wumpus World"], ["#rag", "RAG pipeline"], ["#terminal", "Terminal"], ["#about", "About"], ["#writing", "Writing & talks"], ["#contact", "Contact"]]
+    ...[["#top", "Home"], ["#ask", "Ask my portfolio"], ["#systems", "What I build"], ["#work", "Selected work"], ["#projects", "Full project index"], ["#graph", "Connection graph"], ["#wumpus", "Play Wumpus World"], ["#rag", "RAG pipeline"], ["#terminal", "Terminal"], ["#about", "About"], ["#writing", "Writing & talks"], ["#contact", "Contact"]]
       .map(([h, l]) => ({ group: "Go to", label: l, run: jump(h) })),
     ...PROJECTS.map((p) => ({ group: "Project", label: p.title, hint: p.stack.join(" "), run: () => openProject(p.id) })),
     { group: "Action", label: "Toggle theme", run: () => $("[data-theme-toggle]").click() },
@@ -692,6 +694,11 @@
     if (h === "ask") { $("#ask-q")?.focus(); }
   }
   addEventListener("hashchange", route);
+
+  window.__portfolio = {
+    openProject, searchProjects,
+    selectXp: (id) => { xpSel = id; xpKind = "all"; paintXp(); $(".xp")?.scrollIntoView(); }
+  };
 
   /* ---------- boot ---------- */
   function refresh() {
