@@ -44,6 +44,7 @@
       contactKicker: "Contato", contactTitle: "Vamos construir algo útil.",
       footNote: "Feito à mão em HTML, CSS e JavaScript. Sem framework.", backTop: "Voltar ao topo ↑",
       palHint: "Buscar ou ir para… (Ctrl+K)",
+      talkClip: "▶ Ver o trecho (56 s)", talkFull: "▶ Episódio completo", talkNote: "O vídeo só é carregado do LinkedIn ou do YouTube quando você clica.", talkTitle: "Como construir IA que entrega impacto real para as organizações?", talkDesc: "Participei do CIIA Talk ao lado do coordenador do CIIA, Ricardo Barros Sampaio, e do convidado Marlus Jungton, CEO da Ai4Sellers. Falamos da distância entre adotar ferramentas de IA e transformar de fato processos, pessoas e resultados.", ideasKicker: "Ideias que defendi, e como elas aparecem no que eu construo", ideasNote: "Ideias resumidas a partir do trecho publicado; não são citações literais.",
       navGraph: "Grafo", graphKicker: "Grafo de conexões", graphTitle: "Como experiências, projetos e tecnologias se conectam.", graphLead: "Cada nó é uma experiência, um projeto ou uma tecnologia. Arraste os nós, passe o mouse para ver as ligações e clique para abrir.",
       p3s: "Setor público · ONGs · Startups · Pesquisa", t1t: "Técnico", t1d: "Pipeline RAG soberano, mensageria com Kafka e ETL para um datalake nacional no Ministério dos Transportes.", t2t: "Comunicativo", t2d: "Palestras, minicursos e artigos; guias técnicos e treinamento institucional para adoção segura de IA no CIIA.", t3t: "Gestor", t3d: "Vice-presidente da UnDTECH, coordenando mais de 10 desenvolvedores com Scrum; tech lead de uma equipe de estudantes na Liia.", mottoTag: "lema", mottoTr: "Não espere o destino. Construa-o.", mottoWait: "✗ timeout: nada acontece", mottoOk: "✓ costruito",
       heroProjects: "Ver projetos", buildKicker: "O que eu faço", buildTitle: "Sistemas que conectam IA, dados e produto.", p1t: "IA aplicada", p1d: "RAG, agentes e aplicações com LLM, com avaliação, rastreabilidade e governança desde o desenho.", p2t: "Backend & Dados", p2d: "ETL, análise e modelos de ML: de benchmarks reproduzíveis a dashboards que apoiam decisões.", p3t: "Sistemas de IA confiáveis", p3d: "Trabalho junto de quem usa: entendo o problema no contexto real e levo a solução do protótipo à produção.", xpHint: "Clique em uma experiência para ver os detalhes. Barras sobrepostas são atividades simultâneas."
@@ -75,6 +76,7 @@
       contactKicker: "Contact", contactTitle: "Let's build something useful.",
       footNote: "Hand-built with HTML, CSS and JavaScript. No framework.", backTop: "Back to top ↑",
       palHint: "Search or jump to… (Ctrl+K)",
+      talkClip: "▶ Watch the clip (56 s)", talkFull: "▶ Full episode", talkNote: "The video is only loaded from LinkedIn or YouTube when you click.", talkTitle: "How do we build AI that delivers real impact for organizations?", talkDesc: "I took part in CIIA Talk alongside CIIA coordinator Ricardo Barros Sampaio and guest Marlus Jungton, CEO of Ai4Sellers. We discussed the gap between adopting AI tools and actually transforming processes, people and outcomes. The conversation is in Portuguese.", ideasKicker: "Ideas I argued for, and where they show up in what I build", ideasNote: "Ideas summarised from the published clip; they are not verbatim quotes.",
       navGraph: "Graph", graphKicker: "Connection graph", graphTitle: "How experiences, projects and technologies connect.", graphLead: "Each node is an experience, a project or a technology. Drag the nodes, hover to see the links and click to open.",
       p3s: "Public sector · NGOs · Startups · Research", t1t: "Technical", t1d: "Sovereign RAG pipeline, Kafka messaging and ETL for a national datalake at the Ministry of Transport.", t2t: "Communicator", t2d: "Talks, mini-courses and articles; technical guides and institutional training for safe AI adoption at CIIA.", t3t: "Leader", t3d: "Vice President of UnDTECH, coordinating 10+ developers with Scrum; tech lead of a student team at Liia.", mottoTag: "motto", mottoTr: "Don't wait for destiny. Build it.", mottoWait: "✗ timeout: nothing happens", mottoOk: "✓ costruito",
       heroProjects: "View projects", buildKicker: "What I do", buildTitle: "Systems that connect AI, data and product.", p1t: "Applied AI", p1d: "RAG, agents and LLM applications, with evaluation, traceability and governance built in from the design.", p2t: "Backend & Data", p2d: "ETL, analysis and ML models: from reproducible benchmarks to dashboards that support decisions.", p3t: "Reliable AI systems", p3d: "I work next to the people who use the system: I learn the problem in its real context and take the solution from prototype to production.", xpHint: "Click an experience to see the details. Overlapping bars are simultaneous activities."
@@ -142,7 +144,7 @@
     ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); revealIO.unobserve(e.target); } }), { threshold: 0.1 })
     : null;
   function reveal(root = document) {
-    $$(".sec-head, .card, .index-row, .panel-lead, .pillars article, .traits > div, .graph, .about > *, .xp, .stack, .writing > *, .contact > *", root).forEach((n, i) => {
+    $$(".sec-head, .card, .index-row, .panel-lead, .pillars article, .traits > div, .graph, .talk, .about > *, .xp, .stack, .writing > *, .contact > *", root).forEach((n, i) => {
       if (n.classList.contains("reveal")) return;
       n.classList.add("reveal");
       n.style.transitionDelay = Math.min(i % 6, 5) * 50 + "ms";
@@ -623,7 +625,7 @@
   let palItems = [], palSel = 0;
   const jump = (h) => () => { location.hash = h; route(); };
   const buildPalette = () => [
-    ...[["#top", "Home"], ["#ask", "Ask my portfolio"], ["#systems", "What I build"], ["#work", "Selected work"], ["#projects", "Full project index"], ["#graph", "Connection graph"], ["#wumpus", "Play Wumpus World"], ["#rag", "RAG pipeline"], ["#terminal", "Terminal"], ["#about", "About"], ["#writing", "Writing & talks"], ["#contact", "Contact"]]
+    ...[["#top", "Home"], ["#ask", "Ask my portfolio"], ["#systems", "What I build"], ["#work", "Selected work"], ["#projects", "Full project index"], ["#graph", "Connection graph"], ["#wumpus", "Play Wumpus World"], ["#rag", "RAG pipeline"], ["#terminal", "Terminal"], ["#about", "About"], ["#ciia-talk", "CIIA Talk"], ["#writing", "Writing & talks"], ["#contact", "Contact"]]
       .map(([h, l]) => ({ group: "Go to", label: l, run: jump(h) })),
     ...PROJECTS.map((p) => ({ group: "Project", label: p.title, hint: p.stack.join(" "), run: () => openProject(p.id) })),
     { group: "Action", label: "Toggle theme", run: () => $("[data-theme-toggle]").click() },
@@ -662,6 +664,27 @@
   palIn?.addEventListener("input", () => { palSel = 0; renderPalette(); });
   pal?.addEventListener("click", (e) => { if (e.target === pal) closePalette(); });
   $$("[data-palette-open]").forEach((b) => b.addEventListener("click", openPalette));
+
+  /* ---------- CIIA Talk: ideas + click-to-load video ---------- */
+  const ideasEl = $("[data-ideas]");
+  function paintIdeas() {
+    if (!ideasEl) return;
+    ideasEl.textContent = "";
+    (window.IDEAS || []).forEach((it, i) => {
+      const c = el("div", "idea"), [title, text] = it[lang()];
+      const tech = el("div", "idea-tech"); it.tech.forEach((t) => tech.append(el("span", "tag", t)));
+      const rel = el("div", "chips");
+      it.projects.map((id) => PROJECTS.find((p) => p.id === id)).filter(Boolean).forEach((p) => { const b = el("button", "chip", p.title + " →"); b.type = "button"; b.addEventListener("click", () => openProject(p.id)); rel.append(b); });
+      c.append(el("span", "idea-n", String(i + 1).padStart(2, "0")), el("h4", null, title), el("p", null, text), tech, rel);
+      ideasEl.append(c);
+    });
+  }
+  const EMBEDS = { clip: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7522355154092810241", full: "https://www.youtube-nocookie.com/embed/Ge8bnZswxsk?autoplay=1" };
+  $$("[data-embed]").forEach((b) => b.addEventListener("click", () => {
+    const slot = $("[data-embed-slot]"), f = document.createElement("iframe");
+    f.src = EMBEDS[b.dataset.embed]; f.title = "CIIA Talk"; f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true; f.loading = "lazy";
+    slot.textContent = ""; slot.classList.add("loaded", "is-" + b.dataset.embed); slot.append(f);
+  }));
 
   /* ---------- motto: decode effect ---------- */
   const mottoEl = $("[data-motto]");
@@ -702,7 +725,7 @@
 
   /* ---------- boot ---------- */
   function refresh() {
-    renderFeatured(); renderFilters(); renderIndex(); paintRag(); paintTimeline(); paintTech(); paintSystem();
+    renderFeatured(); renderFilters(); renderIndex(); paintRag(); paintTimeline(); paintTech(); paintSystem(); paintIdeas();
     if (search) search.placeholder = ui("search");
     if (openId && dlg?.open) openProject(openId);
   }

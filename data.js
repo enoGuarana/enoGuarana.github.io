@@ -249,8 +249,8 @@ window.FACTS = [
     text: "Python, Java, SQL, TypeScript, Go. FastAPI, Flask, Spring Boot. RAG, LangChain, LiteLLM, Ollama, PyTorch, TensorFlow, scikit-learn. PostgreSQL, pgvector, Kafka, ETL, Power BI. Docker, Git, Linux. Habilidades e tecnologias que uso." },
   { title: "Experience", url: "#about",
     text: "Software Engineer at Mirante Tecnologia since 2026. AI Developer at CIIA 2026, AI governance for the Federal District. Data Science Intern at Ministério dos Transportes 2026: sovereign RAG, ETL for RNDT datalake, Kafka EnvIA. Summer Research Intern at INESC-ID Lisbon, MLKD group. Software Developer at Psychomeasure, digital health. Data Tech Lead at Liia, BBSIA semantic search. CNPq undergraduate research scholarship on propositional logic and RAG. Pro bono at Save the Children Barcelona and MerTerre Marseille. Vice President at UnDTECH junior enterprise. Experiência profissional e trajetória. Onde você trabalhou, empresas, carreira, emprego, estágio. Where did you work, jobs, career, employers, companies, internship, trabalhou trabalho." },
-  { title: "Talks and teaching", url: "#writing",
-    text: "Palestra sobre previsão de séries temporais epidemiológicas na Jornada de Ciência de Dados e IA da UnB. Webinar Build Your Own RAG. Minicurso de RAG. Talks, palestras, ensino e escrita sobre IA soberana e governança." },
+  { title: "Talks and teaching", url: "#ciia-talk",
+    text: "CIIA Talk: how to build AI that delivers real impact for organizations, with the CIIA coordinator and the CEO of Ai4Sellers. Ideas: the problem comes before the technology, measuring and trusting AI return, evals, human in the loop, token cost and efficiency. Palestra sobre previsão de séries temporais epidemiológicas na UnB. Webinar Build Your Own RAG. Minicurso de RAG. Talks, palestras, podcast, vídeo, ensino e escrita sobre IA soberana e governança." },
   { title: "Contact", url: "#contact",
     text: "Contact me on LinkedIn linkedin.com/in/joaoenomoto or GitHub github.com/enoGuarana. Contato, falar comigo, email, redes." }
 ];
@@ -265,8 +265,8 @@ window.EXPERIENCE = [
   { id: "ciia", org: "CIIA · Centro Integrado de Inteligência Artificial", short: "CIIA", kind: "work", start: "2026-03", end: "2026-11",
     role: { pt: "Desenvolvedor de Inteligência Artificial", en: "Artificial Intelligence Developer" },
     place: { pt: "Brasília, DF · Remoto · Meio período", en: "Brasília, Brazil · Remote · Part-time" },
-    pts: { pt: ["Modernização da infraestrutura pública digital e da governança de IA do Governo do Distrito Federal.", "Protótipos de IA com PyTorch, TensorFlow e scikit-learn para automatizar serviços públicos.", "Frameworks de governança de IA: requisitos de política pública convertidos em critérios técnicos de conformidade.", "Guias técnicos de implementação e treinamento institucional para adoção segura de IA."],
-           en: ["Modernizing digital public infrastructure and AI governance for the Federal District government.", "AI prototypes with PyTorch, TensorFlow and scikit-learn to automate public services.", "AI governance frameworks: public-policy requirements turned into technical compliance benchmarks.", "Technical implementation guides and institutional training for safe AI adoption."] },
+    pts: { pt: ["Modernização da infraestrutura pública digital e da governança de IA do Governo do Distrito Federal.", "Protótipos de IA com PyTorch, TensorFlow e scikit-learn para automatizar serviços públicos.", "Frameworks de governança de IA: requisitos de política pública convertidos em critérios técnicos de conformidade.", "Guias técnicos de implementação e treinamento institucional para adoção segura de IA.", "Participação no CIIA Talk sobre como construir IA que entrega impacto real para as organizações."],
+           en: ["Modernizing digital public infrastructure and AI governance for the Federal District government.", "AI prototypes with PyTorch, TensorFlow and scikit-learn to automate public services.", "AI governance frameworks: public-policy requirements turned into technical compliance benchmarks.", "Technical implementation guides and institutional training for safe AI adoption.", "Speaker at CIIA Talk on building AI that delivers real impact for organizations."] },
     projects: ["hermes", "discbot"] },
   { id: "mt", org: "Ministério dos Transportes, Portos e Aviação Civil", short: "Ministério dos Transportes", kind: "work", start: "2026-02", end: "2026-09",
     role: { pt: "Estagiário de Ciência de Dados", en: "Data Science Intern" },
@@ -324,4 +324,19 @@ window.SYSTEM = [
   { k: "BACKEND", x: 50, y: 26, filter: "backend", pt: "APIs, lógica de domínio e camadas de integração feitas para manutenção.", en: "APIs, domain logic and integration layers built for maintainability." },
   { k: "AI / RAG", x: 69, y: 66, filter: "ai", pt: "Recuperação, prompts, avaliação e orquestração de modelos em torno de conhecimento real.", en: "Retrieval, prompting, evaluation and model orchestration around real knowledge." },
   { k: "APPLICATION", x: 85, y: 26, filter: "web", pt: "Interfaces que transformam capacidade técnica em software utilizável.", en: "Interfaces that turn technical capability into usable software." }
+];
+
+window.IDEAS = [
+  { pt: ["O problema vem antes da tecnologia.", "Com o hype, a tendência é querer encaixar a IA em qualquer problema. O caminho é o contrário: partir do processo e do dado, e só então escolher o modelo."],
+    en: ["The problem comes before the technology.", "With the hype, the temptation is to fit AI into any problem. It should go the other way: start from the process and the data, then choose the model."],
+    tech: ["ETL", "RAG", "Kafka"], projects: ["sovereign", "envia"] },
+  { pt: ["Fazer funcionar deixou de ser o desafio.", "O difícil agora é medir, explicar e confiar no retorno que está sendo construído, com avaliação contínua e humano no circuito."],
+    en: ["Making it work is no longer the challenge.", "The hard part now is to measure, explain and trust the return being built, with continuous evaluation and a human in the loop."],
+    tech: ["Evals", "Human-in-the-loop", "Auditability"], projects: ["hermes", "sql-python"] },
+  { pt: ["O melhor resultado nem sempre é viável.", "Dá para gerar a melhor resposta possível, mas a que custo? Eficiência, tokens e latência entram na métrica junto com a qualidade."],
+    en: ["The best result is not always viable.", "You can generate the best possible answer, but at what cost? Efficiency, tokens and latency belong in the metric together with quality."],
+    tech: ["Token cost", "Latency", "Benchmarks"], projects: ["pikachu", "wumpus-rag"] },
+  { pt: ["Fazer mais coisas ou fazer melhor?", "A pergunta que fica: a IA está servindo para aumentar o volume ou para melhorar o que já fazemos? A resposta define o que medir."],
+    en: ["Doing more things, or doing them better?", "The open question: is AI being used to increase volume or to improve what we already do? The answer defines what to measure."],
+    tech: ["Outcome metrics", "Governance"], projects: ["mlkd-portal"] }
 ];
