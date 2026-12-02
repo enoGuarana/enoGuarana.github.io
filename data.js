@@ -3,6 +3,8 @@
 window.PROJECTS = [
   {
     id: "wumpus-rag",
+    featured: 1,
+    art: "grid",
     title: "Wumpus RAG Agent",
     repo: "enoGuarana/wumpus-rag-agent",
     tags: ["ai"],
@@ -13,6 +15,8 @@ window.PROJECTS = [
   },
   {
     id: "pikachu",
+    featured: 4,
+    art: "bars",
     title: "Pikachu: Linear Algebra vs CNN",
     repo: "enoGuarana/pikachu-algebra-linear",
     tags: ["ai"],
@@ -35,6 +39,9 @@ window.PROJECTS = [
   },
   {
     id: "sql-python",
+    featured: 3,
+    art: "flow",
+    flow: ["PL/pgSQL", "IR", "Python"],
     title: "SQL → Python Modernization Pipeline",
     repo: "enoGuarana/pipeline-hibrido-modernizacao-sql-python",
     tags: ["ai", "backend"],
@@ -45,16 +52,24 @@ window.PROJECTS = [
   },
   {
     id: "mlkd-portal",
+    featured: 2,
+    art: "network",
     title: "MLKD AI Portal (INESC-ID)",
     repo: "eternaki/ai-portal-inesc",
     tags: ["ai", "backend", "team"],
     stack: ["Next.js", "Payload CMS", "FastAPI", "pgvector", "LiteLLM"],
     role: "Team",
     pt: "Plataforma em 3 serviços para um grupo de pesquisa: site + CMS, serviço de IA (ingestão OpenAlex, resumos, busca híbrida, RAG administrativo) e Postgres com pgvector.",
-    en: "Three-service platform for a research group: site + CMS, AI service (OpenAlex ingest, summaries, hybrid search, admin RAG) and Postgres with pgvector."
+    en: "Three-service platform for a research group: site + CMS, AI service (OpenAlex ingest, summaries, hybrid search, admin RAG) and Postgres with pgvector.",
+    detail: {
+      pt: [["Problema", "Conteúdo científico distribuído, difícil de explorar e de manter editorialmente."], ["Solução", "Portal público, CMS, ingestão OpenAlex, busca semântica e serviço independente de IA."], ["Contribuição", "Backend, APIs, integração de IA, recuperação vetorial, ingestão científica e interface integrada."]],
+      en: [["Problem", "Scientific content is scattered, hard to explore and hard to maintain editorially."], ["Solution", "Public portal, CMS, OpenAlex ingestion, semantic search and an independent AI service."], ["Contribution", "Backend, APIs, AI integration, vector retrieval, scientific ingestion and integrated interface."]]
+    }
   },
   {
     id: "hermes",
+    featured: 5,
+    art: "network",
     title: "Hermes Benchmark (CIIA-DF)",
     repo: "CIIA-DF/benchmark-ciia-hermes",
     tags: ["ai", "team"],
@@ -65,6 +80,8 @@ window.PROJECTS = [
   },
   {
     id: "wellness",
+    featured: 6,
+    art: "layers",
     title: "Corporate Wellness Platform",
     repo: null,
     private: true,
@@ -75,14 +92,57 @@ window.PROJECTS = [
     en: "Web platform for workplace wellness and preventive care with role-based areas (employee, HR, occupational health), WhatsApp integration, optional LLM assistant and CI/CD on Azure. Client project, private repository."
   },
   {
+    id: "sovereign",
+    title: "Sovereign AI for Sensitive Documents",
+    repo: null,
+    tags: ["ai"],
+    stack: ["Local LLM", "RAG", "Ollama", "Governance"],
+    role: "Case study",
+    pt: "Sistema de IA para documentos sensíveis com dependência reduzida de APIs externas e maior controle de dados.",
+    en: "AI system for sensitive documents with reduced dependence on external APIs and greater data control.",
+    detail: {
+      pt: [["Problema", "Aplicar LLMs em ambientes institucionais sem expor dados internos."], ["Solução", "Embeddings locais, banco vetorial, recuperação auditável e inferência controlada."], ["Diferencial", "Sem dependência de API externa; governança e rastreabilidade como requisitos de arquitetura."]],
+      en: [["Problem", "Applying LLMs in institutional environments without exposing internal data."], ["Solution", "Local embeddings, vector database, auditable retrieval and controlled inference."], ["Differentiator", "No external API dependency; governance and traceability as architecture requirements."]]
+    }
+  },
+  {
+    id: "envia",
+    title: "EnvIA: Event-Driven AI Pipeline",
+    repo: null,
+    tags: ["backend", "data"],
+    stack: ["Kafka", "AI services", "Analytics"],
+    role: "Case study",
+    pt: "Arquitetura orientada a eventos para comunicação escalável entre sistemas institucionais, analytics e serviços de IA.",
+    en: "Event-driven architecture for scalable communication between institutional systems, analytics and AI services.",
+    detail: {
+      pt: [["Problema", "Fluxos síncronos acoplados reduzem escala, observabilidade e evolução independente."], ["Solução", "Eventos publicados em tópicos Kafka e consumidos por módulos de IA, API e análise."], ["Impacto", "Serviços desacoplados, processamento assíncrono e melhor base para automação."]],
+      en: [["Problem", "Coupled synchronous flows limit scale, observability and independent evolution."], ["Solution", "Events published to Kafka topics and consumed by AI, API and analytics modules."], ["Impact", "Decoupled services, asynchronous processing and a better foundation for automation."]]
+    }
+  },
+  {
+    id: "neuronarrativa",
+    title: "NeuroNarrativa AI",
+    repo: null,
+    private: true,
+    tags: ["ai", "social"],
+    stack: ["Generative AI", "Python"],
+    role: "Case study",
+    pt: "Solução de IA generativa para transformar desenhos infantis em animações em estilo 3D, aproximando engenharia e impacto social.",
+    en: "Generative AI solution that turns children's drawings into 3D-style animations, bringing engineering and social impact together.",
+    detail: {
+      pt: [["Usuário", "Crianças, educadores e iniciativas de inclusão digital."], ["Solução", "Pipeline criativo com IA generativa, suporte técnico e ferramentas internas."], ["Impacto", "Uso de software para criatividade, aprendizado e acesso a tecnologia."]],
+      en: [["User", "Children, educators and digital-inclusion initiatives."], ["Solution", "Creative pipeline with generative AI, technical support and internal tools."], ["Impact", "Software used for creativity, learning and access to technology."]]
+    }
+  },
+  {
     id: "rag-webinar",
     title: "Build Your Own RAG",
     repo: "enoGuarana/build-your-own-rag-webinar",
     tags: ["ai"],
     stack: ["Python", "TF-IDF", "Jupyter"],
     role: "Author",
-    pt: "Notebook enxuto de RAG (TF-IDF + similaridade de cosseno) criado para um webinar, sem chave de API. A demo \"Pergunte ao portfólio\" abaixo usa a mesma ideia.",
-    en: "Lightweight RAG notebook (TF-IDF + cosine similarity) built for a webinar, no API key needed. The \"Ask my portfolio\" demo below uses the same idea."
+    pt: "Notebook enxuto de RAG (TF-IDF + similaridade de cosseno) criado para um webinar, sem chave de API. A busca no topo deste site usa a mesma ideia.",
+    en: "Lightweight RAG notebook (TF-IDF + cosine similarity) built for a webinar, no API key needed. The search at the top of this site uses the same idea."
   },
   {
     id: "canine",
@@ -182,12 +242,21 @@ window.PROJECTS = [
 window.FACTS = [
   { title: "About", url: "#top",
     text: "João Victor Rikio Enomoto, Software Engineering student in Brasília-DF, Brazil. Focus on AI Engineering, RAG systems, ML pipelines and data-driven applications. Sobre mim: estudante de Engenharia de Software em Brasília, foco em IA aplicada, RAG, pipelines de ML e dados." },
-  { title: "Skills", url: "#stack",
+  { title: "Skills", url: "#about",
     text: "Python, Java, SQL, TypeScript, Go. FastAPI, Flask, Spring Boot. RAG, LangChain, LiteLLM, Ollama, PyTorch, TensorFlow, scikit-learn. PostgreSQL, pgvector, Kafka, ETL, Power BI. Docker, Git, Linux. Habilidades e tecnologias que uso." },
-  { title: "Experience", url: "#experience",
+  { title: "Experience", url: "#about",
     text: "UnDTECH 2024 Java Spring Boot. UnDF 2025 AI research RAG evaluation. Liia 2025 data tech lead ETL dashboards. Ministry of Transport 2026 data science and engineering. CIIA 2026 applied AI, RAG training, embeddings, semantic search. INESC-ID 2026 AI systems research. Experiência profissional e trajetória. Onde você trabalhou, empresas, carreira, emprego. Where did you work, jobs, career, employers, companies, trabalhou trabalho." },
   { title: "Talks and teaching", url: "#writing",
     text: "Palestra sobre previsão de séries temporais epidemiológicas na Jornada de Ciência de Dados e IA da UnB. Webinar Build Your Own RAG. Minicurso de RAG. Talks, palestras, ensino e escrita sobre IA soberana e governança." },
   { title: "Contact", url: "#contact",
     text: "Contact me on LinkedIn linkedin.com/in/joaoenomoto or GitHub github.com/enoGuarana. Contato, falar comigo, email, redes." }
+];
+
+window.EXPERIENCE = [
+  ["2026", "INESC-ID", { pt: "Pesquisa em sistemas de IA · FastAPI, pgvector, descoberta científica", en: "AI systems research · FastAPI, pgvector, scientific discovery" }],
+  ["2026", "CIIA", { pt: "IA aplicada · treinamento em RAG, embeddings, busca semântica", en: "Applied AI · RAG training, embeddings, semantic search" }],
+  ["2026", "Ministério dos Transportes", { pt: "Ciência e engenharia de dados · Python, sistemas de IA, setor público", en: "Data science and engineering · Python, AI systems, public sector" }],
+  ["2025", "Liia", { pt: "Tech lead de dados · ETL, dashboards, fluxos de dados", en: "Data tech lead · ETL, dashboards, data workflows" }],
+  ["2025", "UnDF", { pt: "Pesquisa em IA · RAG, avaliação, pesquisa aplicada", en: "AI research · RAG, evaluation, applied research" }],
+  ["2024", "UnDTECH", { pt: "Tecnologia e entrega · Java, Spring Boot, métodos ágeis", en: "Technology and delivery · Java, Spring Boot, Agile" }]
 ];

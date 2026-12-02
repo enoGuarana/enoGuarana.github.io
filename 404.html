@@ -1,24 +1,22 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>404 | João Enomoto</title>
+    <title>404 — João Enomoto</title>
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
-    <main style="min-height:100vh;display:grid;place-items:center;padding:24px">
-      <div class="terminal" style="width:min(560px,100%)">
-        <div class="terminal-bar"><span></span><span></span><span></span></div>
-        <div class="terminal-body">
-          <p><b>$ cd <span id="p"></span></b></p>
-          <p>404: no such file or directory</p>
-          <p><b>$ cd ~</b></p>
-          <p><a class="button primary" href="/">Back to the portfolio</a></p>
-        </div>
-      </div>
+    <main class="hero" style="min-height:100vh;display:grid;align-content:center">
+      <p class="kicker">404 — <span id="p"></span></p>
+      <h1>This page is <em>not</em> in the index.</h1>
+      <div class="hero-links"><a href="/">Back to the portfolio <i>↗</i></a></div>
     </main>
-    <script>document.getElementById("p").textContent = location.pathname;</script>
+    <script>
+      var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t;
+      document.getElementById("p").textContent = location.pathname;
+    </script>
   </body>
 </html>

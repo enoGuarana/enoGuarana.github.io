@@ -1,253 +1,217 @@
 <!doctype html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR" data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="João Enomoto - Software Engineer focused on Applied AI, backend systems, data infrastructure and reliable AI products." />
-    <meta name="theme-color" content="#080b12" />
-    <meta property="og:title" content="João Enomoto | Applied AI & Data Infrastructure" />
-    <meta property="og:description" content="Portfolio of a software engineer building real AI, backend and data systems." />
+    <meta name="description" content="João Enomoto — AI engineering: RAG systems, agents, data pipelines and backend, built to be reliable, reproducible and measured." />
+    <meta name="theme-color" content="#f3f0e8" />
+    <meta property="og:title" content="João Enomoto — AI systems you can audit" />
+    <meta property="og:description" content="Interactive portfolio: ask it questions, play Wumpus World against a logic agent, explore the projects." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://enoguarana.github.io/" />
     <meta property="og:image" content="https://enoguarana.github.io/assets/og.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href="https://enoguarana.github.io/" />
-    <title>João Enomoto | Applied AI & Data Infrastructure</title>
+    <title>João Enomoto — AI systems you can audit</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <script>
+      (function () {
+        var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
   </head>
   <body>
     <div class="progress" data-progress aria-hidden="true"></div>
     <a class="skip" href="#top">Skip to content</a>
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Home"><span class="brand-mark">JE</span><span>João Enomoto</span></a>
-      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle><span></span><span></span></button>
-      <nav class="site-nav" data-nav>
-        <a href="#projects" data-i18n="navProjects">Projetos</a>
-        <a href="#work" data-i18n="navWork">Cases</a>
-        <a href="#experience" data-i18n="navExperience">Experiência</a>
-        <a href="#stack" data-i18n="navStack">Stack</a>
-        <a href="#wumpus" data-i18n="navPlay">Jogue</a>
-        <a href="#ask" data-i18n="navAsk">Pergunte</a>
+
+    <header class="nav">
+      <a class="wordmark" href="#top" aria-label="Home">João Enomoto<span>.</span></a>
+      <nav class="nav-links" data-nav>
+        <a href="#work" data-i18n="navWork">Trabalho</a>
+        <a href="#playground" data-i18n="navPlay">Playground</a>
+        <a href="#about" data-i18n="navAbout">Sobre</a>
         <a href="#writing" data-i18n="navWriting">Escrita</a>
-        <button class="icon-button kbd" type="button" aria-label="Command palette" data-palette-open>⌘K</button>
-        <button class="icon-button" type="button" aria-label="Toggle theme" data-theme-toggle>◐</button>
-        <button class="lang-toggle" type="button" data-lang-toggle>EN</button>
+        <a href="#contact" data-i18n="navContact">Contato</a>
       </nav>
+      <div class="nav-tools">
+        <button class="tool kbd" type="button" aria-label="Command palette" data-palette-open>⌘K</button>
+        <button class="tool" type="button" data-lang-toggle>EN</button>
+        <button class="tool" type="button" aria-label="Toggle theme" data-theme-toggle>◐</button>
+        <button class="tool nav-toggle" type="button" aria-expanded="false" data-nav-toggle>Menu</button>
+      </div>
     </header>
 
     <main id="top">
       <section class="hero">
-        <canvas class="hero-canvas" data-hero-canvas aria-hidden="true"></canvas>
-        <div class="hero-copy">
-          <img class="avatar" src="assets/avatar.jpg" width="72" height="72" alt="João Enomoto" />
-          <p class="eyebrow" data-i18n="heroKicker">Software Engineer · Applied AI · Data Infrastructure</p>
-          <h1>João Enomoto</h1>
-          <p class="typed-line"><span data-i18n="typedLead">Construo</span> <b data-typed></b><i class="caret" aria-hidden="true"></i></p>
-          <p class="lead" data-i18n="heroLead">Desenvolvo sistemas de IA aplicada, backend e infraestrutura de dados com foco em soluções confiáveis, escaláveis e auditáveis.</p>
-          <div class="hero-actions" aria-label="Primary links">
-            <a class="button primary" href="#projects" data-i18n="heroProjects">Ver projetos</a>
-            <a class="button" href="https://github.com/enoGuarana" target="_blank" rel="noreferrer">GitHub</a>
-            <a class="button" href="https://www.linkedin.com/in/joaoenomoto/" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a class="button" href="cv.html" data-i18n="heroCv">Download CV</a>
+        <p class="kicker" data-i18n="heroKicker">Engenharia de IA · Brasília, Brasil</p>
+        <h1 data-i18n-html="heroTitle">Construo sistemas de IA que dá para <em>auditar</em>.</h1>
+        <p class="lead" data-i18n="heroLead">Sou João Enomoto, estudante de Engenharia de Software. Trabalho com RAG, agentes, pipelines de dados e backend, com foco em sistemas confiáveis, reproduzíveis e medidos.</p>
+
+        <form class="ask" id="ask" data-ask-form>
+          <label class="kicker" for="ask-q" data-i18n="askLabel">Pergunte ao portfólio</label>
+          <div class="ask-bar">
+            <input id="ask-q" name="q" type="text" autocomplete="off" placeholder="Ex.: quais projetos usam RAG?" data-i18n-placeholder="askPlaceholder" />
+            <button type="submit"><span data-i18n="askBtn">Perguntar</span> <i aria-hidden="true">→</i></button>
           </div>
-        </div>
-
-        <div class="system-hero" data-system-hero aria-label="Interactive software architecture diagram">
-          <div class="flow-line"></div>
-          <button class="system-node active" type="button" style="--x: 12%; --y: 18%" data-node="DATA">DATA</button>
-          <button class="system-node" type="button" style="--x: 34%; --y: 34%" data-node="PIPELINES">PIPELINES</button>
-          <button class="system-node" type="button" style="--x: 56%; --y: 49%" data-node="BACKEND">BACKEND</button>
-          <button class="system-node" type="button" style="--x: 77%; --y: 30%" data-node="AI / RAG">AI / RAG</button>
-          <button class="system-node" type="button" style="--x: 63%; --y: 75%" data-node="APPLICATION">APPLICATION</button>
-          <div class="node-readout">
-            <span data-node-title>DATA</span>
-            <p data-node-copy>Structured and unstructured sources prepared for retrieval, analysis and product workflows.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="proof-strip" aria-label="Professional focus">
-        <div><strong>Applied AI</strong><span>RAG, LLM apps, vector search, evaluation</span></div>
-        <div><strong>Backend & Data</strong><span>Python, FastAPI, Java, PostgreSQL, Kafka</span></div>
-        <div><strong>Reliable Systems</strong><span>Governance, auditability, sovereign infrastructure</span></div>
-      </section>
-
-      <section class="stats" aria-label="GitHub numbers">
-        <div class="stat" data-stat="repos"><b>0</b><span data-i18n="statRepos">public repositories</span></div>
-        <div class="stat" data-stat="featured"><b>0</b><span data-i18n="statFeatured">featured projects</span></div>
-        <div class="stat" data-stat="team"><b>0</b><span data-i18n="statTeam">team collaborations</span></div>
-        <div class="stat" data-stat="stars"><b>0</b><span data-i18n="statStars">GitHub stars</span></div>
-      </section>
-
-      <section class="section projects" id="projects">
-        <div class="section-heading"><p class="eyebrow" data-i18n="projKicker">Projects</p><h2 data-i18n="projTitle">Explore everything I have built.</h2><p class="muted" data-i18n="projLead">Filter by topic, search by technology and open any project for details.</p></div>
-        <div class="proj-tools">
-          <div class="chips" data-proj-filters role="group" aria-label="Filters"></div>
-          <input class="search" type="search" data-proj-search aria-label="Search projects" placeholder="Search…" />
-          <span class="muted small" data-proj-count></span>
-        </div>
-        <div class="proj-grid" data-proj-grid></div>
-      </section>
-
-      <section class="section build" id="systems">
-        <div class="section-heading">
-          <p class="eyebrow" data-i18n="buildKicker">What I Build</p>
-          <h2 data-i18n="buildTitle">Sistemas que conectam IA, dados e produto.</h2>
-        </div>
-        <div class="build-grid">
-          <article><span>01</span><h3>Applied AI</h3><p>RAG, LLM applications, vector search, evaluation, local AI systems.</p><div class="mini-tags">LangChain · LiteLLM · Ollama · Embeddings</div></article>
-          <article><span>02</span><h3>Backend & Data</h3><p>APIs, ingestion, ETL pipelines, relational databases and event-driven communication.</p><div class="mini-tags">FastAPI · Spring Boot · Kafka · PostgreSQL</div></article>
-          <article><span>03</span><h3>Reliable AI Systems</h3><p>Secure deployments for contexts where data control, traceability and governance matter.</p><div class="mini-tags">LGPD · Auditability · Docker · Linux</div></article>
-        </div>
-      </section>
-
-      <section class="section" id="work">
-        <div class="section-heading row"><div><p class="eyebrow" data-i18n="workKicker">Selected Work</p><h2 data-i18n="workTitle">Projetos apresentados como decisões de engenharia.</h2></div></div>
-        <div class="case-list">
-          <article class="case-card is-open">
-            <button class="case-summary" type="button" data-case-toggle><span>01</span><strong>AI Research Platform — INESC-ID</strong><small>FastAPI · pgvector · LiteLLM · Next.js</small></button>
-            <div class="case-body">
-              <div class="case-copy">
-                <pNone data-i18n="case1">Plataforma modular para descoberta científica, pesquisa híbrida e assistência baseada em RAG para o grupo MLKD / INESC-ID.</p>
-                <dl><div><dtNone data-i18n="case2">Problema</dt><ddNone data-i18n="case3">Conteúdo científico distribuído, difícil de explorar e manter editorialmente.</dd></div><div><dtNone data-i18n="case4">Solução</dt><ddNone data-i18n="case5">Portal público, CMS, ingestão OpenAlex, busca semântica e serviço independente de IA.</dd></div><div><dtNone data-i18n="case6">Contribuição</dt><ddNone data-i18n="case7">Backend, APIs, integração AI, vector retrieval, ingestão científica e interface integrada.</dd></div></dl>
-              </div>
-              <div class="architecture"><span>OpenAlex</span><span>Ingestion</span><span>PostgreSQL</span><span>pgvector</span><span>Hybrid Search</span><span>LiteLLM</span><span>FastAPI</span><span>Next.js</span></div>
-            </div>
-          </article>
-          <article class="case-card">
-            <button class="case-summary" type="button" data-case-toggle><span>02</span><strong>Sovereign AI for Sensitive Documents</strong><small>Local LLM · RAG · Governance</small></button>
-            <div class="case-body">
-              <div class="case-copy">
-                <pNone data-i18n="case8">Sistema de IA para documentos sensíveis com dependência reduzida de APIs externas e maior controle de dados.</p>
-                <dl><div><dtNone data-i18n="case9">Problema</dt><ddNone data-i18n="case10">Aplicar LLMs em ambientes institucionais sem expor dados internos.</dd></div><div><dtNone data-i18n="case11">Solução</dt><ddNone data-i18n="case12">Embeddings locais, banco vetorial, recuperação auditável e inferência controlada.</dd></div><div><dtNone data-i18n="case13">Diferencial</dt><ddNone data-i18n="case14">No external API dependency, governança e rastreabilidade como requisitos de arquitetura.</dd></div></dl>
-              </div>
-              <div class="comparison"><div><b>Cloud AI</b><span>External inference</span><span>External processing</span><span>Lower control</span></div><div><b>Sovereign AI</b><span>Local inference</span><span>Controlled environment</span><span>Higher auditability</span></div></div>
-            </div>
-          </article>
-          <article class="case-card">
-            <button class="case-summary" type="button" data-case-toggle><span>03</span><strong>EnvIA / Event-Driven AI Pipeline</strong><small>Kafka · AI services · Analytics</small></button>
-            <div class="case-body">
-              <div class="case-copy">
-                <pNone data-i18n="case15">Arquitetura orientada a eventos para comunicação escalável entre sistemas institucionais, analytics e serviços de IA.</p>
-                <dl><div><dtNone data-i18n="case16">Problema</dt><ddNone data-i18n="case17">Fluxos síncronos acoplados reduzem escala, observabilidade e evolução independente.</dd></div><div><dtNone data-i18n="case18">Solução</dt><ddNone data-i18n="case19">Eventos publicados em tópicos Kafka e consumidos por módulos de IA, API e análise.</dd></div><div><dtNone data-i18n="case20">Impacto</dt><ddNone data-i18n="case21">Serviços desacoplados, processamento assíncrono e melhor base para automação.</dd></div></dl>
-              </div>
-              <div class="event-flow" aria-hidden="true"><span>Producer</span><i></i><span>Kafka Topic</span><i></i><span>AI</span><span>Analytics</span><span>API</span></div>
-            </div>
-          </article>
-          <article class="case-card">
-            <button class="case-summary" type="button" data-case-toggle><span>04</span><strong>NeuroNarrativa AI</strong><small>Generative AI · Social Impact</small></button>
-            <div class="case-body">
-              <div class="case-copy">
-                <pNone data-i18n="case22">Solução de IA generativa para transformar desenhos infantis em animações 3D-style, aproximando engenharia e impacto social.</p>
-                <dl><div><dtNone data-i18n="case23">Usuário</dt><ddNone data-i18n="case24">Crianças, educadores e iniciativas de inclusão digital.</dd></div><div><dtNone data-i18n="case25">Solução</dt><ddNone data-i18n="case26">Pipeline criativo com IA generativa, suporte técnico e ferramentas internas.</dd></div><div><dtNone data-i18n="case27">Impacto</dt><ddNone data-i18n="case28">Uso de software para criatividade, aprendizado e acesso a tecnologia.</dd></div></dl>
-              </div>
-              <div class="impact-panel"><strong>AI for Social Impact</strong><p>Engineering knowledge applied to human-centered digital experiences.</p></div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section playground">
-        <div class="section-heading"><p class="eyebrow" data-i18n="ragKicker">Architecture Playground</p><h2 data-i18n="ragTitle">How I think about RAG systems.</h2></div>
-        <div class="playground-shell">
-          <div class="rag-builder" data-rag-builder>
-            <button class="rag-step active" type="button" data-rag="documents">Documents</button>
-            <button class="rag-step" type="button" data-rag="chunking">Chunking</button>
-            <button class="rag-step" type="button" data-rag="embeddings">Embeddings</button>
-            <button class="rag-step" type="button" data-rag="retrieval">Retrieval</button>
-            <button class="rag-step" type="button" data-rag="llm">LLM</button>
-            <button class="rag-step" type="button" data-rag="audit">Audit</button>
-          </div>
-          <aside class="rag-readout"><span data-rag-title>Documents</span><p data-rag-copy>Private files, articles, policies or records define the knowledge boundary before any model is involved.</p></aside>
-        </div>
-      </section>
-
-      <section class="section experience" id="experience">
-        <div class="section-heading"><p class="eyebrow" data-i18n="expKicker">Experience</p><h2 data-i18n="expTitle">Trajetória em software, IA e pesquisa aplicada.</h2></div>
-        <div class="timeline">
-          <article><time>2024</time><h3>UnDTECH</h3><p>Technology & Delivery · Java, Spring Boot, Agile</p></article>
-          <article><time>2025</time><h3>UnDF</h3><p>AI Research · RAG, evaluation, applied research</p></article>
-          <article><time>2025</time><h3>Liia</h3><p>Data Tech Lead · ETL, dashboards, data workflows</p></article>
-          <article><time>2026</time><h3>Ministry of Transport</h3><p>Data Science / Engineering · Python, AI systems, public sector</p></article>
-          <article><time>2026</time><h3>CIIA</h3><p>Applied AI · RAG training, embeddings, semantic search</p></article>
-          <article><time>2026</time><h3>INESC-ID</h3><p>AI Systems Research · FastAPI, pgvector, scientific discovery</p></article>
-        </div>
-      </section>
-
-      <section class="section stack" id="stack">
-        <div class="section-heading"><p class="eyebrow" data-i18n="stackKicker">Technical Toolkit</p><h2 data-i18n="stackTitle">Click a technology to see where it fits.</h2></div>
-        <div class="toolkit"><div class="tech-groups" data-tech-list></div><aside class="tech-readout"><span data-tech-title>RAG</span><p data-tech-copy>Used in: Sovereign AI, MLKD Research Platform, CIIA training.</p><button class="button" type="button" data-tech-projects hidden></button></aside></div>
-      </section>
-
-      <section class="section wumpus" id="wumpus">
-        <div class="section-heading"><p class="eyebrow" data-i18n="wKicker">Playground</p><h2 data-i18n="wTitle">Wumpus World</h2><p class="muted" data-i18n="wLead">Play it.</p></div>
-        <div class="w-shell" data-wumpus>
-          <div class="w-left">
-            <div class="w-board" data-w-board tabindex="0" aria-label="Wumpus World board"></div>
-            <div class="w-controls">
-              <button class="button" type="button" data-w-new data-i18n="wNew">New world</button>
-              <button class="button" type="button" data-w-step data-i18n="wStep">Agent: one step</button>
-              <button class="button primary" type="button" data-w-auto data-i18n="wAuto">Let the agent play</button>
-            </div>
-          </div>
-          <div class="w-right">
-            <p class="w-status" data-w-status></p>
-            <div class="w-log" data-w-log aria-live="polite"></div>
-            <p class="muted small"><b>OK</b> <span data-i18n="wLegOk">proven safe</span> · <b>P?</b> <span data-i18n="wLegP">possible pit</span> · <b>W?</b> <span data-i18n="wLegW">possible Wumpus</span> · <b>!</b> <span data-i18n="wLegSure">certain</span> · 💨 <span data-i18n="wLegB">breeze</span> · 🦨 <span data-i18n="wLegS">stench</span></p>
-            <a class="button" href="https://github.com/enoGuarana/wumpus-rag-agent" target="_blank" rel="noreferrer" data-i18n="wRepo">Research repo: RAG agent vs logic agent →</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="section ask" id="ask">
-        <div class="section-heading"><p class="eyebrow" data-i18n="askKicker">Ask my portfolio</p><h2 data-i18n="askTitle">A real RAG, running in your browser.</h2><p class="muted" data-i18n="askLead">Your question is tokenised and scored against my projects.</p></div>
-        <div class="ask-box">
-          <form data-ask-form class="ask-form">
-            <input name="q" type="text" autocomplete="off" aria-label="Question" placeholder="Ex.: Do you have RAG experience? / Quais projetos usam Docker?" />
-            <button class="button primary" type="submit" data-i18n="askBtn">Ask</button>
-          </form>
-          <div class="chips examples">
+          <div class="chips">
             <button class="chip" type="button" data-ask-example>RAG com FAISS ou pgvector</button>
             <button class="chip" type="button" data-ask-example>projetos de impacto social</button>
             <button class="chip" type="button" data-ask-example>Docker and CI/CD</button>
             <button class="chip" type="button" data-ask-example>onde você trabalhou?</button>
           </div>
-          <div class="ask-out" data-ask-out aria-live="polite"></div>
+          <p class="hint" data-i18n="askHint">Busca TF-IDF + cosseno rodando no seu navegador. Sem LLM, sem servidor.</p>
+        </form>
+        <div class="ask-out" data-ask-out aria-live="polite"></div>
+
+        <div class="hero-links">
+          <a href="https://github.com/enoGuarana" target="_blank" rel="noreferrer">GitHub <i>↗</i></a>
+          <a href="https://www.linkedin.com/in/joaoenomoto/" target="_blank" rel="noreferrer">LinkedIn <i>↗</i></a>
+          <a href="cv.html">CV <i>↗</i></a>
         </div>
       </section>
 
-      <section class="section terminal-section" id="terminal">
-        <div class="section-heading"><p class="eyebrow" data-i18n="termKicker">Terminal</p><h2 data-i18n="termTitle">Prefer the command line?</h2><p class="muted" data-i18n="termHint">Type help.</p></div>
-        <form class="terminal" data-term>
-          <div class="terminal-bar"><span></span><span></span><span></span></div>
-          <div class="terminal-body" data-term-out aria-live="polite"></div>
-          <label class="term-line"><b>$</b><input data-term-in type="text" autocomplete="off" spellcheck="false" aria-label="Terminal command" /></label>
-          <div class="term-shortcuts"><button type="button" data-term-cmd="help">help</button><button type="button" data-term-cmd="projects ai">projects ai</button><button type="button" data-term-cmd="skills">skills</button><button type="button" data-term-cmd="ask rag">ask rag</button></div>
-        </form>
+      <div class="marquee" aria-hidden="true"><div class="marquee-track" data-marquee></div></div>
+
+      <section class="section" id="work">
+        <div class="sec-head">
+          <p class="kicker" data-i18n="workKicker">01 — Trabalho</p>
+          <h2 data-i18n-html="workTitle">Trabalho <em>selecionado</em></h2>
+        </div>
+        <div class="bento" data-featured></div>
+
+        <div class="index-head" id="projects">
+          <h3 data-i18n="indexTitle">Índice completo</h3>
+          <span class="count" data-proj-count></span>
+          <div class="chips" data-proj-filters role="group" aria-label="Filters"></div>
+          <input class="search" type="search" data-proj-search aria-label="Search projects" placeholder="Buscar…" />
+        </div>
+        <div class="index" data-proj-grid></div>
       </section>
 
-      <section class="section writing" id="writing">
-        <div class="section-heading"><p class="eyebrow" data-i18n="writeKicker">Research & Writing</p><h2 data-i18n="writeTitle">Ideias técnicas explicadas com clareza.</h2></div>
-        <div class="writing-grid">
-          <a href="https://pt.linkedin.com/pulse/li%C3%A7%C3%B5es-de-uma-llm-soberana-governo-jo%C3%A3o-victor-rikio-enomoto-suqkf" target="_blank" rel="noreferrer"><span>AI Governance</span><strong>Lições de uma LLM Soberana no Governo</strong></a>
-          <a href="https://www.linkedin.com/pulse/unlocking-creativity-efficiency-generative-ai-deep-dive-enomoto-fb2rf" target="_blank" rel="noreferrer"><span>Generative AI</span><strong>Unlocking Creativity and Efficiency with Generative AI</strong></a>
-          <a href="https://br.linkedin.com/in/joaoenomoto/pt" target="_blank" rel="noreferrer"><span>AI Foundations</span><strong>Pensar como uma Máquina</strong></a>
+      <section class="section" id="playground">
+        <div class="sec-head">
+          <p class="kicker" data-i18n="playKicker">02 — Playground</p>
+          <h2 data-i18n-html="playTitle">Código que <em>roda</em>, não screenshots.</h2>
+        </div>
+        <div class="tabs" role="tablist">
+          <button class="tab active" type="button" role="tab" aria-selected="true" data-tab="wumpus">Wumpus World</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-tab="rag" data-i18n="tabRag">Pipeline RAG</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-tab="terminal">Terminal</button>
+        </div>
+
+        <div class="panel" id="wumpus" data-panel="wumpus">
+          <p class="panel-lead" data-i18n="wLead">O ambiente da minha iniciação científica. Jogue você mesmo ou deixe o agente lógico jogar: ele só entra em casas que consegue provar seguras e mostra cada inferência.</p>
+          <div class="w-shell" data-wumpus>
+            <div class="w-left">
+              <div class="w-board" data-w-board tabindex="0" aria-label="Wumpus World board"></div>
+              <div class="w-controls">
+                <button class="btn" type="button" data-w-new data-i18n="wNew">Novo mundo</button>
+                <button class="btn" type="button" data-w-step data-i18n="wStep">Agente: um passo</button>
+                <button class="btn solid" type="button" data-w-auto data-i18n="wAuto">Deixar o agente jogar</button>
+              </div>
+            </div>
+            <div class="w-right">
+              <p class="w-status" data-w-status></p>
+              <div class="w-log" data-w-log aria-live="polite"></div>
+              <p class="hint"><b>OK</b> <span data-i18n="wLegOk">provada segura</span> · <b>P?</b> <span data-i18n="wLegP">possível poço</span> · <b>W?</b> <span data-i18n="wLegW">possível Wumpus</span> · <b>!</b> <span data-i18n="wLegSure">certeza</span> · 💨 <span data-i18n="wLegB">brisa</span> · 🦨 <span data-i18n="wLegS">fedor</span></p>
+              <a class="link" href="https://github.com/enoGuarana/wumpus-rag-agent" target="_blank" rel="noreferrer"><span data-i18n="wRepo">Repositório da pesquisa: agente RAG vs agente lógico</span> <i>↗</i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" id="rag" data-panel="rag" hidden>
+          <p class="panel-lead" data-i18n="ragLead">Como eu penso um sistema RAG, etapa por etapa. Clique em uma etapa ou deixe a animação percorrer o fluxo.</p>
+          <div class="rag">
+            <div class="rag-steps" data-rag-steps></div>
+            <div class="rag-readout">
+              <span class="kicker" data-rag-n>01</span>
+              <h3 data-rag-title></h3>
+              <p data-rag-copy></p>
+              <button class="btn" type="button" data-rag-play data-i18n="ragPlay">▶ Percorrer o fluxo</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" id="terminal" data-panel="terminal" hidden>
+          <p class="panel-lead" data-i18n="termHint">Digite help. Tab completa, ↑ repete comandos.</p>
+          <form class="terminal" data-term>
+            <div class="terminal-bar"><span></span><span></span><span></span><em>joao@portfolio</em></div>
+            <div class="terminal-body" data-term-out aria-live="polite"></div>
+            <label class="term-line"><b>$</b><input data-term-in type="text" autocomplete="off" spellcheck="false" aria-label="Terminal command" /></label>
+            <div class="term-shortcuts"><button type="button" data-term-cmd="help">help</button><button type="button" data-term-cmd="projects ai">projects ai</button><button type="button" data-term-cmd="skills">skills</button><button type="button" data-term-cmd="ask rag">ask rag</button></div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="sec-head">
+          <p class="kicker" data-i18n="aboutKicker">03 — Sobre</p>
+          <h2 data-i18n-html="aboutTitle">IA aplicada, com <em>rigor</em> de engenharia.</h2>
+        </div>
+        <div class="about">
+          <div class="about-bio">
+            <p data-i18n="aboutP1">Desenvolvo sistemas de IA aplicada, backend e infraestrutura de dados para contextos em que controle de dados, rastreabilidade e governança importam.</p>
+            <p data-i18n="aboutP2">Curso Engenharia de Software na Universidade do Distrito Federal (UnDF) e gosto de transformar protótipos em sistemas documentados, testados e reproduzíveis.</p>
+            <div class="stats">
+              <div data-stat="repos"><b>0</b><span data-i18n="statRepos">repositórios públicos</span></div>
+              <div data-stat="featured"><b>0</b><span data-i18n="statFeatured">projetos no índice</span></div>
+              <div data-stat="team"><b>0</b><span data-i18n="statTeam">colaborações em equipe</span></div>
+              <div data-stat="stars"><b>0</b><span data-i18n="statStars">estrelas no GitHub</span></div>
+            </div>
+          </div>
+          <div class="about-exp">
+            <h3 data-i18n="expTitle">Trajetória</h3>
+            <ol class="timeline" data-timeline></ol>
+          </div>
+        </div>
+        <div class="stack">
+          <div class="stack-head"><h3>Stack</h3><p class="hint" data-i18n="stackHint">Clique em uma tecnologia para ver onde ela entra.</p></div>
+          <div class="stack-body">
+            <div class="tech-groups" data-tech-list></div>
+            <aside class="tech-readout"><span class="kicker" data-tech-title>RAG</span><p data-tech-copy></p><button class="btn" type="button" data-tech-projects hidden></button></aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="writing">
+        <div class="sec-head">
+          <p class="kicker" data-i18n="writeKicker">04 — Escrita & palestras</p>
+          <h2 data-i18n-html="writeTitle">Ideias <em>explicadas</em> com clareza.</h2>
+        </div>
+        <div class="writing">
+          <div>
+            <h3 data-i18n="articles">Artigos</h3>
+            <a class="row-link" href="https://pt.linkedin.com/pulse/li%C3%A7%C3%B5es-de-uma-llm-soberana-governo-jo%C3%A3o-victor-rikio-enomoto-suqkf" target="_blank" rel="noreferrer"><small>AI Governance</small><strong>Lições de uma LLM Soberana no Governo</strong><i>↗</i></a>
+            <a class="row-link" href="https://www.linkedin.com/pulse/unlocking-creativity-efficiency-generative-ai-deep-dive-enomoto-fb2rf" target="_blank" rel="noreferrer"><small>Generative AI</small><strong>Unlocking Creativity and Efficiency with Generative AI</strong><i>↗</i></a>
+            <a class="row-link" href="https://br.linkedin.com/in/joaoenomoto/pt" target="_blank" rel="noreferrer"><small>AI Foundations</small><strong>Pensar como uma Máquina</strong><i>↗</i></a>
+          </div>
+          <div>
+            <h3 data-i18n="talks">Palestras e ensino</h3>
+            <div class="row-link static"><small>UnB</small><strong data-i18n="talk1">Previsão de Séries Temporais Epidemiológicas na Prática</strong></div>
+            <a class="row-link" href="https://github.com/enoGuarana/build-your-own-rag-webinar" target="_blank" rel="noreferrer"><small>Webinar</small><strong>Build Your Own RAG</strong><i>↗</i></a>
+            <div class="row-link static"><small data-i18n="talk3k">Minicurso</small><strong data-i18n="talk3">RAG na prática</strong></div>
+          </div>
         </div>
       </section>
 
       <section class="contact" id="contact">
-        <p class="eyebrow" data-i18n="contactKicker">Contact</p>
-        <h2 data-i18n="contactTitle">Let's build something useful.</h2>
+        <p class="kicker" data-i18n="contactKicker">05 — Contato</p>
+        <h2 data-i18n-html="contactTitle">Vamos construir algo <em>útil</em>.</h2>
         <div class="contact-links">
-          <a href="https://www.linkedin.com/in/joaoenomoto/" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="https://github.com/enoGuarana" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="cv.html">CV</a>
+          <a href="https://www.linkedin.com/in/joaoenomoto/" target="_blank" rel="noreferrer">LinkedIn <i>↗</i></a>
+          <a href="https://github.com/enoGuarana" target="_blank" rel="noreferrer">GitHub <i>↗</i></a>
+          <a href="cv.html">CV <i>↗</i></a>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer"><span>© <span data-year></span> João Victor Rikio Enomoto</span><a href="#top" data-i18n="backTop">Back to top</a></footer>
+    <footer class="footer"><span>© <span data-year></span> João Victor Rikio Enomoto</span><span class="hint" data-i18n="footNote">Feito à mão em HTML, CSS e JavaScript. Sem framework.</span><a href="#top" data-i18n="backTop">Voltar ao topo ↑</a></footer>
+
     <dialog class="proj-dialog" data-proj-dialog aria-label="Project details">
       <button class="dialog-close" type="button" data-dialog-close>Close</button>
       <div data-dialog-body></div>
@@ -257,14 +221,12 @@
       <div class="palette-box" role="dialog" aria-label="Command palette">
         <input data-palette-input type="text" autocomplete="off" spellcheck="false" aria-label="Search commands" placeholder="Search or jump to…" data-i18n-placeholder="palHint" />
         <ul data-palette-list role="listbox"></ul>
-        <p class="muted small">↑↓ · Enter · Esc</p>
+        <p class="hint">↑↓ · Enter · Esc</p>
       </div>
     </div>
 
     <script src="data.js"></script>
-    <script src="script.js"></script>
-    <script src="interactive.js"></script>
-    <script src="fx.js"></script>
+    <script src="app.js"></script>
     <script src="wumpus.js"></script>
   </body>
 </html>
