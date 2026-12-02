@@ -840,22 +840,35 @@
     }
   }
 
-  /* ---------- motto in the header: decode on load and on hover ---------- */
+  /* ---------- motto in the header: decodes on load, scrambles under the cursor ---------- */
   const navMotto = $("[data-nav-motto]");
-  if (navMotto && !reduceMotion) {
-    const target = navMotto.textContent, GL = "01<>/{}[]#$%&*+=_"; let busy = false;
-    const run = () => {
-      if (busy) return; busy = true;
-      const t0 = performance.now(), dur = 1500;
-      const step = (t) => {
-        const p = Math.min(1, (t - t0) / dur), done = Math.floor(p * target.length);
-        navMotto.textContent = target.split("").map((ch, i) => (i < done || ch === " " ? ch : GL[Math.floor(Math.random() * GL.length)])).join("");
-        if (p < 1) requestAnimationFrame(step); else { navMotto.textContent = target; busy = false; }
+  if (navMotto) {
+    const GL = "01<>/{}[]#$%&*+=_", chars = [];
+    $$("[data-line]", navMotto).forEach((line) => {
+      const text = line.textContent; line.textContent = "";
+      text.split("").forEach((ch) => { const c = el("i", "nm", ch === " " ? " " : ch); line.append(c); if (ch !== " ") chars.push({ el: c, ch, until: 0, hot: false }); });
+    });
+    if (!reduceMotion) {
+      const rg = () => GL[Math.floor(Math.random() * GL.length)];
+      let raf = null, lastFlip = 0;
+      const loop = (t) => {
+        let active = false; const flip = t - lastFlip > 50; if (flip) lastFlip = t;
+        chars.forEach((c) => {
+          if (c.until > t) { active = true; if (flip) c.el.textContent = rg(); }
+          else if (c.hot) { c.hot = false; c.el.textContent = c.ch; c.el.classList.remove("hot"); }
+        });
+        raf = active ? requestAnimationFrame(loop) : null;
       };
-      requestAnimationFrame(step);
-    };
-    setTimeout(run, 400);
-    navMotto.closest("a").addEventListener("pointerenter", run);
+      const heat = (c, ms) => { c.until = performance.now() + ms; if (!c.hot) { c.hot = true; c.el.classList.add("hot"); } if (!raf) raf = requestAnimationFrame(loop); };
+      const decode = () => chars.forEach((c, i) => heat(c, 300 + i * 38));
+      setTimeout(decode, 350);
+      const link = navMotto.closest("a");
+      link.addEventListener("pointerenter", decode);
+      link.addEventListener("pointermove", (e) => {
+        chars.forEach((c) => { const r = c.el.getBoundingClientRect(); if (Math.hypot(r.left + r.width / 2 - e.clientX, r.top + r.height / 2 - e.clientY) < 34) heat(c, 260 + Math.random() * 240); });
+      }, { passive: true });
+      link.addEventListener("click", decode);
+    }
   }
 
   /* ---------- videos (click to load) ---------- */
