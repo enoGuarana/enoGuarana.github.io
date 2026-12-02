@@ -44,12 +44,13 @@
       contactKicker: "Contato", contactTitle: "Vamos construir algo útil.",
       footNote: "Feito à mão em HTML, CSS e JavaScript. Sem framework.", backTop: "Voltar ao topo ↑",
       palHint: "Buscar ou ir para… (Ctrl+K)",
+      videosTitle: "Vídeos no canal do CIIA",
       navRecs: "Recomendações", recKicker: "Recomendações", recTitle: "O que dizem quem trabalhou comigo.", letterK: "Carta de recomendação · INESC, Lisboa · 31 ago 2026", letterRole: "Professor Catedrático do Instituto Superior Técnico · Investigador Sénior do INESC · Líder do Grupo MLKD", letterCtx: "Sobre o estágio de julho de 2026 no grupo MLKD: reformulação e implementação de funcionalidades do site do grupo, da compreensão das necessidades dos investigadores à solução técnica.", recAll: "Ver todas no LinkedIn",
-      launchK: "Experimente agora", go1: "Jogar contra um agente lógico", go2: "Explorar o grafo de conexões", go3: "Percorrer a linha do tempo", go4: "Abrir a paleta de comandos", hvLabel: "minha participação", hvIdeas: "Ideias que defendi →",
+      launchK: "Experimente agora", go1: "Jogar contra um agente lógico", go2: "Explorar o grafo", go3: "Linha do tempo", go4: "Paleta ⌘K", hvLabel: "trecho da minha participação", hvIdeas: "Ideias que defendi →",
       talkClip: "▶ Ver o trecho (56 s)", talkFull: "▶ Episódio completo", talkNote: "O vídeo só é carregado do LinkedIn ou do YouTube quando você clica.", talkTitle: "Como construir IA que entrega impacto real para as organizações?", talkDesc: "Participei do CIIA Talk ao lado do coordenador do CIIA, Ricardo Barros Sampaio, e do convidado Marlus Jungton, CEO da Ai4Sellers. Falamos da distância entre adotar ferramentas de IA e transformar de fato processos, pessoas e resultados.", ideasKicker: "Ideias que defendi, e como elas aparecem no que eu construo", ideasNote: "Ideias resumidas a partir do trecho publicado; não são citações literais.",
       navGraph: "Grafo", graphKicker: "Grafo de conexões", graphTitle: "Como experiências, projetos e tecnologias se conectam.", graphLead: "Cada nó é uma experiência, um projeto ou uma tecnologia. Arraste os nós, passe o mouse para ver as ligações e clique para abrir.",
       p3s: "Setor público · ONGs · Startups · Pesquisa", t1t: "Técnico", t1d: "Pipeline RAG soberano, mensageria com Kafka e ETL para um datalake nacional no Ministério dos Transportes.", t2t: "Comunicativo", t2d: "Palestras, minicursos e artigos; guias técnicos e treinamento institucional para adoção segura de IA no CIIA.", t3t: "Gestor", t3d: "Vice-presidente da UnDTECH, coordenando mais de 10 desenvolvedores com Scrum; tech lead de uma equipe de estudantes na Liia.", mottoTag: "lema", mottoTr: "Não espere o destino. Construa-o.", mottoWait: "✗ timeout: nada acontece", mottoOk: "✓ costruito",
-      heroProjects: "Ver projetos", buildKicker: "O que eu faço", buildTitle: "Sistemas que conectam IA, dados e produto.", p1t: "IA aplicada", p1d: "RAG, agentes e aplicações com LLM, com avaliação, rastreabilidade e governança desde o desenho.", p2t: "Backend & Dados", p2d: "ETL, análise e modelos de ML: de benchmarks reproduzíveis a dashboards que apoiam decisões.", p3t: "Sistemas de IA confiáveis", p3d: "Trabalho junto de quem usa: entendo o problema no contexto real e levo a solução do protótipo à produção.", xpHint: "Clique em uma experiência para ver os detalhes. Barras sobrepostas são atividades simultâneas."
+      heroProjects: "Ver projetos", buildKicker: "O que eu faço", buildTitle: "Sistemas que conectam IA, dados e produto.", p1t: "IA aplicada", p1d: "RAG, agentes e aplicações com LLM, com avaliação, rastreabilidade e governança desde o desenho.", p2t: "Backend & Dados", p2d: "ETL, análise e modelos de ML: de benchmarks reproduzíveis a dashboards que apoiam decisões.", p3t: "Sistemas de IA confiáveis", p3d: "Trabalho junto de quem usa: entendo o problema no contexto real e levo a solução do protótipo à produção.", xpHint: "Passe o mouse para ver o que acontecia em cada mês. Clique em uma experiência para abrir os detalhes."
     },
     en: {
       navWork: "Work", navPlay: "Playground", navAbout: "About", navWriting: "Writing", navContact: "Contact",
@@ -78,12 +79,13 @@
       contactKicker: "Contact", contactTitle: "Let's build something useful.",
       footNote: "Hand-built with HTML, CSS and JavaScript. No framework.", backTop: "Back to top ↑",
       palHint: "Search or jump to… (Ctrl+K)",
+      videosTitle: "Videos on the CIIA channel",
       navRecs: "References", recKicker: "Recommendations", recTitle: "What people I worked with say.", letterK: "Recommendation letter · INESC, Lisbon · 31 Aug 2026", letterRole: "Full Professor at Instituto Superior Técnico · Senior Researcher at INESC · Leader of the MLKD Group", letterCtx: "About the July 2026 internship with the MLKD group: redesign and implementation of features for the group's website, from understanding the researchers' needs to the technical solution. Original in Portuguese.", recAll: "See all on LinkedIn",
-      launchK: "Try it now", go1: "Play against a logic agent", go2: "Explore the connection graph", go3: "Walk through the timeline", go4: "Open the command palette", hvLabel: "my participation", hvIdeas: "Ideas I argued for →",
+      launchK: "Try it now", go1: "Play against a logic agent", go2: "Explore the graph", go3: "Timeline", go4: "Palette ⌘K", hvLabel: "clip of my participation", hvIdeas: "Ideas I argued for →",
       talkClip: "▶ Watch the clip (56 s)", talkFull: "▶ Full episode", talkNote: "The video is only loaded from LinkedIn or YouTube when you click.", talkTitle: "How do we build AI that delivers real impact for organizations?", talkDesc: "I took part in CIIA Talk alongside CIIA coordinator Ricardo Barros Sampaio and guest Marlus Jungton, CEO of Ai4Sellers. We discussed the gap between adopting AI tools and actually transforming processes, people and outcomes. The conversation is in Portuguese.", ideasKicker: "Ideas I argued for, and where they show up in what I build", ideasNote: "Ideas summarised from the published clip; they are not verbatim quotes.",
       navGraph: "Graph", graphKicker: "Connection graph", graphTitle: "How experiences, projects and technologies connect.", graphLead: "Each node is an experience, a project or a technology. Drag the nodes, hover to see the links and click to open.",
       p3s: "Public sector · NGOs · Startups · Research", t1t: "Technical", t1d: "Sovereign RAG pipeline, Kafka messaging and ETL for a national datalake at the Ministry of Transport.", t2t: "Communicator", t2d: "Talks, mini-courses and articles; technical guides and institutional training for safe AI adoption at CIIA.", t3t: "Leader", t3d: "Vice President of UnDTECH, coordinating 10+ developers with Scrum; tech lead of a student team at Liia.", mottoTag: "motto", mottoTr: "Don't wait for destiny. Build it.", mottoWait: "✗ timeout: nothing happens", mottoOk: "✓ costruito",
-      heroProjects: "View projects", buildKicker: "What I do", buildTitle: "Systems that connect AI, data and product.", p1t: "Applied AI", p1d: "RAG, agents and LLM applications, with evaluation, traceability and governance built in from the design.", p2t: "Backend & Data", p2d: "ETL, analysis and ML models: from reproducible benchmarks to dashboards that support decisions.", p3t: "Reliable AI systems", p3d: "I work next to the people who use the system: I learn the problem in its real context and take the solution from prototype to production.", xpHint: "Click an experience to see the details. Overlapping bars are simultaneous activities."
+      heroProjects: "View projects", buildKicker: "What I do", buildTitle: "Systems that connect AI, data and product.", p1t: "Applied AI", p1d: "RAG, agents and LLM applications, with evaluation, traceability and governance built in from the design.", p2t: "Backend & Data", p2d: "ETL, analysis and ML models: from reproducible benchmarks to dashboards that support decisions.", p3t: "Reliable AI systems", p3d: "I work next to the people who use the system: I learn the problem in its real context and take the solution from prototype to production.", xpHint: "Hover to see what was happening each month. Click an experience to open the details."
     }
   };
   const UI = {
@@ -101,6 +103,11 @@
     details: { pt: "Ver detalhes", en: "View details" },
     work: { pt: "Trabalho", en: "Work" }, research: { pt: "Pesquisa", en: "Research" }, volunteer: { pt: "Voluntariado", en: "Volunteer" }, lead: { pt: "Liderança", en: "Leadership" },
     now: { pt: "atual", en: "present" },
+    countries: { pt: "Todos os países", en: "All countries" },
+    play: { pt: "▶ Reproduzir a trajetória", en: "▶ Play the timeline" }, stop: { pt: "■ Parar", en: "■ Stop" },
+    linkedin: { pt: "Ver no LinkedIn ↗", en: "View on LinkedIn ↗" }, site: { pt: "Página do projeto ↗", en: "Project page ↗" },
+    simul: { pt: (n) => (n === 1 ? "1 atividade" : `${n} atividades simultâneas`), en: (n) => (n === 1 ? "1 activity" : `${n} simultaneous activities`) },
+    xpIdle: { pt: (n, c) => `${n} experiências em ${c} países, de 2024 até hoje.`, en: (n, c) => `${n} experiences in ${c} countries, from 2024 to today.` },
     tech: { pt: "Técnico", en: "Technical" }, comm: { pt: "Comunicação", en: "Communication" }, team: { pt: "Colaboração", en: "Teamwork" }, related: { pt: "Projetos relacionados", en: "Related projects" },
     seeProjects: { pt: (n, k) => `Ver ${n} projeto${n === 1 ? "" : "s"} de ${k} →`, en: (n, k) => `See ${n} ${k} project${n === 1 ? "" : "s"} →` }
   };
@@ -149,7 +156,7 @@
     ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); revealIO.unobserve(e.target); } }), { threshold: 0.1 })
     : null;
   function reveal(root = document) {
-    $$(".sec-head, .card, .index-row, .panel-lead, .pillars article, .traits > div, .graph, .talk, .letter, .rec, .about > *, .xp, .stack, .writing > *, .contact > *", root).forEach((n, i) => {
+    $$(".sec-head, .card, .index-row, .panel-lead, .pillars article, .traits > div, .graph, .talk, .letter, .rec, .video, .about > *, .xp, .stack, .writing > *, .contact > *", root).forEach((n, i) => {
       if (n.classList.contains("reveal")) return;
       n.classList.add("reveal");
       n.style.transitionDelay = Math.min(i % 6, 5) * 50 + "ms";
@@ -323,7 +330,7 @@
   function openProject(id) {
     const p = PROJECTS.find((x) => x.id === id);
     if (!p || !dlg) return;
-    openId = id;
+    openId = id; xpOpen = null;
     const body = $("[data-dialog-body]", dlg);
     body.textContent = "";
     body.append(el("p", "kicker", `${p.role} · ${p.tags.map((t) => ui(t)).join(" / ")}`), el("h3", null, p.title), el("p", "dialog-desc", tr(p)));
@@ -344,7 +351,7 @@
     history.replaceState(null, "", "#project-" + id);
   }
   dlg?.addEventListener("click", (e) => { if (e.target === dlg || e.target.closest("[data-dialog-close]")) dlg.close(); });
-  dlg?.addEventListener("close", () => { openId = null; if (location.hash.startsWith("#project-")) history.replaceState(null, "", location.pathname); });
+  dlg?.addEventListener("close", () => { openId = null; xpOpen = null; if (location.hash.startsWith("#project-")) history.replaceState(null, "", location.pathname); });
 
   /* ---------- retrieval engine (TF-IDF + cosine) ---------- */
   const STOP = new Set(("a o e de da do das dos em um uma para com por que os as no na nos nas se ao the of and to in for is on with an or by at from how what who where which are was qual quais como onde quem voce you your sobre fala me tem teve ser foi sao mais muito seu sua meu minha eu tell about have has do does did tenho experience experiencia projeto projetos project projects work lista list usam use uses using").split(" "));
@@ -479,81 +486,109 @@
   if (sysStage && !reduceMotion) sysTimer = setInterval(() => { sysI = (sysI + 1) % SYSTEM.length; paintSystem(); }, 2800);
 
   /* ---------- interactive experience timeline ---------- */
-  const XP = (window.EXPERIENCE || []).slice();
-  const xpChart = $("[data-xp-chart]"), xpDetail = $("[data-xp-detail]"), xpFilters = $("[data-xp-filters]");
-  const ym = (s) => { const [y, m] = s.split("-").map(Number); return y * 12 + (m - 1); };
+  const ym = (v) => { const [y, m] = v.split("-").map(Number); return y * 12 + (m - 1); };
   const today = new Date(), nowM = today.getFullYear() * 12 + today.getMonth();
+  const XP = (window.EXPERIENCE || []).slice().sort((p, q) => (q.end ? ym(q.end) : nowM + 1) - (p.end ? ym(p.end) : nowM + 1) || ym(q.start) - ym(p.start));
+  const xpChart = $("[data-xp-chart]"), xpFilters = $("[data-xp-filters]"), xpCountries = $("[data-xp-countries]"), xpRead = $("[data-xp-read]"), xpPlayBtn = $("[data-xp-play]");
   const xpStart = Math.min(...XP.map((e) => ym(e.start))), xpEnd = Math.max(nowM, ...XP.map((e) => (e.end ? ym(e.end) : nowM)));
   const MONTHS = { pt: ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"], en: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"] };
+  const COUNTRY = { BR: { pt: "Brasil", en: "Brazil" }, PT: { pt: "Portugal", en: "Portugal" }, ES: { pt: "Espanha", en: "Spain" }, FR: { pt: "França", en: "France" } };
   const fmtM = (m) => `${MONTHS[lang()][m % 12]} ${Math.floor(m / 12)}`;
+  const span = (e) => [ym(e.start), e.end ? ym(e.end) : nowM];
   function period(e) {
-    const a = ym(e.start), b = e.end ? ym(e.end) : nowM, n = b - a + 1;
+    const [a, b] = span(e), n = b - a + 1;
     const dur = n >= 12 ? `${Math.floor(n / 12)} ${lang() === "pt" ? (n >= 24 ? "anos" : "ano") : (n >= 24 ? "yrs" : "yr")}${n % 12 ? ` ${n % 12} ${lang() === "pt" ? "m" : "mo"}` : ""}` : `${n} ${lang() === "pt" ? (n === 1 ? "mês" : "meses") : (n === 1 ? "month" : "months")}`;
     return `${fmtM(a)}${a === b && e.end ? "" : " – " + (e.end ? fmtM(b) : ui("now"))} · ${dur}`;
   }
-  // pack bars into lanes so simultaneous activities sit on different rows
-  const lanes = [];
-  XP.slice().sort((a, b) => ym(a.start) - ym(b.start)).forEach((e) => {
-    const s0 = ym(e.start), e0 = e.end ? ym(e.end) : nowM;
-    let l = lanes.findIndex((end) => end < s0);
-    if (l < 0) { l = lanes.length; lanes.push(0); }
-    lanes[l] = e0; e.lane = l;
-  });
-  let xpSel = XP[0]?.id, xpKind = "all";
+  let xpKind = "all", xpCountry = "all", xpAt = null, xpTimer = null, xpOpen = null;
+  const xpMatch = (e) => (xpKind === "all" || e.kind === xpKind) && (xpCountry === "all" || e.country === xpCountry);
+  function setAt(m) {
+    xpAt = m;
+    if (!xpChart) return;
+    const live = [];
+    $$(".xp-row", xpChart).forEach((row) => {
+      const e = XP.find((x) => x.id === row.dataset.id), [a, b] = span(e), on = m != null && m >= a && m <= b;
+      row.classList.toggle("is-live", on); row.classList.toggle("is-past", m != null && !on);
+      if (on && xpMatch(e)) live.push(e.short || e.org);
+    });
+    const head = $(".xp-playhead", xpChart);
+    if (head) { head.hidden = m == null; if (m != null) head.style.left = ((m - xpStart + 0.5) / (xpEnd - xpStart + 1)) * 100 + "%"; }
+    if (xpRead) {
+      xpRead.textContent = "";
+      if (m == null) xpRead.append(el("span", null, ui("xpIdle", XP.length, new Set(XP.map((e) => e.country)).size)));
+      else xpRead.append(el("b", null, fmtM(m)), el("span", null, ` · ${ui("simul", live.length)}${live.length ? ": " + live.join(", ") : ""}`));
+    }
+  }
   function paintXp() {
     if (!xpChart) return;
     const cols = xpEnd - xpStart + 1;
     xpChart.textContent = "";
-    xpChart.style.gridTemplateColumns = `repeat(${cols}, minmax(0, 1fr))`;
-    xpChart.style.gridTemplateRows = `auto repeat(${lanes.length}, 38px)`;
+    xpChart.style.setProperty("--cols", cols);
+    const axisRow = el("div", "xp-axis"), axis = el("div", "xp-track");
     for (let m = xpStart; m <= xpEnd; m++) {
-      const c = m - xpStart + 1, isJan = m % 12 === 0, q = m % 3 === 0;
-      const t = el("span", "xp-tick" + (isJan || m === xpStart ? " year" : ""), isJan || m === xpStart ? String(Math.floor(m / 12)) : q ? MONTHS[lang()][m % 12] : "");
-      t.style.gridColumn = c; t.style.gridRow = 1; xpChart.append(t);
-      if (isJan) { const g = el("i", "xp-grid"); g.style.gridColumn = c; g.style.gridRow = `2 / ${lanes.length + 2}`; xpChart.append(g); }
+      const isY = m % 12 === 0 || m === xpStart, q = m % 3 === 0;
+      const t = el("span", "xp-tick" + (isY ? " year" : ""), isY ? String(Math.floor(m / 12)) : q ? MONTHS[lang()][m % 12] : "");
+      t.style.gridColumn = m - xpStart + 1; axis.append(t);
     }
-    const nowLine = el("i", "xp-now"); nowLine.style.gridColumn = nowM - xpStart + 1; nowLine.style.gridRow = `1 / ${lanes.length + 2}`; xpChart.append(nowLine);
+    axisRow.append(el("span", "xp-label"), axis); xpChart.append(axisRow);
     XP.forEach((e) => {
-      const a = ym(e.start) - xpStart + 1, b = (e.end ? ym(e.end) : nowM) - xpStart + 2;
-      const bar = el("button", `xp-bar k-${e.kind}` + (e.id === xpSel ? " active" : "") + (xpKind !== "all" && xpKind !== e.kind ? " dim" : "") + (e.end ? "" : " open"));
-      bar.type = "button"; bar.style.gridColumn = `${a} / ${b}`; bar.style.gridRow = e.lane + 2;
-      bar.setAttribute("aria-label", `${tr(e.role)}, ${e.org}, ${period(e)}`); bar.title = `${e.short || e.org} · ${tr(e.role)}`;
-      if (b - a >= 3) bar.append(el("span", null, e.short || e.org));
-      bar.addEventListener("click", () => { xpSel = e.id; paintXp(); });
-      xpChart.append(bar);
+      const [a, b] = span(e);
+      const row = el("button", `xp-row k-${e.kind}` + (xpMatch(e) ? "" : " dim")); row.type = "button"; row.dataset.id = e.id;
+      row.setAttribute("aria-label", `${tr(e.role)}, ${e.org}, ${period(e)}`);
+      const label = el("span", "xp-label"), who = el("span", "xp-who");
+      who.append(el("strong", null, e.short || e.org), el("small", null, tr(e.role)));
+      label.append(el("span", "xp-flag", e.country), who);
+      const track = el("span", "xp-track"), bar = el("span", "xp-bar" + (e.end ? "" : " open"));
+      bar.style.gridColumn = `${a - xpStart + 1} / ${b - xpStart + 2}`;
+      const when = el("span", "xp-when", period(e).split(" · ")[0]), right = b - xpStart + 2 <= cols - 5;
+      when.style.gridColumn = right ? `${b - xpStart + 2} / -1` : `1 / ${a - xpStart + 1}`;
+      if (!right) when.classList.add("left");
+      track.append(bar, when); row.append(label, track);
+      row.addEventListener("click", () => openXp(e.id));
+      xpChart.append(row);
     });
-    if (xpFilters) {
-      xpFilters.textContent = "";
-      ["all", "work", "research", "volunteer", "lead"].forEach((k) => {
-        const c = el("button", `chip k-${k}` + (k === xpKind ? " active" : ""), ui(k)); c.type = "button";
-        c.addEventListener("click", () => { xpKind = k; const first = XP.find((e) => k === "all" || e.kind === k); if (first && k !== "all") xpSel = first.id; paintXp(); });
-        xpFilters.append(c);
-      });
-    }
-    const order = XP.filter((e) => xpKind === "all" || e.kind === xpKind);
-    const e = XP.find((x) => x.id === xpSel) || XP[0], idx = order.indexOf(e);
-    xpDetail.textContent = "";
-    const head = el("div", "xp-d-head");
-    const kick = el("p", "kicker"); kick.append(el("b", "dot k-" + e.kind), `${ui(e.kind)} · ${period(e)}`);
-    const nav2 = el("div", "xp-nav");
-    [["←", -1], ["→", 1]].forEach(([t, d]) => { const b = el("button", "tool", t); b.type = "button"; b.disabled = !order[idx + d]; b.setAttribute("aria-label", d < 0 ? "Previous" : "Next"); b.addEventListener("click", () => { xpSel = order[idx + d].id; paintXp(); }); nav2.append(b); });
-    head.append(kick, nav2);
-    const ul = el("ul"); tr(e.pts).forEach((t) => ul.append(el("li", null, t)));
-    xpDetail.append(head, el("h4", null, tr(e.role)), el("p", "xp-org", `${e.org} · ${tr(e.place)}`), ul);
-    const rel = (e.projects || []).map((id) => PROJECTS.find((p) => p.id === id)).filter(Boolean);
-    if (rel.length) {
-      const r = el("div", "xp-rel"); r.append(el("small", "kicker", ui("related")));
-      rel.forEach((p) => { const b = el("button", "chip", p.title + " →"); b.type = "button"; b.addEventListener("click", () => openProject(p.id)); r.append(b); });
-      xpDetail.append(r);
-    }
+    const overlay = el("div", "xp-overlay"), ph = el("i", "xp-playhead"); ph.hidden = true; overlay.append(ph);
+    for (let m = xpStart; m <= xpEnd; m++) if (m % 12 === 0) { const g = el("i", "xp-grid"); g.style.left = ((m - xpStart) / cols) * 100 + "%"; overlay.append(g); }
+    xpChart.append(overlay);
+    const chips = (box, list, cur, set, text) => { if (!box) return; box.textContent = ""; list.forEach((k) => { const c = el("button", "chip" + (k === cur ? " active" : ""), text(k)); c.type = "button"; c.addEventListener("click", () => { set(k); paintXp(); }); box.append(c); }); };
+    chips(xpFilters, ["all", "work", "research", "volunteer", "lead"], xpKind, (k) => { xpKind = k; }, (k) => ui(k));
+    chips(xpCountries, ["all", ...new Set(XP.map((e) => e.country))], xpCountry, (k) => { xpCountry = k; }, (k) => (k === "all" ? ui("countries") : COUNTRY[k][lang()]));
+    if (xpPlayBtn) xpPlayBtn.textContent = xpTimer ? ui("stop") : ui("play");
+    setAt(xpAt);
   }
-  xpChart?.addEventListener("keydown", (ev) => {
-    if (ev.key !== "ArrowLeft" && ev.key !== "ArrowRight") return;
-    const order = XP.slice().sort((a, b) => ym(a.start) - ym(b.start)), i = order.findIndex((x) => x.id === xpSel), n = order[i + (ev.key === "ArrowRight" ? 1 : -1)];
-    if (n) { ev.preventDefault(); xpSel = n.id; paintXp(); $(".xp-bar.active", xpChart)?.focus(); }
-  });
-  let xpScrolled = false;
-  const paintTimeline = () => { paintXp(); if (!xpScrolled && xpChart) { xpScrolled = true; xpChart.parentElement.scrollLeft = xpChart.scrollWidth; } };
+  if (xpChart) {
+    const monthAt = (ev) => { const r = $(".xp-overlay", xpChart).getBoundingClientRect(); const p = (ev.clientX - r.left) / r.width; return p < 0 || p > 1 ? null : Math.min(xpEnd, xpStart + Math.floor(p * (xpEnd - xpStart + 1))); };
+    xpChart.addEventListener("pointermove", (ev) => { if (!xpTimer) setAt(monthAt(ev)); });
+    xpChart.addEventListener("pointerleave", () => { if (!xpTimer) setAt(null); });
+    xpPlayBtn?.addEventListener("click", () => {
+      if (xpTimer) { clearInterval(xpTimer); xpTimer = null; setAt(null); xpPlayBtn.textContent = ui("play"); return; }
+      let m = xpStart; setAt(m);
+      xpTimer = setInterval(() => { m++; if (m > xpEnd) { clearInterval(xpTimer); xpTimer = null; xpPlayBtn.textContent = ui("play"); return; } setAt(m); }, reduceMotion ? 60 : 260);
+      xpPlayBtn.textContent = ui("stop");
+    });
+  }
+  function openXp(id) {
+    const order = XP.filter(xpMatch), e = XP.find((x) => x.id === id);
+    if (!e || !dlg) return;
+    xpOpen = id; openId = null;
+    if (location.hash.startsWith("#project-")) history.replaceState(null, "", location.pathname);
+    const body = $("[data-dialog-body]", dlg), idx = order.indexOf(e);
+    body.textContent = "";
+    const kick = el("p", "kicker"); kick.append(el("b", "dot k-" + e.kind), `${ui(e.kind)} · ${period(e)}`);
+    const ul = el("ul", "xp-pts"); tr(e.pts).forEach((t) => ul.append(el("li", null, t)));
+    body.append(kick, el("h3", null, tr(e.role)), el("p", "dialog-desc", `${e.org} · ${tr(e.place)}`), ul);
+    const rel = (e.projects || []).map((pid) => PROJECTS.find((p) => p.id === pid)).filter(Boolean);
+    if (rel.length) { const r = el("div", "xp-rel"); r.append(el("small", "kicker", ui("related"))); rel.forEach((p) => { const b = el("button", "chip", p.title + " →"); b.type = "button"; b.addEventListener("click", () => openProject(p.id)); r.append(b); }); body.append(r); }
+    const links = el("div", "dialog-links");
+    const li = el("a", "btn solid", ui("linkedin")); li.href = "https://www.linkedin.com/in/joaoenomoto/details/experience/"; li.target = "_blank"; li.rel = "noreferrer"; links.append(li);
+    if (e.url) { const a = el("a", "btn", ui("site")); a.href = e.url; a.target = "_blank"; a.rel = "noreferrer"; links.append(a); }
+    const nav2 = el("span", "xp-nav");
+    [["←", -1], ["→", 1]].forEach(([t, dlt]) => { const b = el("button", "tool", t); b.type = "button"; b.disabled = !order[idx + dlt]; b.setAttribute("aria-label", dlt < 0 ? "Previous" : "Next"); b.addEventListener("click", () => openXp(order[idx + dlt].id)); nav2.append(b); });
+    links.append(nav2); body.append(links);
+    $("[data-dialog-close]", dlg).textContent = ui("close");
+    if (!dlg.open) dlg.showModal ? dlg.showModal() : dlg.setAttribute("open", "");
+  }
+  const paintTimeline = () => { paintXp(); if (xpOpen && dlg?.open) openXp(xpOpen); };
 
   const TECH = {
     Languages: { Python: ["serviços de IA, ETL, automação, experimentos de RAG", "AI services, ETL, automation, RAG experiments"], Java: ["serviços de backend, sistemas Spring Boot", "backend services, Spring Boot systems"], Go: ["plataforma web de bem-estar corporativo", "corporate wellness web platform"], SQL: ["modelagem PostgreSQL, analytics, recuperação", "PostgreSQL modeling, analytics, retrieval workflows"], TypeScript: ["interfaces web e frontends tipados", "web interfaces and typed frontends"] },
@@ -720,68 +755,38 @@
   /* ---------- hero: motto wall, network, typed roles, launchers, clock, video ---------- */
   const hero = $("[data-hero]");
   if (hero) {
-    // motto as an interactive wall of glyphs: decodes on load, re-scrambles near the cursor
-    const wall = $("[data-hero-motto]"), GLYPHS = "01<>/{}[]#$%&*+=_";
-    const LINES = ["NON ATTENDERE", "IL DESTINO.", "COSTRUISCILO."], chars = [];
-    LINES.forEach((line, li) => {
-      const row = el("span", "ml" + (li === 2 ? " hl" : ""));
-      line.split("").forEach((ch) => { const c = el("i", "mc", ch === " " ? " " : ch); row.append(c); if (ch !== " ") chars.push({ el: c, ch, until: 0 }); });
-      wall.append(row);
-    });
-    const rg = () => GLYPHS[Math.floor(Math.random() * GLYPHS.length)];
-    let wallRaf = null, lastFlip = 0;
-    function wallLoop(t) {
-      let active = false;
-      const flip = t - lastFlip > 55; if (flip) lastFlip = t;
-      chars.forEach((c) => {
-        if (c.until > t) { active = true; if (flip) c.el.textContent = rg(); }
-        else if (c.hot) { c.hot = false; c.el.textContent = c.ch; c.el.classList.remove("hot"); }
-      });
-      wallRaf = active ? requestAnimationFrame(wallLoop) : null;
-    }
-    const kick = () => { if (!wallRaf) wallRaf = requestAnimationFrame(wallLoop); };
-    function decode() {
-      const t = performance.now();
-      chars.forEach((c, i) => { c.until = t + 350 + i * 45; c.hot = true; c.el.classList.add("hot"); });
-      kick();
-    }
-    if (!reduceMotion) {
-      decode();
-      let rects = null;
-      const measure = () => { const h0 = hero.getBoundingClientRect(); rects = chars.map((c) => { const r = c.el.getBoundingClientRect(); return [r.left - h0.left + r.width / 2, r.top - h0.top + r.height / 2]; }); };
-      addEventListener("resize", () => { rects = null; });
-      hero.addEventListener("pointermove", (e) => {
-        if (!rects) measure();
-        const h0 = hero.getBoundingClientRect(), x = e.clientX - h0.left, y = e.clientY - h0.top, t = performance.now();
-        hero.style.setProperty("--gx", x + "px"); hero.style.setProperty("--gy", y + "px");
-        const rad = Math.max(90, h0.width * 0.09);
-        chars.forEach((c, i) => { if (Math.hypot(rects[i][0] - x, rects[i][1] - y) < rad) { c.until = t + 420 + Math.random() * 380; if (!c.hot) { c.hot = true; c.el.classList.add("hot"); } } });
-        kick();
-      }, { passive: true });
-      hero.addEventListener("click", (e) => { if (!e.target.closest("a, button, input, form, figure, .answer-box")) decode(); });
-    }
-
-    // network of nodes behind the motto
-    const cv = $("[data-hero-net]");
+    // background: a field of digits that flickers, rains and lights up near the cursor
+    const cv = $("[data-hero-digits]");
     if (cv && cv.getContext && !reduceMotion) {
-      const ctx = cv.getContext("2d"); let w = 0, hh = 0, pts = [], raf = null, vis = true; const mouse = { x: -999, y: -999 };
-      const size = () => { const r = hero.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); w = r.width; hh = r.height; cv.width = w * d; cv.height = hh * d; ctx.setTransform(d, 0, 0, d, 0, 0);
-        pts = Array.from({ length: Math.min(80, Math.round(w * hh / 15000)) }, () => ({ x: Math.random() * w, y: Math.random() * hh, vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3 })); };
-      const frame = () => {
-        ctx.clearRect(0, 0, w, hh);
-        for (const p of pts) { p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > hh) p.vy *= -1; ctx.fillStyle = "rgba(143,188,255,.55)"; ctx.beginPath(); ctx.arc(p.x, p.y, 1.5, 0, 6.3); ctx.fill(); }
-        for (let i = 0; i < pts.length; i++) {
-          const a = pts[i];
-          for (let j = i + 1; j < pts.length; j++) { const b = pts[j], d = Math.hypot(a.x - b.x, a.y - b.y); if (d < 130) { ctx.strokeStyle = `rgba(143,188,255,${(1 - d / 130) * .16})`; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); } }
-          const dm = Math.hypot(a.x - mouse.x, a.y - mouse.y);
-          if (dm < 190) { ctx.strokeStyle = `rgba(255,255,255,${(1 - dm / 190) * .55})`; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke(); }
-        }
+      const ctx = cv.getContext("2d"), CELL = 22, DIG = "0123456789ABCDEF";
+      let w = 0, hh = 0, cols = 0, rows = 0, cells = [], drops = [], raf = null, vis = true, last = 0; const mouse = { x: -999, y: -999 };
+      const size = () => {
+        const r = hero.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2);
+        w = r.width; hh = r.height; cv.width = w * dpr; cv.height = hh * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        cols = Math.ceil(w / CELL); rows = Math.ceil(hh / CELL);
+        cells = Array.from({ length: cols * rows }, () => ({ ch: DIG[Math.floor(Math.random() * 16)], b: 0 }));
+        drops = Array.from({ length: Math.ceil(cols / 5) }, () => ({ c: Math.floor(Math.random() * cols), y: Math.random() * rows, v: 0.25 + Math.random() * 0.5 }));
+      };
+      const frame = (t) => {
         raf = vis && !document.hidden ? requestAnimationFrame(frame) : null;
+        if (t - last < 55) return; last = t;
+        ctx.clearRect(0, 0, w, hh); ctx.font = "500 13px 'IBM Plex Mono', ui-monospace, monospace"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+        drops.forEach((d) => { d.y += d.v; if (d.y > rows + 6) { d.y = -4; d.c = Math.floor(Math.random() * cols); } const r0 = Math.floor(d.y); if (r0 >= 0 && r0 < rows) { const c = cells[r0 * cols + d.c]; c.b = 1; c.ch = DIG[Math.floor(Math.random() * 16)]; } });
+        for (let i = 0; i < 26; i++) { const c = cells[Math.floor(Math.random() * cells.length)]; c.ch = DIG[Math.floor(Math.random() * 16)]; }
+        for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+          const cell = cells[r * cols + c], x = c * CELL + CELL / 2, y = r * CELL + CELL / 2;
+          const dm = Math.hypot(x - mouse.x, y - mouse.y), near = dm < 150 ? 1 - dm / 150 : 0;
+          if (near > 0.5 && Math.random() < 0.3) cell.ch = DIG[Math.floor(Math.random() * 16)];
+          const a = 0.07 + cell.b * 0.5 + near * 0.6;
+          ctx.fillStyle = near > 0.55 ? `rgba(255,255,255,${Math.min(0.95, a)})` : `rgba(143,188,255,${Math.min(0.85, a)})`;
+          ctx.fillText(cell.ch, x, y);
+          cell.b *= 0.9;
+        }
       };
       const start = () => { if (!raf && vis && !document.hidden) raf = requestAnimationFrame(frame); };
       size(); start();
       addEventListener("resize", size);
-      hero.addEventListener("pointermove", (e) => { const r = hero.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; }, { passive: true });
+      hero.addEventListener("pointermove", (e) => { const r = hero.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; hero.style.setProperty("--gx", mouse.x + "px"); hero.style.setProperty("--gy", mouse.y + "px"); }, { passive: true });
       hero.addEventListener("pointerleave", () => { mouse.x = mouse.y = -999; });
       document.addEventListener("visibilitychange", start);
       new IntersectionObserver((es) => { vis = es[0].isIntersecting; start(); }).observe(hero);
@@ -831,9 +836,38 @@
         v.addEventListener("click", () => (v.paused ? v.play() : v.pause()));
         addEventListener("langchange", paint); paint();
       };
-      fetch("assets/ciia-talk.mp4", { method: "HEAD" }).then((r) => (r.ok && /video/.test(r.headers.get("content-type") || "") ? useClip() : useYoutube())).catch(useYoutube);
+      fetch("assets/ciia-talk.mp4", { method: "HEAD" }).then((r) => (r.ok ? useClip() : useYoutube())).catch(useYoutube);
     }
   }
+
+  /* ---------- motto in the header: decode on load and on hover ---------- */
+  const navMotto = $("[data-nav-motto]");
+  if (navMotto && !reduceMotion) {
+    const target = navMotto.textContent, GL = "01<>/{}[]#$%&*+=_"; let busy = false;
+    const run = () => {
+      if (busy) return; busy = true;
+      const t0 = performance.now(), dur = 1500;
+      const step = (t) => {
+        const p = Math.min(1, (t - t0) / dur), done = Math.floor(p * target.length);
+        navMotto.textContent = target.split("").map((ch, i) => (i < done || ch === " " ? ch : GL[Math.floor(Math.random() * GL.length)])).join("");
+        if (p < 1) requestAnimationFrame(step); else { navMotto.textContent = target; busy = false; }
+      };
+      requestAnimationFrame(step);
+    };
+    setTimeout(run, 400);
+    navMotto.closest("a").addEventListener("pointerenter", run);
+  }
+
+  /* ---------- videos (click to load) ---------- */
+  const vidsEl = $("[data-videos]");
+  if (vidsEl) (window.VIDEOS || []).forEach((v) => {
+    const c = el("div", "video"), fr = el("button", "video-frame"); fr.type = "button"; fr.setAttribute("aria-label", "Play: " + v.title);
+    const img = document.createElement("img"); img.src = `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`; img.alt = ""; img.loading = "lazy";
+    fr.append(img, el("span", "video-play", "▶"));
+    fr.addEventListener("click", () => { const f = document.createElement("iframe"); f.src = `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0`; f.title = v.title; f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true; const box = el("div", "video-frame loaded"); box.append(f); fr.replaceWith(box); });
+    const a = el("a", null, v.title); a.href = "https://youtu.be/" + v.id; a.target = "_blank"; a.rel = "noreferrer";
+    c.append(fr, el("small", null, v.tag), a); vidsEl.append(c);
+  });
 
   /* ---------- hash routing (deep links) ---------- */
   function route() {
@@ -847,7 +881,7 @@
 
   window.__portfolio = {
     openProject, searchProjects,
-    selectXp: (id) => { xpSel = id; xpKind = "all"; paintXp(); $(".xp")?.scrollIntoView(); }
+    selectXp: (id) => { xpKind = "all"; xpCountry = "all"; paintXp(); openXp(id); }
   };
 
   /* ---------- boot ---------- */

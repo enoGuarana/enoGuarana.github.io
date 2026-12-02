@@ -30,7 +30,7 @@
     <a class="skip" href="#top">Skip to content</a>
 
     <header class="nav">
-      <a class="wordmark" href="#top" aria-label="Home"><b>JE</b>João Enomoto</a>
+      <a class="wordmark" href="#top" aria-label="Home"><b>JE</b><span class="wm"><strong>João Enomoto</strong><small lang="it" data-nav-motto>Non attendere il destino. Costruiscilo.</small></span></a>
       <nav class="nav-links" data-nav>
         <a href="#work" data-i18n="navWork">Trabalho</a>
         <a href="#graph" data-i18n="navGraph">Grafo</a>
@@ -50,10 +50,8 @@
 
     <main id="top">
       <section class="hero" data-hero>
-        <canvas class="hero-net" data-hero-net aria-hidden="true"></canvas>
-        <div class="hero-motto" data-hero-motto aria-hidden="true"></div>
+        <canvas class="hero-net" data-hero-digits aria-hidden="true"></canvas>
         <div class="hero-glow" aria-hidden="true"></div>
-        <p class="sr-only" lang="it">Lema: Non attendere il destino. Costruiscilo.</p>
         <div class="hero-in">
           <div class="hero-grid">
             <div class="hero-copy">
@@ -67,16 +65,9 @@
                 <a class="btn" href="https://www.linkedin.com/in/joaoenomoto/" target="_blank" rel="noreferrer">LinkedIn</a>
                 <a class="btn" href="cv.html">CV</a>
               </div>
-              <div class="launch">
-                <span class="kicker" data-i18n="launchK">Experimente agora</span>
-                <button type="button" data-go="#wumpus"><b>01</b><span data-i18n="go1">Jogar contra um agente lógico</span></button>
-                <button type="button" data-go="#graph"><b>02</b><span data-i18n="go2">Explorar o grafo de conexões</span></button>
-                <button type="button" data-go="#timeline"><b>03</b><span data-i18n="go3">Percorrer a linha do tempo</span></button>
-                <button type="button" data-go="palette"><b>⌘K</b><span data-i18n="go4">Abrir a paleta de comandos</span></button>
-              </div>
             </div>
             <figure class="hv" data-hero-video>
-              <figcaption class="hv-bar"><i class="live"></i><b>CIIA Talk</b><span data-i18n="hvLabel">minha participação</span></figcaption>
+              <figcaption class="hv-bar"><i class="live"></i><b>CIIA Talk</b><span data-i18n="hvLabel">trecho da minha participação</span></figcaption>
               <div class="hv-frame" data-hv-frame></div>
               <div class="hv-foot">
                 <button class="tool" type="button" data-hv-sound hidden>🔇</button>
@@ -101,10 +92,14 @@
         </form>
         <div class="ask-out" data-ask-out aria-live="polite"></div>
 
-          <div class="hud" aria-label="Status">
+          <div class="hud" aria-label="Shortcuts">
             <span><b>BSB</b> <span data-clock>--:--:--</span></span>
-            <span class="hud-build">$ destino --build <span class="motto-bar"><i></i></span> <em>✓ costruito</em></span>
-            <span class="hud-motto"><b>// <span data-i18n="mottoTag">lema</span></b> <span lang="it">Non attendere il destino. Costruiscilo.</span> <em data-i18n="mottoTr">Não espere o destino. Construa-o.</em></span>
+            <span class="hud-go">
+              <button type="button" data-go="#wumpus" data-i18n="go1">Jogar contra um agente lógico</button>
+              <button type="button" data-go="#graph" data-i18n="go2">Explorar o grafo</button>
+              <button type="button" data-go="#timeline" data-i18n="go3">Linha do tempo</button>
+              <button type="button" data-go="palette" data-i18n="go4">Paleta ⌘K</button>
+            </span>
           </div>
         </div>
       </section>
@@ -238,10 +233,14 @@
           </div>
         </div>
         <div class="xp" id="timeline" data-xp>
-          <div class="xp-head"><h3 data-i18n="expTitle">Linha do tempo</h3><div class="chips" data-xp-filters></div></div>
-          <p class="hint" data-i18n="xpHint">Clique em uma experiência para ver os detalhes. Barras sobrepostas são atividades simultâneas.</p>
-          <div class="xp-scroll"><div class="xp-chart" data-xp-chart tabindex="0" role="group" aria-label="Experience timeline"></div></div>
-          <article class="xp-detail" data-xp-detail aria-live="polite"></article>
+          <div class="xp-head">
+            <h3 data-i18n="expTitle">Linha do tempo</h3>
+            <button class="btn" type="button" data-xp-play>▶</button>
+          </div>
+          <div class="xp-filters"><div class="chips" data-xp-filters></div><div class="chips" data-xp-countries></div></div>
+          <p class="xp-read" data-xp-read aria-live="polite"></p>
+          <div class="xp-chart" data-xp-chart></div>
+          <p class="hint" data-i18n="xpHint">Passe o mouse para ver o que acontecia em cada mês. Clique em uma experiência para abrir os detalhes.</p>
         </div>
         <div class="stack">
           <div class="stack-head"><h3>Stack</h3><p class="hint" data-i18n="stackHint">Clique em uma tecnologia para ver onde ela entra.</p></div>
@@ -304,6 +303,9 @@
             <p class="hint" data-i18n="ideasNote">Ideias resumidas a partir do trecho publicado; não são citações literais.</p>
           </div>
         </article>
+
+        <div class="videos-head"><h3 data-i18n="videosTitle">Vídeos no canal do CIIA</h3></div>
+        <div class="videos" data-videos></div>
 
         <div class="writing">
           <div>
