@@ -21,11 +21,11 @@
       navWork: "Trabalho", navPlay: "Playground", navAbout: "Sobre", navWriting: "Escrita", navContact: "Contato",
       heroKicker: "Engenharia de IA · Brasília, Brasil",
       heroTitle: "Construo sistemas de IA que dá para <em>auditar</em>.",
-      heroLead: "Sou João Enomoto, estudante de Engenharia de Software. Trabalho com RAG, agentes, pipelines de dados e backend, com foco em sistemas confiáveis, reproduzíveis e medidos.",
+      heroLead: "Construo sistemas de IA e de dados e levo do protótipo à produção, ao lado de quem vai usar. Técnico na execução, claro na comunicação e à vontade liderando equipes.",
       askLabel: "Pergunte ao portfólio", askPlaceholder: "Ex.: quais projetos usam RAG?", askBtn: "Perguntar",
       askHint: "Busca TF-IDF + cosseno rodando no seu navegador. Sem LLM, sem servidor.",
-      workKicker: "01 — Trabalho", workTitle: "Trabalho <em>selecionado</em>", indexTitle: "Índice completo",
-      playKicker: "02 — Playground", playTitle: "Código que <em>roda</em>, não screenshots.", tabRag: "Pipeline RAG",
+      workKicker: "Trabalho selecionado", workTitle: "Projetos apresentados como decisões de engenharia.", indexTitle: "Índice completo",
+      playKicker: "Playground", playTitle: "Experimente o agente lógico, o pipeline RAG e o terminal.", tabRag: "Pipeline RAG",
       wLead: "O ambiente da minha iniciação científica. Jogue você mesmo ou deixe o agente lógico jogar: ele só entra em casas que consegue provar seguras e mostra cada inferência.",
       wNew: "Novo mundo", wStep: "Agente: um passo", wAuto: "Deixar o agente jogar",
       wLegOk: "provada segura", wLegP: "possível poço", wLegW: "possível Wumpus", wLegSure: "certeza", wLegB: "brisa", wLegS: "fedor",
@@ -33,27 +33,29 @@
       ragLead: "Como eu penso um sistema RAG, etapa por etapa. Clique em uma etapa ou deixe a animação percorrer o fluxo.",
       ragPlay: "▶ Percorrer o fluxo",
       termHint: "Digite help. Tab completa, ↑ repete comandos.",
-      aboutKicker: "03 — Sobre", aboutTitle: "IA aplicada, com <em>rigor</em> de engenharia.",
-      aboutP1: "Desenvolvo sistemas de IA aplicada, backend e infraestrutura de dados para contextos em que controle de dados, rastreabilidade e governança importam.",
+      aboutKicker: "Sobre", aboutTitle: "Trajetória em software, IA e pesquisa aplicada.",
+      aboutP1: "AI Engineer, Data Scientist e Forward Deployed Engineer com experiência em IA aplicada no setor público, pesquisa e projetos de impacto social.",
       aboutP2: "Curso Engenharia de Software na Universidade do Distrito Federal (UnDF) e gosto de transformar protótipos em sistemas documentados, testados e reproduzíveis.",
       statRepos: "repositórios públicos", statFeatured: "projetos no índice", statTeam: "colaborações em equipe", statStars: "estrelas no GitHub",
-      expTitle: "Trajetória", stackHint: "Clique em uma tecnologia para ver onde ela entra.",
-      writeKicker: "04 — Escrita & palestras", writeTitle: "Ideias <em>explicadas</em> com clareza.",
+      expTitle: "Linha do tempo", stackHint: "Clique em uma tecnologia para ver onde ela entra.",
+      writeKicker: "Escrita & palestras", writeTitle: "Ideias técnicas explicadas com clareza.",
       articles: "Artigos", talks: "Palestras e ensino",
       talk1: "Previsão de Séries Temporais Epidemiológicas na Prática", talk3k: "Minicurso", talk3: "RAG na prática",
-      contactKicker: "05 — Contato", contactTitle: "Vamos construir algo <em>útil</em>.",
+      contactKicker: "Contato", contactTitle: "Vamos construir algo útil.",
       footNote: "Feito à mão em HTML, CSS e JavaScript. Sem framework.", backTop: "Voltar ao topo ↑",
-      palHint: "Buscar ou ir para… (Ctrl+K)"
+      palHint: "Buscar ou ir para… (Ctrl+K)",
+      p3s: "Setor público · ONGs · Startups · Pesquisa", t1t: "Técnico", t1d: "Pipeline RAG soberano, mensageria com Kafka e ETL para um datalake nacional no Ministério dos Transportes.", t2t: "Comunicativo", t2d: "Palestras, minicursos e artigos; guias técnicos e treinamento institucional para adoção segura de IA no CIIA.", t3t: "Gestor", t3d: "Vice-presidente da UnDTECH, coordenando mais de 10 desenvolvedores com Scrum; tech lead de uma equipe de estudantes na Liia.", mottoTag: "lema", mottoTr: "Não espere o destino. Construa-o.", mottoWait: "✗ timeout: nada acontece", mottoOk: "✓ costruito",
+      heroProjects: "Ver projetos", buildKicker: "O que eu faço", buildTitle: "Sistemas que conectam IA, dados e produto.", p1t: "IA aplicada", p1d: "RAG, agentes e aplicações com LLM, com avaliação, rastreabilidade e governança desde o desenho.", p2t: "Backend & Dados", p2d: "ETL, análise e modelos de ML: de benchmarks reproduzíveis a dashboards que apoiam decisões.", p3t: "Sistemas de IA confiáveis", p3d: "Trabalho junto de quem usa: entendo o problema no contexto real e levo a solução do protótipo à produção.", xpHint: "Clique em uma experiência para ver os detalhes. Barras sobrepostas são atividades simultâneas."
     },
     en: {
       navWork: "Work", navPlay: "Playground", navAbout: "About", navWriting: "Writing", navContact: "Contact",
       heroKicker: "AI Engineering · Brasília, Brazil",
       heroTitle: "I build AI systems you can <em>audit</em>.",
-      heroLead: "I'm João Enomoto, a Software Engineering student. I work on RAG, agents, data pipelines and backend, focused on systems that are reliable, reproducible and measured.",
+      heroLead: "I build AI and data systems and take them from prototype to production, alongside the people who will use them. Technical in execution, clear in communication and comfortable leading teams.",
       askLabel: "Ask my portfolio", askPlaceholder: "e.g. which projects use RAG?", askBtn: "Ask",
       askHint: "TF-IDF + cosine retrieval running in your browser. No LLM, no server.",
-      workKicker: "01 — Work", workTitle: "Selected <em>work</em>", indexTitle: "Full index",
-      playKicker: "02 — Playground", playTitle: "Code that <em>runs</em>, not screenshots.", tabRag: "RAG pipeline",
+      workKicker: "Selected work", workTitle: "Projects framed as engineering decisions.", indexTitle: "Full index",
+      playKicker: "Playground", playTitle: "Try the logic agent, the RAG pipeline and the terminal.", tabRag: "RAG pipeline",
       wLead: "The environment from my undergraduate research. Play it yourself or let the logic agent play: it only enters cells it can prove safe, and shows every inference.",
       wNew: "New world", wStep: "Agent: one step", wAuto: "Let the agent play",
       wLegOk: "proven safe", wLegP: "possible pit", wLegW: "possible Wumpus", wLegSure: "certain", wLegB: "breeze", wLegS: "stench",
@@ -61,17 +63,19 @@
       ragLead: "How I think about a RAG system, step by step. Click a step or let the animation walk through the flow.",
       ragPlay: "▶ Walk through the flow",
       termHint: "Type help. Tab completes, ↑ repeats commands.",
-      aboutKicker: "03 — About", aboutTitle: "Applied AI, with engineering <em>rigor</em>.",
-      aboutP1: "I build applied AI, backend and data infrastructure systems for contexts where data control, traceability and governance matter.",
+      aboutKicker: "About", aboutTitle: "A path through software, AI and applied research.",
+      aboutP1: "AI Engineer, Data Scientist and Forward Deployed Engineer with experience in applied AI for the public sector, research and social-impact projects.",
       aboutP2: "I study Software Engineering at Universidade do Distrito Federal (UnDF) and I like turning prototypes into documented, tested and reproducible systems.",
       statRepos: "public repositories", statFeatured: "projects in the index", statTeam: "team collaborations", statStars: "GitHub stars",
-      expTitle: "Path", stackHint: "Click a technology to see where it fits.",
-      writeKicker: "04 — Writing & talks", writeTitle: "Ideas <em>explained</em> clearly.",
+      expTitle: "Timeline", stackHint: "Click a technology to see where it fits.",
+      writeKicker: "Writing & talks", writeTitle: "Technical ideas explained clearly.",
       articles: "Articles", talks: "Talks and teaching",
       talk1: "Epidemiological Time Series Forecasting in Practice", talk3k: "Mini-course", talk3: "RAG in practice",
-      contactKicker: "05 — Contact", contactTitle: "Let's build something <em>useful</em>.",
+      contactKicker: "Contact", contactTitle: "Let's build something useful.",
       footNote: "Hand-built with HTML, CSS and JavaScript. No framework.", backTop: "Back to top ↑",
-      palHint: "Search or jump to… (Ctrl+K)"
+      palHint: "Search or jump to… (Ctrl+K)",
+      p3s: "Public sector · NGOs · Startups · Research", t1t: "Technical", t1d: "Sovereign RAG pipeline, Kafka messaging and ETL for a national datalake at the Ministry of Transport.", t2t: "Communicator", t2d: "Talks, mini-courses and articles; technical guides and institutional training for safe AI adoption at CIIA.", t3t: "Leader", t3d: "Vice President of UnDTECH, coordinating 10+ developers with Scrum; tech lead of a student team at Liia.", mottoTag: "motto", mottoTr: "Don't wait for destiny. Build it.", mottoWait: "✗ timeout: nothing happens", mottoOk: "✓ costruito",
+      heroProjects: "View projects", buildKicker: "What I do", buildTitle: "Systems that connect AI, data and product.", p1t: "Applied AI", p1d: "RAG, agents and LLM applications, with evaluation, traceability and governance built in from the design.", p2t: "Backend & Data", p2d: "ETL, analysis and ML models: from reproducible benchmarks to dashboards that support decisions.", p3t: "Reliable AI systems", p3d: "I work next to the people who use the system: I learn the problem in its real context and take the solution from prototype to production.", xpHint: "Click an experience to see the details. Overlapping bars are simultaneous activities."
     }
   };
   const UI = {
@@ -86,7 +90,10 @@
     best: { pt: "Melhor trecho", en: "Best match" }, others: { pt: "Ranking da recuperação", en: "Retrieval ranking" },
     openProj: { pt: "Abrir projeto", en: "Open project" }, goSec: { pt: "Ir para a seção", en: "Go to section" },
     unknownCmd: { pt: "comando não encontrado. Digite help.", en: "command not found. Type help." },
-    details: { pt: "Ver detalhes", en: "View details" }
+    details: { pt: "Ver detalhes", en: "View details" },
+    work: { pt: "Trabalho", en: "Work" }, research: { pt: "Pesquisa", en: "Research" }, volunteer: { pt: "Voluntariado", en: "Volunteer" }, lead: { pt: "Liderança", en: "Leadership" },
+    now: { pt: "atual", en: "present" }, related: { pt: "Projetos relacionados", en: "Related projects" },
+    seeProjects: { pt: (n, k) => `Ver ${n} projeto${n === 1 ? "" : "s"} de ${k} →`, en: (n, k) => `See ${n} ${k} project${n === 1 ? "" : "s"} →` }
   };
   const lang = () => window.currentLang;
   const tr = (o) => (typeof o === "string" ? o : o[lang()] || o.en);
@@ -133,7 +140,7 @@
     ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); revealIO.unobserve(e.target); } }), { threshold: 0.1 })
     : null;
   function reveal(root = document) {
-    $$(".sec-head, .card, .index-row, .panel-lead, .about > *, .stack, .writing > *, .contact > *", root).forEach((n, i) => {
+    $$(".sec-head, .card, .index-row, .panel-lead, .pillars article, .traits > div, .about > *, .xp, .stack, .writing > *, .contact > *", root).forEach((n, i) => {
       if (n.classList.contains("reveal")) return;
       n.classList.add("reveal");
       n.style.transitionDelay = Math.min(i % 6, 5) * 50 + "ms";
@@ -274,6 +281,7 @@
     reveal(grid);
   }
   search?.addEventListener("input", renderIndex);
+  function setFilter(k) { activeFilter = k; if (search) search.value = ""; renderFilters(); renderIndex(); $("#projects")?.scrollIntoView(); }
   const countProjects = (q) => PROJECTS.filter((p) => haystack(p).includes(q.toLowerCase())).length;
   function searchProjects(q) { activeFilter = "all"; if (search) search.value = q; renderFilters(); renderIndex(); $("#projects")?.scrollIntoView(); }
 
@@ -292,6 +300,17 @@
     requestAnimationFrame(() => requestAnimationFrame(() => wrap.classList.add("in")));
     return wrap;
   }
+  function buildVisual(v) {
+    const w = el("div", "visual visual-" + v.type);
+    if (v.type === "chain") v.items.forEach((t, i) => { if (i) w.append(el("i", null, "→")); w.append(el("span", null, t)); });
+    if (v.type === "compare") v.cols.forEach(([title, items], i) => { const c = el("div", i ? "on" : ""); c.append(el("b", null, title)); items.forEach((t) => c.append(el("span", null, t))); w.append(c); });
+    if (v.type === "fan") {
+      const a = el("div", "fan-from"); v.from.forEach((t, i) => { if (i) a.append(el("i", null, "→")); a.append(el("span", null, t)); });
+      const b = el("div", "fan-to"); v.to.forEach((t) => b.append(el("span", null, t)));
+      w.append(a, el("i", "fan-arrow", "→"), b);
+    }
+    return w;
+  }
   function openProject(id) {
     const p = PROJECTS.find((x) => x.id === id);
     if (!p || !dlg) return;
@@ -302,6 +321,7 @@
     if (p.metric) body.append(el("span", "metric", tr(p.metric)));
     if (p.detail) { const dl = el("dl", "detail"); tr(p.detail).forEach(([k, v]) => { const d = el("div"); d.append(el("dt", null, k), el("dd", null, v)); dl.append(d); }); body.append(dl); }
     if (p.chart) body.append(buildChart(p.chart));
+    if (p.visual) body.append(buildVisual(p.visual));
     const stack = el("div", "tags"); p.stack.forEach((s) => stack.append(el("span", "tag", s))); body.append(stack);
     const gh = p.repo && live.repos[p.repo];
     if (gh) body.append(el("p", "hint", `★ ${gh.stargazers_count} · ${ui("updated")} ${new Date(gh.pushed_at).toLocaleDateString(lang() === "pt" ? "pt-BR" : "en-US", { month: "short", year: "numeric" })}`));
@@ -423,12 +443,109 @@
   });
 
   /* ---------- timeline + stack ---------- */
-  const tl = $("[data-timeline]");
-  function paintTimeline() {
-    if (!tl) return;
-    tl.textContent = "";
-    (window.EXPERIENCE || []).forEach(([y, org, d]) => { const li = el("li"); li.append(el("time", null, y), el("strong", null, org), el("span", null, tr(d))); tl.append(li); });
+  /* ---------- hero system map ---------- */
+  const SYSTEM = window.SYSTEM || [];
+  const sysStage = $("[data-sys-stage]");
+  let sysI = 0, sysTimer = null;
+  function paintSystem() {
+    if (!sysStage) return;
+    sysStage.textContent = "";
+    const svg = sv("svg", { viewBox: "0 0 100 100", preserveAspectRatio: "none", class: "sys-lines", "aria-hidden": "true" });
+    const pts = SYSTEM.map((n) => `${n.x},${n.y}`).join(" ");
+    svg.append(sv("polyline", { points: pts, class: "sys-path" }), sv("polyline", { points: pts, class: "sys-flow" }));
+    sysStage.append(svg);
+    SYSTEM.forEach((n, i) => {
+      const b = el("button", "sys-node" + (i === sysI ? " active" : ""), n.k); b.type = "button";
+      b.style.left = n.x + "%"; b.style.top = n.y + "%";
+      const pick = () => { clearInterval(sysTimer); sysI = i; paintSystem(); };
+      b.addEventListener("click", pick); b.addEventListener("mouseenter", () => { if (sysI !== i) pick(); });
+      sysStage.append(b);
+    });
+    const n = SYSTEM[sysI], count = PROJECTS.filter((p) => p.tags.includes(n.filter)).length;
+    $("[data-sys-title]").textContent = n.k;
+    $("[data-sys-copy]").textContent = tr(n);
+    $("[data-sys-projects]").textContent = ui("seeProjects", count, ui(n.filter));
   }
+  $("[data-sys-projects]")?.addEventListener("click", () => setFilter(SYSTEM[sysI].filter));
+  if (sysStage && !reduceMotion) sysTimer = setInterval(() => { sysI = (sysI + 1) % SYSTEM.length; paintSystem(); }, 2800);
+
+  /* ---------- interactive experience timeline ---------- */
+  const XP = (window.EXPERIENCE || []).slice();
+  const xpChart = $("[data-xp-chart]"), xpDetail = $("[data-xp-detail]"), xpFilters = $("[data-xp-filters]");
+  const ym = (s) => { const [y, m] = s.split("-").map(Number); return y * 12 + (m - 1); };
+  const today = new Date(), nowM = today.getFullYear() * 12 + today.getMonth();
+  const xpStart = Math.min(...XP.map((e) => ym(e.start))), xpEnd = Math.max(nowM, ...XP.map((e) => (e.end ? ym(e.end) : nowM)));
+  const MONTHS = { pt: ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"], en: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"] };
+  const fmtM = (m) => `${MONTHS[lang()][m % 12]} ${Math.floor(m / 12)}`;
+  function period(e) {
+    const a = ym(e.start), b = e.end ? ym(e.end) : nowM, n = b - a + 1;
+    const dur = n >= 12 ? `${Math.floor(n / 12)} ${lang() === "pt" ? (n >= 24 ? "anos" : "ano") : (n >= 24 ? "yrs" : "yr")}${n % 12 ? ` ${n % 12} ${lang() === "pt" ? "m" : "mo"}` : ""}` : `${n} ${lang() === "pt" ? (n === 1 ? "mês" : "meses") : (n === 1 ? "month" : "months")}`;
+    return `${fmtM(a)}${a === b && e.end ? "" : " – " + (e.end ? fmtM(b) : ui("now"))} · ${dur}`;
+  }
+  // pack bars into lanes so simultaneous activities sit on different rows
+  const lanes = [];
+  XP.slice().sort((a, b) => ym(a.start) - ym(b.start)).forEach((e) => {
+    const s0 = ym(e.start), e0 = e.end ? ym(e.end) : nowM;
+    let l = lanes.findIndex((end) => end < s0);
+    if (l < 0) { l = lanes.length; lanes.push(0); }
+    lanes[l] = e0; e.lane = l;
+  });
+  let xpSel = XP[0]?.id, xpKind = "all";
+  function paintXp() {
+    if (!xpChart) return;
+    const cols = xpEnd - xpStart + 1;
+    xpChart.textContent = "";
+    xpChart.style.gridTemplateColumns = `repeat(${cols}, minmax(0, 1fr))`;
+    xpChart.style.gridTemplateRows = `auto repeat(${lanes.length}, 38px)`;
+    for (let m = xpStart; m <= xpEnd; m++) {
+      const c = m - xpStart + 1, isJan = m % 12 === 0, q = m % 3 === 0;
+      const t = el("span", "xp-tick" + (isJan || m === xpStart ? " year" : ""), isJan || m === xpStart ? String(Math.floor(m / 12)) : q ? MONTHS[lang()][m % 12] : "");
+      t.style.gridColumn = c; t.style.gridRow = 1; xpChart.append(t);
+      if (isJan) { const g = el("i", "xp-grid"); g.style.gridColumn = c; g.style.gridRow = `2 / ${lanes.length + 2}`; xpChart.append(g); }
+    }
+    const nowLine = el("i", "xp-now"); nowLine.style.gridColumn = nowM - xpStart + 1; nowLine.style.gridRow = `1 / ${lanes.length + 2}`; xpChart.append(nowLine);
+    XP.forEach((e) => {
+      const a = ym(e.start) - xpStart + 1, b = (e.end ? ym(e.end) : nowM) - xpStart + 2;
+      const bar = el("button", `xp-bar k-${e.kind}` + (e.id === xpSel ? " active" : "") + (xpKind !== "all" && xpKind !== e.kind ? " dim" : "") + (e.end ? "" : " open"));
+      bar.type = "button"; bar.style.gridColumn = `${a} / ${b}`; bar.style.gridRow = e.lane + 2;
+      bar.setAttribute("aria-label", `${tr(e.role)}, ${e.org}, ${period(e)}`); bar.title = `${e.short || e.org} · ${tr(e.role)}`;
+      if (b - a >= 3) bar.append(el("span", null, e.short || e.org));
+      bar.addEventListener("click", () => { xpSel = e.id; paintXp(); });
+      xpChart.append(bar);
+    });
+    if (xpFilters) {
+      xpFilters.textContent = "";
+      ["all", "work", "research", "volunteer", "lead"].forEach((k) => {
+        const c = el("button", `chip k-${k}` + (k === xpKind ? " active" : ""), ui(k)); c.type = "button";
+        c.addEventListener("click", () => { xpKind = k; const first = XP.find((e) => k === "all" || e.kind === k); if (first && k !== "all") xpSel = first.id; paintXp(); });
+        xpFilters.append(c);
+      });
+    }
+    const order = XP.filter((e) => xpKind === "all" || e.kind === xpKind);
+    const e = XP.find((x) => x.id === xpSel) || XP[0], idx = order.indexOf(e);
+    xpDetail.textContent = "";
+    const head = el("div", "xp-d-head");
+    const kick = el("p", "kicker"); kick.append(el("b", "dot k-" + e.kind), `${ui(e.kind)} · ${period(e)}`);
+    const nav2 = el("div", "xp-nav");
+    [["←", -1], ["→", 1]].forEach(([t, d]) => { const b = el("button", "tool", t); b.type = "button"; b.disabled = !order[idx + d]; b.setAttribute("aria-label", d < 0 ? "Previous" : "Next"); b.addEventListener("click", () => { xpSel = order[idx + d].id; paintXp(); }); nav2.append(b); });
+    head.append(kick, nav2);
+    const ul = el("ul"); tr(e.pts).forEach((t) => ul.append(el("li", null, t)));
+    xpDetail.append(head, el("h4", null, tr(e.role)), el("p", "xp-org", `${e.org} · ${tr(e.place)}`), ul);
+    const rel = (e.projects || []).map((id) => PROJECTS.find((p) => p.id === id)).filter(Boolean);
+    if (rel.length) {
+      const r = el("div", "xp-rel"); r.append(el("small", "kicker", ui("related")));
+      rel.forEach((p) => { const b = el("button", "chip", p.title + " →"); b.type = "button"; b.addEventListener("click", () => openProject(p.id)); r.append(b); });
+      xpDetail.append(r);
+    }
+  }
+  xpChart?.addEventListener("keydown", (ev) => {
+    if (ev.key !== "ArrowLeft" && ev.key !== "ArrowRight") return;
+    const order = XP.slice().sort((a, b) => ym(a.start) - ym(b.start)), i = order.findIndex((x) => x.id === xpSel), n = order[i + (ev.key === "ArrowRight" ? 1 : -1)];
+    if (n) { ev.preventDefault(); xpSel = n.id; paintXp(); $(".xp-bar.active", xpChart)?.focus(); }
+  });
+  let xpScrolled = false;
+  const paintTimeline = () => { paintXp(); if (!xpScrolled && xpChart) { xpScrolled = true; xpChart.parentElement.scrollLeft = xpChart.scrollWidth; } };
+
   const TECH = {
     Languages: { Python: ["serviços de IA, ETL, automação, experimentos de RAG", "AI services, ETL, automation, RAG experiments"], Java: ["serviços de backend, sistemas Spring Boot", "backend services, Spring Boot systems"], Go: ["plataforma web de bem-estar corporativo", "corporate wellness web platform"], SQL: ["modelagem PostgreSQL, analytics, recuperação", "PostgreSQL modeling, analytics, retrieval workflows"], TypeScript: ["interfaces web e frontends tipados", "web interfaces and typed frontends"] },
     Backend: { FastAPI: ["MLKD AI Portal, APIs de serviços de IA", "MLKD AI Portal, AI service APIs"], Flask: ["APIs leves e protótipos", "lightweight web APIs and prototypes"], "Spring Boot": ["serviços Java e sistemas institucionais", "Java backend services and institutional systems"], REST: ["contratos de integração entre produto e dados", "integration contracts across product and data services"] },
@@ -465,14 +582,16 @@
   const hist = []; let hIdx = 0;
   const out = (text, cls) => { const p = el("p", cls || "", text); termOut.append(p); termOut.scrollTop = termOut.scrollHeight; };
   const COMMANDS = {
-    help: () => out("help · whoami · projects [filter] · open <id> · skills · ask <question> · play · github · contact · theme · lang · clear"),
-    whoami: () => out("João Victor Rikio Enomoto — Software Engineering student, Brasília-DF. AI Engineering, RAG, ML pipelines, data-driven apps."),
+    help: () => out("help · whoami · motto · experience · projects [filter] · open <id> · skills · ask <question> · play · github · contact · theme · lang · clear"),
+    whoami: () => out("João Victor Rikio Enomoto — AI Engineer · Data Scientist · Forward Deployed Engineer. Brasília, Brazil."),
     skills: () => Object.entries(TECH).forEach(([g, items]) => out(g.padEnd(12) + Object.keys(items).join(" · "))),
     projects: (a) => { PROJECTS.filter((p) => !a[0] || p.tags.includes(a[0])).forEach((p) => out(`${p.id.padEnd(15)} ${p.title}`)); out("→ open <id> · filters: " + FILTERS.slice(1).join(", "), "dim"); },
     open: (a) => { const p = PROJECTS.find((x) => x.id === a[0]); p ? (out("opening " + p.title + "…"), openProject(p.id)) : out("unknown id. Run: projects"); },
     ask: (a) => { const q = a.join(" "); if (!q) return out("usage: ask <question>"); const r = retrieve(q); if (!r.ranked.length) return out(ui("noMatch")); r.ranked.slice(0, 3).forEach((x, i) => out(`${i + 1}. [${x.score.toFixed(2)}] ${x.d.title} — ${x.d.shown().slice(0, 100)}`)); },
     play: () => { out("loading Wumpus World…"); setTab("wumpus"); },
     github: () => { out("opening github.com/enoGuarana …"); open("https://github.com/enoGuarana", "_blank", "noopener"); },
+    experience: () => XP.forEach((e) => out(`${period(e).split(" · ")[0].padEnd(22)} ${tr(e.role)} @ ${e.short || e.org}`)),
+    motto: () => { out("Non attendere il destino. Costruiscilo."); out(I18N[lang()].mottoTr, "dim"); },
     contact: () => { out("LinkedIn  linkedin.com/in/joaoenomoto"); out("GitHub    github.com/enoGuarana"); },
     theme: () => { $("[data-theme-toggle]").click(); out("theme: " + document.documentElement.dataset.theme); },
     lang: () => { langToggle.click(); out("lang: " + lang()); },
@@ -502,7 +621,7 @@
   let palItems = [], palSel = 0;
   const jump = (h) => () => { location.hash = h; route(); };
   const buildPalette = () => [
-    ...[["#top", "Home"], ["#ask", "Ask my portfolio"], ["#work", "Selected work"], ["#projects", "Full project index"], ["#wumpus", "Play Wumpus World"], ["#rag", "RAG pipeline"], ["#terminal", "Terminal"], ["#about", "About"], ["#writing", "Writing & talks"], ["#contact", "Contact"]]
+    ...[["#top", "Home"], ["#ask", "Ask my portfolio"], ["#systems", "What I build"], ["#work", "Selected work"], ["#projects", "Full project index"], ["#wumpus", "Play Wumpus World"], ["#rag", "RAG pipeline"], ["#terminal", "Terminal"], ["#about", "About"], ["#writing", "Writing & talks"], ["#contact", "Contact"]]
       .map(([h, l]) => ({ group: "Go to", label: l, run: jump(h) })),
     ...PROJECTS.map((p) => ({ group: "Project", label: p.title, hint: p.stack.join(" "), run: () => openProject(p.id) })),
     { group: "Action", label: "Toggle theme", run: () => $("[data-theme-toggle]").click() },
@@ -542,6 +661,28 @@
   pal?.addEventListener("click", (e) => { if (e.target === pal) closePalette(); });
   $$("[data-palette-open]").forEach((b) => b.addEventListener("click", openPalette));
 
+  /* ---------- motto: decode effect ---------- */
+  const mottoEl = $("[data-motto]");
+  if (mottoEl) {
+    const GLYPHS = "01<>/{}[]#$%&*+=_";
+    const run = () => {
+      mottoEl.classList.add("on");
+      if (reduceMotion) return;
+      $$("[data-scramble]", mottoEl).forEach((node, k) => {
+        const target = node.dataset.scramble, t0 = performance.now() + k * 700, dur = 1100;
+        const step = (t) => {
+          const p = Math.max(0, Math.min(1, (t - t0) / dur)), done = Math.floor(p * target.length);
+          node.textContent = target.split("").map((ch, i) => (i < done || ch === " " ? ch : GLYPHS[Math.floor(Math.random() * GLYPHS.length)])).join("");
+          if (p < 1) requestAnimationFrame(step); else node.textContent = target;
+        };
+        requestAnimationFrame(step);
+      });
+    };
+    "IntersectionObserver" in window
+      ? new IntersectionObserver((es, io) => { if (es[0].isIntersecting) { run(); io.disconnect(); } }, { threshold: 0.4 }).observe(mottoEl)
+      : run();
+  }
+
   /* ---------- hash routing (deep links) ---------- */
   function route() {
     const h = location.hash.slice(1);
@@ -554,7 +695,7 @@
 
   /* ---------- boot ---------- */
   function refresh() {
-    renderFeatured(); renderFilters(); renderIndex(); paintRag(); paintTimeline(); paintTech();
+    renderFeatured(); renderFilters(); renderIndex(); paintRag(); paintTimeline(); paintTech(); paintSystem();
     if (search) search.placeholder = ui("search");
     if (openId && dlg?.open) openProject(openId);
   }

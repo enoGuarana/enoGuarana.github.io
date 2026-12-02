@@ -6,9 +6,9 @@ Static site: HTML, CSS and vanilla JavaScript, no build step and no framework.
 
 | File | What it holds |
 |---|---|
-| `index.html` | Page structure (hero, work, playground, about, writing, contact) |
+| `index.html` | Page structure (hero with system map, motto, roles, work, playground, about with timeline, writing, contact) |
 | `styles.css` | Design tokens (light and dark), layout and components |
-| `data.js` | Projects, experience and facts: the single source for the cards, index, search, terminal and palette |
+| `data.js` | Projects, experience (timeline), system map and facts: the single source for the cards, index, search, terminal and palette |
 | `app.js` | i18n (PT/EN), project explorer, in-browser TF-IDF retrieval, playground tabs, terminal, command palette |
 | `wumpus.js` | Playable Wumpus World with a propositional-logic agent that logs each inference |
 
