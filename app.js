@@ -44,6 +44,8 @@
       contactKicker: "Contato", contactTitle: "Vamos construir algo útil.",
       footNote: "Feito à mão em HTML, CSS e JavaScript. Sem framework.", backTop: "Voltar ao topo ↑",
       palHint: "Buscar ou ir para… (Ctrl+K)",
+      navRecs: "Recomendações", recKicker: "Recomendações", recTitle: "O que dizem quem trabalhou comigo.", letterK: "Carta de recomendação · INESC, Lisboa · 31 ago 2026", letterRole: "Professor Catedrático do Instituto Superior Técnico · Investigador Sénior do INESC · Líder do Grupo MLKD", letterCtx: "Sobre o estágio de julho de 2026 no grupo MLKD: reformulação e implementação de funcionalidades do site do grupo, da compreensão das necessidades dos investigadores à solução técnica.", recAll: "Ver todas no LinkedIn",
+      launchK: "Experimente agora", go1: "Jogar contra um agente lógico", go2: "Explorar o grafo de conexões", go3: "Percorrer a linha do tempo", go4: "Abrir a paleta de comandos", hvLabel: "minha participação", hvIdeas: "Ideias que defendi →",
       talkClip: "▶ Ver o trecho (56 s)", talkFull: "▶ Episódio completo", talkNote: "O vídeo só é carregado do LinkedIn ou do YouTube quando você clica.", talkTitle: "Como construir IA que entrega impacto real para as organizações?", talkDesc: "Participei do CIIA Talk ao lado do coordenador do CIIA, Ricardo Barros Sampaio, e do convidado Marlus Jungton, CEO da Ai4Sellers. Falamos da distância entre adotar ferramentas de IA e transformar de fato processos, pessoas e resultados.", ideasKicker: "Ideias que defendi, e como elas aparecem no que eu construo", ideasNote: "Ideias resumidas a partir do trecho publicado; não são citações literais.",
       navGraph: "Grafo", graphKicker: "Grafo de conexões", graphTitle: "Como experiências, projetos e tecnologias se conectam.", graphLead: "Cada nó é uma experiência, um projeto ou uma tecnologia. Arraste os nós, passe o mouse para ver as ligações e clique para abrir.",
       p3s: "Setor público · ONGs · Startups · Pesquisa", t1t: "Técnico", t1d: "Pipeline RAG soberano, mensageria com Kafka e ETL para um datalake nacional no Ministério dos Transportes.", t2t: "Comunicativo", t2d: "Palestras, minicursos e artigos; guias técnicos e treinamento institucional para adoção segura de IA no CIIA.", t3t: "Gestor", t3d: "Vice-presidente da UnDTECH, coordenando mais de 10 desenvolvedores com Scrum; tech lead de uma equipe de estudantes na Liia.", mottoTag: "lema", mottoTr: "Não espere o destino. Construa-o.", mottoWait: "✗ timeout: nada acontece", mottoOk: "✓ costruito",
@@ -76,6 +78,8 @@
       contactKicker: "Contact", contactTitle: "Let's build something useful.",
       footNote: "Hand-built with HTML, CSS and JavaScript. No framework.", backTop: "Back to top ↑",
       palHint: "Search or jump to… (Ctrl+K)",
+      navRecs: "References", recKicker: "Recommendations", recTitle: "What people I worked with say.", letterK: "Recommendation letter · INESC, Lisbon · 31 Aug 2026", letterRole: "Full Professor at Instituto Superior Técnico · Senior Researcher at INESC · Leader of the MLKD Group", letterCtx: "About the July 2026 internship with the MLKD group: redesign and implementation of features for the group's website, from understanding the researchers' needs to the technical solution. Original in Portuguese.", recAll: "See all on LinkedIn",
+      launchK: "Try it now", go1: "Play against a logic agent", go2: "Explore the connection graph", go3: "Walk through the timeline", go4: "Open the command palette", hvLabel: "my participation", hvIdeas: "Ideas I argued for →",
       talkClip: "▶ Watch the clip (56 s)", talkFull: "▶ Full episode", talkNote: "The video is only loaded from LinkedIn or YouTube when you click.", talkTitle: "How do we build AI that delivers real impact for organizations?", talkDesc: "I took part in CIIA Talk alongside CIIA coordinator Ricardo Barros Sampaio and guest Marlus Jungton, CEO of Ai4Sellers. We discussed the gap between adopting AI tools and actually transforming processes, people and outcomes. The conversation is in Portuguese.", ideasKicker: "Ideas I argued for, and where they show up in what I build", ideasNote: "Ideas summarised from the published clip; they are not verbatim quotes.",
       navGraph: "Graph", graphKicker: "Connection graph", graphTitle: "How experiences, projects and technologies connect.", graphLead: "Each node is an experience, a project or a technology. Drag the nodes, hover to see the links and click to open.",
       p3s: "Public sector · NGOs · Startups · Research", t1t: "Technical", t1d: "Sovereign RAG pipeline, Kafka messaging and ETL for a national datalake at the Ministry of Transport.", t2t: "Communicator", t2d: "Talks, mini-courses and articles; technical guides and institutional training for safe AI adoption at CIIA.", t3t: "Leader", t3d: "Vice President of UnDTECH, coordinating 10+ developers with Scrum; tech lead of a student team at Liia.", mottoTag: "motto", mottoTr: "Don't wait for destiny. Build it.", mottoWait: "✗ timeout: nothing happens", mottoOk: "✓ costruito",
@@ -96,7 +100,8 @@
     unknownCmd: { pt: "comando não encontrado. Digite help.", en: "command not found. Type help." },
     details: { pt: "Ver detalhes", en: "View details" },
     work: { pt: "Trabalho", en: "Work" }, research: { pt: "Pesquisa", en: "Research" }, volunteer: { pt: "Voluntariado", en: "Volunteer" }, lead: { pt: "Liderança", en: "Leadership" },
-    now: { pt: "atual", en: "present" }, related: { pt: "Projetos relacionados", en: "Related projects" },
+    now: { pt: "atual", en: "present" },
+    tech: { pt: "Técnico", en: "Technical" }, comm: { pt: "Comunicação", en: "Communication" }, team: { pt: "Colaboração", en: "Teamwork" }, related: { pt: "Projetos relacionados", en: "Related projects" },
     seeProjects: { pt: (n, k) => `Ver ${n} projeto${n === 1 ? "" : "s"} de ${k} →`, en: (n, k) => `See ${n} ${k} project${n === 1 ? "" : "s"} →` }
   };
   const lang = () => window.currentLang;
@@ -144,7 +149,7 @@
     ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); revealIO.unobserve(e.target); } }), { threshold: 0.1 })
     : null;
   function reveal(root = document) {
-    $$(".sec-head, .card, .index-row, .panel-lead, .pillars article, .traits > div, .graph, .talk, .about > *, .xp, .stack, .writing > *, .contact > *", root).forEach((n, i) => {
+    $$(".sec-head, .card, .index-row, .panel-lead, .pillars article, .traits > div, .graph, .talk, .letter, .rec, .about > *, .xp, .stack, .writing > *, .contact > *", root).forEach((n, i) => {
       if (n.classList.contains("reveal")) return;
       n.classList.add("reveal");
       n.style.transitionDelay = Math.min(i % 6, 5) * 50 + "ms";
@@ -625,7 +630,7 @@
   let palItems = [], palSel = 0;
   const jump = (h) => () => { location.hash = h; route(); };
   const buildPalette = () => [
-    ...[["#top", "Home"], ["#ask", "Ask my portfolio"], ["#systems", "What I build"], ["#work", "Selected work"], ["#projects", "Full project index"], ["#graph", "Connection graph"], ["#wumpus", "Play Wumpus World"], ["#rag", "RAG pipeline"], ["#terminal", "Terminal"], ["#about", "About"], ["#ciia-talk", "CIIA Talk"], ["#writing", "Writing & talks"], ["#contact", "Contact"]]
+    ...[["#top", "Home"], ["#ask", "Ask my portfolio"], ["#systems", "What I build"], ["#work", "Selected work"], ["#projects", "Full project index"], ["#graph", "Connection graph"], ["#wumpus", "Play Wumpus World"], ["#rag", "RAG pipeline"], ["#terminal", "Terminal"], ["#about", "About"], ["#recs", "Recommendations"], ["#ciia-talk", "CIIA Talk"], ["#writing", "Writing & talks"], ["#contact", "Contact"]]
       .map(([h, l]) => ({ group: "Go to", label: l, run: jump(h) })),
     ...PROJECTS.map((p) => ({ group: "Project", label: p.title, hint: p.stack.join(" "), run: () => openProject(p.id) })),
     { group: "Action", label: "Toggle theme", run: () => $("[data-theme-toggle]").click() },
@@ -665,6 +670,32 @@
   pal?.addEventListener("click", (e) => { if (e.target === pal) closePalette(); });
   $$("[data-palette-open]").forEach((b) => b.addEventListener("click", openPalette));
 
+  /* ---------- recommendations ---------- */
+  const recsEl = $("[data-recs]"), recFilters = $("[data-rec-filters]");
+  let recKind = "all";
+  function paintRecs() {
+    if (!recsEl) return;
+    const RECS = window.RECS || [];
+    recFilters.textContent = "";
+    ["all", "tech", "comm", "lead", "team"].forEach((k) => {
+      const n = RECS.filter((r) => k === "all" || r.tags.includes(k)).length;
+      const b = el("button", "chip" + (k === recKind ? " active" : ""), `${ui(k)} · ${n}`); b.type = "button";
+      b.addEventListener("click", () => { recKind = k; paintRecs(); });
+      recFilters.append(b);
+    });
+    recsEl.textContent = "";
+    RECS.filter((r) => recKind === "all" || r.tags.includes(recKind)).forEach((r) => {
+      const c = el("figure", "rec"), q = el("blockquote"); q.lang = r.lang;
+      q.append(el("p", null, "“" + r.quote + "”"));
+      if (r.more) { const m = el("p", "rec-more", "“" + r.more + "”"); q.append(m); }
+      const cap = el("figcaption"); cap.append(el("b", null, r.name), el("span", null, r.role), el("small", null, tr(r.rel)));
+      const tags = el("div", "rec-tags"); r.tags.forEach((t) => tags.append(el("span", "tag" + (t === recKind ? " on" : ""), ui(t))));
+      c.append(q, cap, tags);
+      recsEl.append(c);
+    });
+    reveal(recsEl);
+  }
+
   /* ---------- CIIA Talk: ideas + click-to-load video ---------- */
   const ideasEl = $("[data-ideas]");
   function paintIdeas() {
@@ -686,26 +717,122 @@
     slot.textContent = ""; slot.classList.add("loaded", "is-" + b.dataset.embed); slot.append(f);
   }));
 
-  /* ---------- motto: decode effect ---------- */
-  const mottoEl = $("[data-motto]");
-  if (mottoEl) {
-    const GLYPHS = "01<>/{}[]#$%&*+=_";
-    const run = () => {
-      mottoEl.classList.add("on");
-      if (reduceMotion) return;
-      $$("[data-scramble]", mottoEl).forEach((node, k) => {
-        const target = node.dataset.scramble, t0 = performance.now() + k * 700, dur = 1100;
-        const step = (t) => {
-          const p = Math.max(0, Math.min(1, (t - t0) / dur)), done = Math.floor(p * target.length);
-          node.textContent = target.split("").map((ch, i) => (i < done || ch === " " ? ch : GLYPHS[Math.floor(Math.random() * GLYPHS.length)])).join("");
-          if (p < 1) requestAnimationFrame(step); else node.textContent = target;
-        };
-        requestAnimationFrame(step);
+  /* ---------- hero: motto wall, network, typed roles, launchers, clock, video ---------- */
+  const hero = $("[data-hero]");
+  if (hero) {
+    // motto as an interactive wall of glyphs: decodes on load, re-scrambles near the cursor
+    const wall = $("[data-hero-motto]"), GLYPHS = "01<>/{}[]#$%&*+=_";
+    const LINES = ["NON ATTENDERE", "IL DESTINO.", "COSTRUISCILO."], chars = [];
+    LINES.forEach((line, li) => {
+      const row = el("span", "ml" + (li === 2 ? " hl" : ""));
+      line.split("").forEach((ch) => { const c = el("i", "mc", ch === " " ? " " : ch); row.append(c); if (ch !== " ") chars.push({ el: c, ch, until: 0 }); });
+      wall.append(row);
+    });
+    const rg = () => GLYPHS[Math.floor(Math.random() * GLYPHS.length)];
+    let wallRaf = null, lastFlip = 0;
+    function wallLoop(t) {
+      let active = false;
+      const flip = t - lastFlip > 55; if (flip) lastFlip = t;
+      chars.forEach((c) => {
+        if (c.until > t) { active = true; if (flip) c.el.textContent = rg(); }
+        else if (c.hot) { c.hot = false; c.el.textContent = c.ch; c.el.classList.remove("hot"); }
       });
-    };
-    "IntersectionObserver" in window
-      ? new IntersectionObserver((es, io) => { if (es[0].isIntersecting) { run(); io.disconnect(); } }, { threshold: 0.4 }).observe(mottoEl)
-      : run();
+      wallRaf = active ? requestAnimationFrame(wallLoop) : null;
+    }
+    const kick = () => { if (!wallRaf) wallRaf = requestAnimationFrame(wallLoop); };
+    function decode() {
+      const t = performance.now();
+      chars.forEach((c, i) => { c.until = t + 350 + i * 45; c.hot = true; c.el.classList.add("hot"); });
+      kick();
+    }
+    if (!reduceMotion) {
+      decode();
+      let rects = null;
+      const measure = () => { const h0 = hero.getBoundingClientRect(); rects = chars.map((c) => { const r = c.el.getBoundingClientRect(); return [r.left - h0.left + r.width / 2, r.top - h0.top + r.height / 2]; }); };
+      addEventListener("resize", () => { rects = null; });
+      hero.addEventListener("pointermove", (e) => {
+        if (!rects) measure();
+        const h0 = hero.getBoundingClientRect(), x = e.clientX - h0.left, y = e.clientY - h0.top, t = performance.now();
+        hero.style.setProperty("--gx", x + "px"); hero.style.setProperty("--gy", y + "px");
+        const rad = Math.max(90, h0.width * 0.09);
+        chars.forEach((c, i) => { if (Math.hypot(rects[i][0] - x, rects[i][1] - y) < rad) { c.until = t + 420 + Math.random() * 380; if (!c.hot) { c.hot = true; c.el.classList.add("hot"); } } });
+        kick();
+      }, { passive: true });
+      hero.addEventListener("click", (e) => { if (!e.target.closest("a, button, input, form, figure, .answer-box")) decode(); });
+    }
+
+    // network of nodes behind the motto
+    const cv = $("[data-hero-net]");
+    if (cv && cv.getContext && !reduceMotion) {
+      const ctx = cv.getContext("2d"); let w = 0, hh = 0, pts = [], raf = null, vis = true; const mouse = { x: -999, y: -999 };
+      const size = () => { const r = hero.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); w = r.width; hh = r.height; cv.width = w * d; cv.height = hh * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+        pts = Array.from({ length: Math.min(80, Math.round(w * hh / 15000)) }, () => ({ x: Math.random() * w, y: Math.random() * hh, vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3 })); };
+      const frame = () => {
+        ctx.clearRect(0, 0, w, hh);
+        for (const p of pts) { p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > hh) p.vy *= -1; ctx.fillStyle = "rgba(143,188,255,.55)"; ctx.beginPath(); ctx.arc(p.x, p.y, 1.5, 0, 6.3); ctx.fill(); }
+        for (let i = 0; i < pts.length; i++) {
+          const a = pts[i];
+          for (let j = i + 1; j < pts.length; j++) { const b = pts[j], d = Math.hypot(a.x - b.x, a.y - b.y); if (d < 130) { ctx.strokeStyle = `rgba(143,188,255,${(1 - d / 130) * .16})`; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); } }
+          const dm = Math.hypot(a.x - mouse.x, a.y - mouse.y);
+          if (dm < 190) { ctx.strokeStyle = `rgba(255,255,255,${(1 - dm / 190) * .55})`; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke(); }
+        }
+        raf = vis && !document.hidden ? requestAnimationFrame(frame) : null;
+      };
+      const start = () => { if (!raf && vis && !document.hidden) raf = requestAnimationFrame(frame); };
+      size(); start();
+      addEventListener("resize", size);
+      hero.addEventListener("pointermove", (e) => { const r = hero.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; }, { passive: true });
+      hero.addEventListener("pointerleave", () => { mouse.x = mouse.y = -999; });
+      document.addEventListener("visibilitychange", start);
+      new IntersectionObserver((es) => { vis = es[0].isIntersecting; start(); }).observe(hero);
+    }
+
+    // typed roles
+    const typed = $("[data-typed]"), ROLES = ["AI Engineer", "Data Scientist", "Forward Deployed Engineer"];
+    if (typed && !reduceMotion) {
+      let ri = 0, ci = ROLES[0].length, del = true;
+      const tick = () => {
+        const word = ROLES[ri]; ci += del ? -1 : 1; typed.textContent = word.slice(0, ci);
+        let wait = del ? 32 : 62;
+        if (!del && ci === word.length) { del = true; wait = 1900; } else if (del && ci === 0) { del = false; ri = (ri + 1) % ROLES.length; wait = 280; }
+        setTimeout(tick, wait);
+      };
+      setTimeout(tick, 2200);
+    } else if (typed) typed.textContent = ROLES.join(" · ");
+
+    // launchers
+    $$("[data-go]", hero).forEach((b) => b.addEventListener("click", () => {
+      const g = b.dataset.go;
+      if (g === "palette") return openPalette();
+      if (!setTab(g.slice(1), true)) $(g)?.scrollIntoView();
+    }));
+
+    // Brasília clock + build bar
+    const clock = $("[data-clock]");
+    if (clock) { const fmt = new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo", hour: "2-digit", minute: "2-digit", second: "2-digit" }); const up = () => { clock.textContent = fmt.format(new Date()); }; up(); setInterval(up, 1000); }
+    requestAnimationFrame(() => hero.classList.add("on"));
+
+    // video: a local clip if the file exists, otherwise the full episode from YouTube
+    const hvFrame = $("[data-hv-frame]"), hvBox = $("[data-hero-video]"), snd = $("[data-hv-sound]");
+    if (hvFrame) {
+      const useYoutube = () => {
+        const f = document.createElement("iframe");
+        f.src = `https://www.youtube-nocookie.com/embed/Ge8bnZswxsk?autoplay=${reduceMotion ? 0 : 1}&mute=1&playsinline=1&rel=0`;
+        f.title = "CIIA Talk"; f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true; hvFrame.append(f);
+      };
+      const useClip = () => {
+        const v = document.createElement("video");
+        v.src = "assets/ciia-talk.mp4"; v.muted = true; v.loop = true; v.playsInline = true; v.preload = "metadata"; v.controls = reduceMotion; v.setAttribute("aria-label", "CIIA Talk");
+        hvFrame.append(v); hvBox.classList.add("portrait");
+        if (!reduceMotion) { v.autoplay = true; v.play?.().catch(() => { v.controls = true; }); new IntersectionObserver((es) => { es[0].isIntersecting ? v.play().catch(() => {}) : v.pause(); }, { threshold: 0.25 }).observe(v); }
+        snd.hidden = false;
+        const paint = () => { snd.textContent = v.muted ? "🔇 " + (lang() === "pt" ? "Ativar som" : "Unmute") : "🔊 " + (lang() === "pt" ? "Silenciar" : "Mute"); };
+        snd.addEventListener("click", () => { v.muted = !v.muted; if (!v.muted) v.play().catch(() => {}); paint(); });
+        v.addEventListener("click", () => (v.paused ? v.play() : v.pause()));
+        addEventListener("langchange", paint); paint();
+      };
+      fetch("assets/ciia-talk.mp4", { method: "HEAD" }).then((r) => (r.ok && /video/.test(r.headers.get("content-type") || "") ? useClip() : useYoutube())).catch(useYoutube);
+    }
   }
 
   /* ---------- hash routing (deep links) ---------- */
@@ -725,7 +852,7 @@
 
   /* ---------- boot ---------- */
   function refresh() {
-    renderFeatured(); renderFilters(); renderIndex(); paintRag(); paintTimeline(); paintTech(); paintSystem(); paintIdeas();
+    renderFeatured(); renderFilters(); renderIndex(); paintRag(); paintTimeline(); paintTech(); paintSystem(); paintIdeas(); paintRecs();
     if (search) search.placeholder = ui("search");
     if (openId && dlg?.open) openProject(openId);
   }

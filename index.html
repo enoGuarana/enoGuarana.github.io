@@ -36,6 +36,7 @@
         <a href="#graph" data-i18n="navGraph">Grafo</a>
         <a href="#playground" data-i18n="navPlay">Playground</a>
         <a href="#about" data-i18n="navAbout">Sobre</a>
+        <a href="#recs" data-i18n="navRecs">Recomendações</a>
         <a href="#writing" data-i18n="navWriting">Escrita</a>
         <a href="#contact" data-i18n="navContact">Contato</a>
       </nav>
@@ -48,28 +49,41 @@
     </header>
 
     <main id="top">
-      <section class="hero">
-        <div class="hero-grid">
-          <div class="hero-copy">
-            <p class="kicker roles"><span>AI Engineer</span><span>Data Scientist</span><span>Forward Deployed Engineer</span></p>
-            <h1>João Enomoto</h1>
-            <p class="lead" data-i18n="heroLead">Desenvolvo sistemas de IA aplicada, backend e infraestrutura de dados com foco em soluções confiáveis, escaláveis e auditáveis.</p>
-            <div class="hero-actions">
-              <a class="btn solid" href="#work" data-i18n="heroProjects">Ver projetos</a>
-              <a class="btn" href="https://github.com/enoGuarana" target="_blank" rel="noreferrer">GitHub</a>
-              <a class="btn" href="https://www.linkedin.com/in/joaoenomoto/" target="_blank" rel="noreferrer">LinkedIn</a>
-              <a class="btn" href="cv.html">CV</a>
+      <section class="hero" data-hero>
+        <canvas class="hero-net" data-hero-net aria-hidden="true"></canvas>
+        <div class="hero-motto" data-hero-motto aria-hidden="true"></div>
+        <div class="hero-glow" aria-hidden="true"></div>
+        <p class="sr-only" lang="it">Lema: Non attendere il destino. Costruiscilo.</p>
+        <div class="hero-in">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="status"><i></i>Software Engineer · Mirante Tecnologia</p>
+              <h1>João Enomoto</h1>
+              <p class="role-line"><span>&gt;</span> <b data-typed>AI Engineer</b><i class="caret" aria-hidden="true"></i></p>
+              <p class="lead" data-i18n="heroLead">Construo sistemas de IA e de dados e levo do protótipo à produção, ao lado de quem vai usar. Técnico na execução, claro na comunicação e à vontade liderando equipes.</p>
+              <div class="hero-actions">
+                <a class="btn solid" href="#work" data-i18n="heroProjects">Ver projetos</a>
+                <a class="btn" href="https://github.com/enoGuarana" target="_blank" rel="noreferrer">GitHub</a>
+                <a class="btn" href="https://www.linkedin.com/in/joaoenomoto/" target="_blank" rel="noreferrer">LinkedIn</a>
+                <a class="btn" href="cv.html">CV</a>
+              </div>
+              <div class="launch">
+                <span class="kicker" data-i18n="launchK">Experimente agora</span>
+                <button type="button" data-go="#wumpus"><b>01</b><span data-i18n="go1">Jogar contra um agente lógico</span></button>
+                <button type="button" data-go="#graph"><b>02</b><span data-i18n="go2">Explorar o grafo de conexões</span></button>
+                <button type="button" data-go="#timeline"><b>03</b><span data-i18n="go3">Percorrer a linha do tempo</span></button>
+                <button type="button" data-go="palette"><b>⌘K</b><span data-i18n="go4">Abrir a paleta de comandos</span></button>
+              </div>
             </div>
+            <figure class="hv" data-hero-video>
+              <figcaption class="hv-bar"><i class="live"></i><b>CIIA Talk</b><span data-i18n="hvLabel">minha participação</span></figcaption>
+              <div class="hv-frame" data-hv-frame></div>
+              <div class="hv-foot">
+                <button class="tool" type="button" data-hv-sound hidden>🔇</button>
+                <a class="link-btn" href="#ciia-talk" data-i18n="hvIdeas">Ideias que defendi →</a>
+              </div>
+            </figure>
           </div>
-          <div class="sysmap" data-sysmap aria-label="Interactive system diagram">
-            <div class="sysmap-stage" data-sys-stage></div>
-            <div class="sysmap-readout">
-              <span class="kicker" data-sys-title>DATA</span>
-              <p data-sys-copy></p>
-              <button class="link-btn" type="button" data-sys-projects></button>
-            </div>
-          </div>
-        </div>
 
         <form class="ask" id="ask" data-ask-form>
           <label class="kicker" for="ask-q" data-i18n="askLabel">Pergunte ao portfólio</label>
@@ -86,16 +100,11 @@
           <p class="hint" data-i18n="askHint">Busca TF-IDF + cosseno rodando no seu navegador. Sem LLM, sem servidor.</p>
         </form>
         <div class="ask-out" data-ask-out aria-live="polite"></div>
-      </section>
 
-      <section class="motto" id="motto" data-motto aria-label="Motto">
-        <div class="motto-in">
-          <p class="motto-tag">// <span data-i18n="mottoTag">lema</span></p>
-          <p class="motto-text" lang="it" aria-label="Non attendere il destino. Costruiscilo."><span data-scramble="Non attendere il destino.">Non attendere il destino.</span> <span class="hl" data-scramble="Costruiscilo.">Costruiscilo.</span><i class="caret" aria-hidden="true"></i></p>
-          <p class="motto-tr" data-i18n="mottoTr">Não espere o destino. Construa-o.</p>
-          <div class="motto-log" aria-hidden="true">
-            <p><b>$</b> destino --wait <em data-i18n="mottoWait">✗ timeout: nada acontece</em></p>
-            <p><b>$</b> destino --build <span class="motto-bar"><i></i></span> <em class="ok" data-i18n="mottoOk">✓ costruito</em></p>
+          <div class="hud" aria-label="Status">
+            <span><b>BSB</b> <span data-clock>--:--:--</span></span>
+            <span class="hud-build">$ destino --build <span class="motto-bar"><i></i></span> <em>✓ costruito</em></span>
+            <span class="hud-motto"><b>// <span data-i18n="mottoTag">lema</span></b> <span lang="it">Non attendere il destino. Costruiscilo.</span> <em data-i18n="mottoTr">Não espere o destino. Construa-o.</em></span>
           </div>
         </div>
       </section>
@@ -104,6 +113,14 @@
         <div class="sec-head">
           <p class="kicker" data-i18n="buildKicker">O que eu faço</p>
           <h2 data-i18n="buildTitle">Sistemas que conectam IA, dados e produto.</h2>
+        </div>
+        <div class="sysmap wide" data-sysmap aria-label="Interactive system diagram">
+          <div class="sysmap-stage" data-sys-stage></div>
+          <div class="sysmap-readout">
+            <span class="kicker" data-sys-title>DATA</span>
+            <p data-sys-copy></p>
+            <button class="link-btn" type="button" data-sys-projects></button>
+          </div>
         </div>
         <div class="pillars">
           <article><span>01</span><h3>AI Engineer</h3><p data-i18n="p1d">RAG, agentes e aplicações com LLM, com avaliação, rastreabilidade e governança desde o desenho.</p><small>RAG · Agents · pgvector · FAISS · LiteLLM</small></article>
@@ -220,7 +237,7 @@
             </div>
           </div>
         </div>
-        <div class="xp" data-xp>
+        <div class="xp" id="timeline" data-xp>
           <div class="xp-head"><h3 data-i18n="expTitle">Linha do tempo</h3><div class="chips" data-xp-filters></div></div>
           <p class="hint" data-i18n="xpHint">Clique em uma experiência para ver os detalhes. Barras sobrepostas são atividades simultâneas.</p>
           <div class="xp-scroll"><div class="xp-chart" data-xp-chart tabindex="0" role="group" aria-label="Experience timeline"></div></div>
@@ -233,6 +250,27 @@
             <aside class="tech-readout"><span class="kicker" data-tech-title>RAG</span><p data-tech-copy></p><button class="btn" type="button" data-tech-projects hidden></button></aside>
           </div>
         </div>
+      </section>
+
+      <section class="section" id="recs">
+        <div class="sec-head">
+          <p class="kicker" data-i18n="recKicker">Recomendações</p>
+          <h2 data-i18n="recTitle">O que dizem quem trabalhou comigo.</h2>
+        </div>
+        <figure class="letter">
+          <div class="letter-head"><span class="kicker" data-i18n="letterK">Carta de recomendação · INESC, Lisboa · 31 ago 2026</span></div>
+          <blockquote lang="pt-PT">
+            <p class="letter-big">“O resultado foi, em todos os aspetos, excelente.”</p>
+            <p>“Revelou iniciativa, sentido de responsabilidade, rigor na execução e uma notável facilidade de integração na equipa, tendo mantido sempre uma comunicação clara e uma atitude construtiva.”</p>
+          </blockquote>
+          <figcaption><b>Arlindo Oliveira</b><span data-i18n="letterRole">Professor Catedrático do Instituto Superior Técnico · Investigador Sénior do INESC · Líder do Grupo MLKD</span></figcaption>
+          <p class="letter-ctx" data-i18n="letterCtx">Sobre o estágio de julho de 2026 no grupo MLKD: reformulação e implementação de funcionalidades do site do grupo, da compreensão das necessidades dos investigadores à solução técnica.</p>
+        </figure>
+        <div class="rec-tools">
+          <div class="chips" data-rec-filters role="group" aria-label="Filters"></div>
+          <a class="link" href="https://www.linkedin.com/in/joaoenomoto/details/recommendations/" target="_blank" rel="noreferrer"><span data-i18n="recAll">Ver todas no LinkedIn</span> ↗</a>
+        </div>
+        <div class="recs" data-recs></div>
       </section>
 
       <section class="section" id="writing">
