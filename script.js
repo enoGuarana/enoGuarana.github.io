@@ -1,6 +1,8 @@
 const translations = {
   pt: {
-    navWork: "Projetos",
+    navWork: "Cases",
+    navProjects: "Projetos",
+    navAsk: "Pergunte",
     navSystems: "Sistemas",
     navExperience: "Experiência",
     navStack: "Stack",
@@ -14,10 +16,27 @@ const translations = {
     workKicker: "Selected Work",
     workTitle: "Projetos apresentados como decisões de engenharia.",
     expKicker: "Experience",
-    expTitle: "Trajetória em software, IA e pesquisa aplicada."
+        expTitle: "Trajetória em software, IA e pesquisa aplicada.",
+    projKicker: "Projetos",
+    projTitle: "Explore tudo o que construí.",
+    projLead: "Filtre por tema, busque por tecnologia e abra qualquer projeto para ver detalhes.",
+    askKicker: "Pergunte ao portfólio",
+    askTitle: "Um RAG de verdade, rodando no seu navegador.",
+    askLead: "Sua pergunta é tokenizada, comparada por TF-IDF e similaridade de cosseno com meus projetos e o resultado é ranqueado. Sem LLM e sem servidor: é a etapa de recuperação de um RAG, à vista.",
+    askBtn: "Perguntar",
+    termKicker: "Terminal",
+    termTitle: "Prefere a linha de comando?",
+    termHint: "Digite help. Tab completa, ↑ repete comandos.",
+    statRepos: "repositórios públicos",
+    statFeatured: "projetos em destaque",
+    statTeam: "colaborações em equipe",
+    statStars: "estrelas no GitHub",
+    palHint: "Buscar ou ir para… (Ctrl+K)"
   },
   en: {
-    navWork: "Work",
+    navWork: "Cases",
+    navProjects: "Projects",
+    navAsk: "Ask",
     navSystems: "Systems",
     navExperience: "Experience",
     navStack: "Stack",
@@ -31,7 +50,22 @@ const translations = {
     workKicker: "Selected Work",
     workTitle: "Projects framed as engineering decisions.",
     expKicker: "Experience",
-    expTitle: "A path through software, AI and applied research."
+        expTitle: "A path through software, AI and applied research.",
+    projKicker: "Projects",
+    projTitle: "Explore everything I have built.",
+    projLead: "Filter by topic, search by technology and open any project for details.",
+    askKicker: "Ask my portfolio",
+    askTitle: "A real RAG, running in your browser.",
+    askLead: "Your question is tokenised, scored with TF-IDF and cosine similarity against my projects, and the results are ranked. No LLM and no server: it is the retrieval step of a RAG, made visible.",
+    askBtn: "Ask",
+    termKicker: "Terminal",
+    termTitle: "Prefer the command line?",
+    termHint: "Type help. Tab completes, ↑ repeats commands.",
+    statRepos: "public repositories",
+    statFeatured: "featured projects",
+    statTeam: "team collaborations",
+    statStars: "GitHub stars",
+    palHint: "Search or jump to… (Ctrl+K)"
   }
 };
 
@@ -109,21 +143,38 @@ if (navToggle && nav) {
   });
 }
 
+const savedTheme = localStorage.getItem("theme");
+if (savedTheme) document.documentElement.dataset.theme = savedTheme;
 themeToggle?.addEventListener("click", () => {
   const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
   document.documentElement.dataset.theme = next;
+  localStorage.setItem("theme", next);
 });
 
-let currentLang = "pt";
-langToggle?.addEventListener("click", () => {
-  currentLang = currentLang === "pt" ? "en" : "pt";
-  document.documentElement.lang = currentLang === "pt" ? "pt-BR" : "en";
-  langToggle.textContent = currentLang === "pt" ? "EN" : "PT";
+window.currentLang = localStorage.getItem("lang") ||
+  (navigator.language && navigator.language.toLowerCase().startsWith("pt") ? "pt" : "en");
+
+function applyLang() {
+  const lang = window.currentLang;
+  document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+  if (langToggle) langToggle.textContent = lang === "pt" ? "EN" : "PT";
   document.querySelectorAll("[data-i18n]").forEach((node) => {
-    const key = node.dataset.i18n;
-    if (translations[currentLang][key]) node.textContent = translations[currentLang][key];
+    const value = translations[lang][node.dataset.i18n];
+    if (value) node.textContent = value;
   });
+  document.querySelectorAll("[data-i18n-placeholder]").forEach((node) => {
+    const value = translations[lang][node.dataset.i18nPlaceholder];
+    if (value) node.placeholder = value;
+  });
+  window.dispatchEvent(new Event("langchange"));
+}
+
+langToggle?.addEventListener("click", () => {
+  window.currentLang = window.currentLang === "pt" ? "en" : "pt";
+  localStorage.setItem("lang", window.currentLang);
+  applyLang();
 });
+applyLang();
 
 document.querySelectorAll("[data-node]").forEach((button) => {
   button.addEventListener("mouseenter", () => setNode(button));
@@ -182,32 +233,4 @@ if (techList) {
     });
     techList.appendChild(section);
   });
-}
-
-const repoGrid = document.querySelector("[data-repos]");
-if (repoGrid) {
-  fetch("https://api.github.com/users/enoGuarana/repos?sort=updated&per_page=12")
-    .then((response) => response.ok ? response.json() : Promise.reject(new Error("GitHub API error")))
-    .then((repos) => {
-      const selected = repos
-        .filter((repo) => !repo.fork && !/teste|test|hello/i.test(repo.name))
-        .slice(0, 6);
-      repoGrid.innerHTML = selected.length ? "" : "<p class='muted'>No public repositories found.</p>";
-      selected.forEach((repo) => {
-        const card = document.createElement("a");
-        card.className = "repo-card";
-        card.href = repo.html_url;
-        card.target = "_blank";
-        card.rel = "noreferrer";
-        card.innerHTML = `
-          <h3>${repo.name}</h3>
-          <p>${repo.description || "Public repository by João Enomoto."}</p>
-          <span class="repo-meta">${repo.language || "Code"} · ★ ${repo.stargazers_count} · Updated ${new Date(repo.updated_at).toLocaleDateString("en-US")}</span>
-        `;
-        repoGrid.appendChild(card);
-      });
-    })
-    .catch(() => {
-      repoGrid.innerHTML = "<p class='muted'>GitHub repositories could not be loaded right now. Visit github.com/enoGuarana.</p>";
-    });
 }

@@ -8,20 +8,26 @@
     <meta property="og:title" content="João Enomoto | Applied AI & Data Infrastructure" />
     <meta property="og:description" content="Portfolio of a software engineer building real AI, backend and data systems." />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://enoguarana.github.io/" />
+    <meta name="twitter:card" content="summary" />
     <title>João Enomoto | Applied AI & Data Infrastructure</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="progress" data-progress aria-hidden="true"></div>
+    <a class="skip" href="#top">Skip to content</a>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Home"><span class="brand-mark">JE</span><span>João Enomoto</span></a>
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle><span></span><span></span></button>
       <nav class="site-nav" data-nav>
-        <a href="#work" data-i18n="navWork">Projetos</a>
-        <a href="#systems" data-i18n="navSystems">Sistemas</a>
+        <a href="#projects" data-i18n="navProjects">Projetos</a>
+        <a href="#work" data-i18n="navWork">Cases</a>
         <a href="#experience" data-i18n="navExperience">Experiência</a>
         <a href="#stack" data-i18n="navStack">Stack</a>
+        <a href="#ask" data-i18n="navAsk">Pergunte</a>
         <a href="#writing" data-i18n="navWriting">Escrita</a>
+        <button class="icon-button kbd" type="button" aria-label="Command palette" data-palette-open>⌘K</button>
         <button class="icon-button" type="button" aria-label="Toggle theme" data-theme-toggle>◐</button>
         <button class="lang-toggle" type="button" data-lang-toggle>EN</button>
       </nav>
@@ -34,7 +40,7 @@
           <h1>João Enomoto</h1>
           <p class="lead" data-i18n="heroLead">Desenvolvo sistemas de IA aplicada, backend e infraestrutura de dados com foco em soluções confiáveis, escaláveis e auditáveis.</p>
           <div class="hero-actions" aria-label="Primary links">
-            <a class="button primary" href="#work" data-i18n="heroProjects">Ver projetos</a>
+            <a class="button primary" href="#projects" data-i18n="heroProjects">Ver projetos</a>
             <a class="button" href="https://github.com/enoGuarana" target="_blank" rel="noreferrer">GitHub</a>
             <a class="button" href="https://www.linkedin.com/in/joaoenomoto/" target="_blank" rel="noreferrer">LinkedIn</a>
             <a class="button" href="cv.html" data-i18n="heroCv">Download CV</a>
@@ -59,6 +65,23 @@
         <div><strong>Applied AI</strong><span>RAG, LLM apps, vector search, evaluation</span></div>
         <div><strong>Backend & Data</strong><span>Python, FastAPI, Java, PostgreSQL, Kafka</span></div>
         <div><strong>Reliable Systems</strong><span>Governance, auditability, sovereign infrastructure</span></div>
+      </section>
+
+      <section class="stats" aria-label="GitHub numbers">
+        <div class="stat" data-stat="repos"><b>0</b><span data-i18n="statRepos">public repositories</span></div>
+        <div class="stat" data-stat="featured"><b>0</b><span data-i18n="statFeatured">featured projects</span></div>
+        <div class="stat" data-stat="team"><b>0</b><span data-i18n="statTeam">team collaborations</span></div>
+        <div class="stat" data-stat="stars"><b>0</b><span data-i18n="statStars">GitHub stars</span></div>
+      </section>
+
+      <section class="section projects" id="projects">
+        <div class="section-heading"><p class="eyebrow" data-i18n="projKicker">Projects</p><h2 data-i18n="projTitle">Explore everything I have built.</h2><p class="muted" data-i18n="projLead">Filter by topic, search by technology and open any project for details.</p></div>
+        <div class="proj-tools">
+          <div class="chips" data-proj-filters role="group" aria-label="Filters"></div>
+          <input class="search" type="search" data-proj-search aria-label="Search projects" placeholder="Search…" />
+          <span class="muted small" data-proj-count></span>
+        </div>
+        <div class="proj-grid" data-proj-grid></div>
       </section>
 
       <section class="section build" id="systems">
@@ -151,16 +174,31 @@
         <div class="toolkit"><div class="tech-groups" data-tech-list></div><aside class="tech-readout"><span data-tech-title>RAG</span><p data-tech-copy>Used in: Sovereign AI, MLKD Research Platform, CIIA training.</p></aside></div>
       </section>
 
-      <section class="section terminal-section">
-        <div class="terminal">
-          <div class="terminal-bar"><span></span><span></span><span></span></div>
-          <div class="terminal-body" aria-live="polite">
-            <p><b>$ whoami</b><br />João Enomoto</p>
-            <p><b>$ skills --ai</b><br />RAG · LLMs · Vector Search · Applied AI</p>
-            <p><b>$ skills --backend</b><br />Python · FastAPI · Java · Spring Boot · PostgreSQL</p>
-            <p><b>$ experience --international</b><br />INESC-ID / Instituto Superior Técnico · Lisbon, Portugal</p>
+      <section class="section ask" id="ask">
+        <div class="section-heading"><p class="eyebrow" data-i18n="askKicker">Ask my portfolio</p><h2 data-i18n="askTitle">A real RAG, running in your browser.</h2><p class="muted" data-i18n="askLead">Your question is tokenised and scored against my projects.</p></div>
+        <div class="ask-box">
+          <form data-ask-form class="ask-form">
+            <input name="q" type="text" autocomplete="off" aria-label="Question" placeholder="Ex.: Do you have RAG experience? / Quais projetos usam Docker?" />
+            <button class="button primary" type="submit" data-i18n="askBtn">Ask</button>
+          </form>
+          <div class="chips examples">
+            <button class="chip" type="button" data-ask-example>RAG com FAISS ou pgvector</button>
+            <button class="chip" type="button" data-ask-example>projetos de impacto social</button>
+            <button class="chip" type="button" data-ask-example>Docker and CI/CD</button>
+            <button class="chip" type="button" data-ask-example>onde você trabalhou?</button>
           </div>
+          <div class="ask-out" data-ask-out aria-live="polite"></div>
         </div>
+      </section>
+
+      <section class="section terminal-section" id="terminal">
+        <div class="section-heading"><p class="eyebrow" data-i18n="termKicker">Terminal</p><h2 data-i18n="termTitle">Prefer the command line?</h2><p class="muted" data-i18n="termHint">Type help.</p></div>
+        <form class="terminal" data-term>
+          <div class="terminal-bar"><span></span><span></span><span></span></div>
+          <div class="terminal-body" data-term-out aria-live="polite"></div>
+          <label class="term-line"><b>$</b><input data-term-in type="text" autocomplete="off" spellcheck="false" aria-label="Terminal command" /></label>
+          <div class="term-shortcuts"><button type="button" data-term-cmd="help">help</button><button type="button" data-term-cmd="projects ai">projects ai</button><button type="button" data-term-cmd="skills">skills</button><button type="button" data-term-cmd="ask rag">ask rag</button></div>
+        </form>
       </section>
 
       <section class="section writing" id="writing">
@@ -172,22 +210,33 @@
         </div>
       </section>
 
-      <section class="section github" id="github">
-        <div class="section-heading row"><div><p class="eyebrow">Open Source & Code</p><h2>Repositories from GitHub.</h2></div><a class="button" href="https://github.com/enoGuarana" target="_blank" rel="noreferrer">github.com/enoGuarana</a></div>
-        <div class="repo-grid" data-repos><p class="muted">Loading public repositories...</p></div>
-      </section>
-
       <section class="contact" id="contact">
         <p class="eyebrow">Contact</p>
         <h2>Let's build something useful.</h2>
         <div class="contact-links">
           <a href="https://www.linkedin.com/in/joaoenomoto/" target="_blank" rel="noreferrer">LinkedIn</a>
           <a href="https://github.com/enoGuarana" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="cv.html">CV</a>
         </div>
       </section>
     </main>
 
     <footer class="site-footer"><span>© <span data-year></span> João Victor Rikio Enomoto</span><a href="#top">Back to top</a></footer>
+    <dialog class="proj-dialog" data-proj-dialog aria-label="Project details">
+      <button class="dialog-close" type="button" data-dialog-close>Close</button>
+      <div data-dialog-body></div>
+    </dialog>
+
+    <div class="palette" data-palette hidden>
+      <div class="palette-box" role="dialog" aria-label="Command palette">
+        <input data-palette-input type="text" autocomplete="off" spellcheck="false" aria-label="Search commands" placeholder="Search or jump to…" data-i18n-placeholder="palHint" />
+        <ul data-palette-list role="listbox"></ul>
+        <p class="muted small">↑↓ · Enter · Esc</p>
+      </div>
+    </div>
+
+    <script src="data.js"></script>
     <script src="script.js"></script>
+    <script src="interactive.js"></script>
   </body>
 </html>
