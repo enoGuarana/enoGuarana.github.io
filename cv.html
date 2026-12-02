@@ -11,7 +11,7 @@
       @page { size: A4; margin: 10mm 13mm; }
       * { box-sizing: border-box; }
       html { background: #e9eef6; }
-      body { margin: 0; color: #000; font: 9.3pt/1.24 "Times New Roman", Times, Georgia, serif; }
+      body { margin: 0; color: #000; font: 9.1pt/1.24 "Times New Roman", Times, Georgia, serif; }
       .bar { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; padding: 10px 14px; background: #0a2f6b; font: 600 13px/1 system-ui, "Segoe UI", sans-serif; }
       .bar a, .bar button { color: #fff; background: rgba(255, 255, 255, .12); border: 1px solid rgba(255, 255, 255, .35); border-radius: 8px; padding: 8px 13px; cursor: pointer; text-decoration: none; font: inherit; }
       .bar a:hover, .bar button:hover, .bar button[aria-pressed="true"] { background: #fff; color: #0a2f6b; }
@@ -23,7 +23,7 @@
       .contact { text-align: center; margin: 0 0 3pt; }
       .tagline { text-align: center; margin: 0 0 6pt; font-style: italic; }
       a { color: #000; text-decoration: none; }
-      h2 { font-size: 9.3pt; text-transform: uppercase; letter-spacing: .04em; border-bottom: 1px solid #000; margin: 6pt 0 3pt; padding-bottom: 1pt; break-after: avoid; }
+      h2 { font-size: 9.1pt; text-transform: uppercase; letter-spacing: .04em; border-bottom: 1px solid #000; margin: 6pt 0 3pt; padding-bottom: 1pt; break-after: avoid; }
       .row { display: flex; justify-content: space-between; gap: 12pt; }
       .row > :last-child { text-align: right; white-space: nowrap; }
       .org { font-weight: bold; }
@@ -59,72 +59,86 @@
         <p class="contact">Brasília, Brazil • <a href="https://www.linkedin.com/in/joaoenomoto/">linkedin.com/in/joaoenomoto</a> • <a href="https://github.com/enoGuarana">github.com/enoGuarana</a> • <a href="https://enoguarana.github.io">enoguarana.github.io</a></p>
         <p class="tagline">AI Engineer • Data Scientist • Forward Deployed Engineer</p>
 
+        <h2>Experience</h2>
+        <div class="item">
+          <div class="row"><span class="org">Mirante Tecnologia</span><span>Brasília, Brazil (Hybrid)</span></div>
+          <div class="row"><span class="title">Software Engineer</span><span>Oct 2026 – Present</span></div>
+          <ul><li>To modernize AI-enabled software in innovation projects, build and test solutions from prototype to production.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">CIIA – Centro Integrado de Inteligência Artificial</span><span>Brasília, Brazil (Remote)</span></div>
+          <div class="row"><span class="title">Artificial Intelligence Developer</span><span>Mar 2026 – Nov 2026</span></div>
+          <ul><li>To automate Federal District public services, shipped production-grade AI prototypes (PyTorch, TensorFlow, scikit-learn), cutting manual processing.</li><li>To speed safe AI adoption, turned policy requirements into compliance benchmarks and implementation guides; spoke in 4 public CIIA sessions.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">Ministério dos Transportes, Portos e Aviação Civil</span><span>Brasília, Brazil (Hybrid)</span></div>
+          <div class="row"><span class="title">Data Science Intern</span><span>Feb 2026 – Sep 2026</span></div>
+          <ul><li>To give staff secure semantic search over internal documents, helped build a sovereign RAG pipeline with vector-database ingestion in Python.</li><li>Built Python/SQL ETL for the National Transport Datalake (RNDT) and asynchronous Kafka messaging (EnvIA).</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">INESC-ID</span><span>Lisbon, Portugal (On-site)</span></div>
+          <div class="row"><span class="title">Summer Research Intern, MLKD group</span><span>Jul 2026</span></div>
+          <ul><li>Given 3 weeks to redesign the group's AI-augmented web platform, turned researchers' needs into features; all were integrated and rated "excellent in every respect" in the group leader's recommendation letter.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">Liia – Laboratório de Inovação em Inteligência Artificial</span><span>São Paulo, Brazil (Remote)</span></div>
+          <div class="row"><span class="title">Data Tech Lead</span><span>Sep 2025 – Jan 2026</span></div>
+          <ul><li>To deliver BBSIA on schedule, led the backend and mentored a student team through code reviews and sprints.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">Psychomeasure</span><span>Aveiro, Portugal (Remote)</span></div>
+          <div class="row"><span class="title">Software Developer (project-based)</span><span>Jun 2026</span></div>
+          <ul><li>For a digital-health startup, built graph-based features and interactive dashboards to improve data exploration.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">UnDTECH – Junior Enterprise</span><span>Brasília, Brazil</span></div>
+          <div class="row"><span class="title">Vice President</span><span>Aug 2024 – Sep 2025</span></div>
+          <ul><li>Coordinated 10+ developers with Scrum, accelerating delivery by 20% and cutting code review cycles by 30%.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">CNPq – Undergraduate Research Scholarship</span><span>Brasília, Brazil</span></div>
+          <div class="row"><span class="title">Research Scholar: "Propositional Logic as a Foundation for AI Knowledge"</span><span>Feb 2025 – Jan 2026</span></div>
+          <ul><li>Compared a propositional-logic agent (Z3) and a RAG agent (FAISS, LLM) over 20 episodes each; open benchmark.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">Save the Children and MerTerre Association</span><span>Barcelona, Spain and Marseille, France</span></div>
+          <div class="row"><span class="title">Pro Bono AI and Software Engineer</span><span>Nov 2025 – Dec 2025</span></div>
+          <ul><li>For 2 NGOs in 2 countries, built GenAI turning children's sketches into 3D animations and a geospatial dashboard.</li></ul>
+        </div>
+
+        <h2>Selected Projects</h2>
+        <div class="item">
+          <div class="row"><span class="org">Sovereign AI for Sensitive Documents</span><span>Case study</span></div>
+          <div class="row"><span class="title">RAG with local inference (Ollama, vector database)</span><span>2026</span></div>
+          <ul><li>To use LLMs on institutional documents without exposing data, designed local embeddings, auditable retrieval and controlled inference.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">AI-Enhanced Research Information Platform – MLKD / INESC-ID</span><span>Lisbon, Portugal</span></div>
+          <div class="row"><span class="title">Team project (Next.js, FastAPI, pgvector, LiteLLM)</span><span>Jul 2026</span></div>
+          <ul><li>To make research output explorable, built backend APIs, OpenAlex ingestion and hybrid semantic search in a 3-service platform.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">Hermes Project – NIAUnDF with CIIA-DF</span><span>Brasília, Brazil</span></div>
+          <div class="row"><span class="title">LangGraph and Infrastructure Lead (Python, LangGraph, Docker, GitHub Actions)</span><span>Sep 2026 – Present</span></div>
+          <ul><li>To measure agents before automating public-process analysis, lead the LangGraph track and infrastructure of a benchmark of 2 orchestrators (6 shared tools, 15 pilot tasks).</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">Brazilian AI Solutions Bank for Public Management (BBSIA)</span><span>Brazil</span></div>
+          <div class="row"><span class="title">Backend and semantic search lead (Liia)</span><span>Sep 2025 – Jan 2026</span></div>
+          <ul><li>To help public managers find AI solutions, led semantic search and backend, with IBICT interoperability.</li></ul>
+        </div>
+
         <h2>Education</h2>
         <div class="item">
           <div class="row"><span class="org">Universidade do Distrito Federal (UnDF)</span><span>Brasília, Brazil</span></div>
           <div class="row"><span class="title">Bachelor's degree in Software Engineering</span><span>2024 – 2028 (expected)</span></div>
         </div>
 
-        <h2>Experience</h2>
-        <div class="item">
-          <div class="row"><span class="org">Mirante Tecnologia</span><span>Brasília, Brazil (Hybrid)</span></div>
-          <div class="row"><span class="title">Software Engineer</span><span>Oct 2026 – Present</span></div>
-          <ul><li>Tasked with modernizing AI-enabled software across innovation projects, build and test solutions from prototype to implementation, delivering reliable and maintainable systems.</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">CIIA – Centro Integrado de Inteligência Artificial</span><span>Brasília, Brazil (Remote)</span></div>
-          <div class="row"><span class="title">Artificial Intelligence Developer</span><span>Mar 2026 – Nov 2026</span></div>
-          <ul><li>To automate public services for the Federal District government, shipped production-grade AI prototypes with PyTorch, TensorFlow and scikit-learn, reducing manual processing overhead.</li><li>To accelerate safe AI adoption, converted public-policy requirements into technical compliance benchmarks, authored implementation guides and took part in 4 public CIIA Talk and webinar sessions.</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">Ministério dos Transportes, Portos e Aviação Civil</span><span>Brasília, Brazil (Hybrid)</span></div>
-          <div class="row"><span class="title">Data Science Intern</span><span>Feb 2026 – Sep 2026</span></div>
-          <ul><li>To give staff secure semantic search over internal documents, helped build a sovereign RAG pipeline, implementing vector-database ingestion workflows in Python.</li><li>Across 2 further data initiatives, developed Python and SQL ETL scripts for the National Transport Datalake (RNDT) and asynchronous Apache Kafka messaging for reliable event dispatch (EnvIA).</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">INESC-ID</span><span>Lisbon, Portugal (On-site)</span></div>
-          <div class="row"><span class="title">Summer Research Intern, MLKD group</span><span>Jul 2026</span></div>
-          <ul><li>Given 3 weeks to redesign the research group's AI-augmented web platform, translated researchers' needs into implemented features; all were integrated and the result was rated "excellent in every respect" in the group leader's recommendation letter.</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">Liia – Laboratório de Inovação em Inteligência Artificial</span><span>São Paulo, Brazil (Remote)</span></div>
-          <div class="row"><span class="title">Data Tech Lead</span><span>Sep 2025 – Jan 2026</span></div>
-          <ul><li>Responsible for the backend of the Brazilian Bank of AI Solutions (BBSIA), led the architecture of its semantic search engine and mentored a student team through code reviews and sprints, meeting government interoperability standards (IBICT).</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">Psychomeasure</span><span>Aveiro, Portugal (Remote)</span></div>
-          <div class="row"><span class="title">Software Developer (project-based)</span><span>Jun 2026</span></div>
-          <ul><li>For a digital-health startup, evaluated architecture options and built graph-based features and interactive dashboards, improving data exploration and presentation.</li></ul>
-        </div>
-
-        <h2>Leadership and Research</h2>
-        <div class="item">
-          <div class="row"><span class="org">Hermes Project – NIAUnDF with CIIA-DF</span><span>Brasília, Brazil</span></div>
-          <div class="row"><span class="title">LangGraph and Infrastructure Lead</span><span>Sep 2026 – Present</span></div>
-          <ul><li>To measure agents before automating public-process analysis, lead the LangGraph track and infrastructure of a benchmark comparing 2 orchestrators over 6 shared tools and 15 pilot tasks, with continuous deployment.</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">UnDTECH – Junior Enterprise</span><span>Brasília, Brazil</span></div>
-          <div class="row"><span class="title">Vice President</span><span>Aug 2024 – Sep 2025</span></div>
-          <ul><li>Leading technical strategy, coordinated 10+ developers with Scrum and restructured workflows, accelerating delivery by 20% and reducing code review cycles by 30%.</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">CNPq – Undergraduate Research Scholarship</span><span>Brasília, Brazil</span></div>
-          <div class="row"><span class="title">Research Scholar: "Propositional Logic as a Foundation for AI Knowledge"</span><span>Feb 2025 – Jan 2026</span></div>
-          <ul><li>To study how formal logic structures knowledge in AI, built and compared a propositional-logic agent (Z3) and a RAG agent (FAISS, LLM) over 20 simulated episodes each, publishing an open benchmark.</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">Save the Children and MerTerre Association</span><span>Barcelona, Spain and Marseille, France</span></div>
-          <div class="row"><span class="title">Pro Bono AI and Software Engineer</span><span>Nov 2025 – Dec 2025</span></div>
-          <ul><li>For 2 NGOs in 2 countries, engineered a Generative AI tool that turns children's sketches into 3D-style animations and a geospatial dashboard prototype for environmental cleanup missions.</li></ul>
-        </div>
-
         <h2>Skills</h2>
         <div class="skills">
           <p><b>AI and Machine Learning:</b> RAG, LLM applications, agents (LangGraph), evaluation, FAISS, pgvector, scikit-learn, PyTorch</p>
           <p><b>Programming and Data:</b> Python, SQL, Java, Go, TypeScript; FastAPI, Flask, Spring Boot, PostgreSQL, Apache Kafka, ETL, Streamlit</p>
-          <p><b>Tools:</b> Docker, Git, GitHub Actions (CI/CD), Linux, Scrum</p>
-          <p><b>Languages:</b> Portuguese (native)</p>
+          <p><b>Tools and Languages:</b> Docker, Git, GitHub Actions (CI/CD), Linux, Scrum; Portuguese and English (professional)</p>
         </div>
       </div>
 
@@ -133,72 +147,86 @@
         <p class="contact">Brasília, DF • <a href="https://www.linkedin.com/in/joaoenomoto/">linkedin.com/in/joaoenomoto</a> • <a href="https://github.com/enoGuarana">github.com/enoGuarana</a> • <a href="https://enoguarana.github.io">enoguarana.github.io</a></p>
         <p class="tagline">AI Engineer • Data Scientist • Forward Deployed Engineer</p>
 
+        <h2>Experiência</h2>
+        <div class="item">
+          <div class="row"><span class="org">Mirante Tecnologia</span><span>Brasília, DF (Híbrido)</span></div>
+          <div class="row"><span class="title">Engenheiro de Software</span><span>out. 2026 – atual</span></div>
+          <ul><li>Para modernizar software com IA em projetos de inovação, construo e testo soluções da prototipação à produção.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">CIIA – Centro Integrado de Inteligência Artificial</span><span>Brasília, DF (Remoto)</span></div>
+          <div class="row"><span class="title">Desenvolvedor de Inteligência Artificial</span><span>mar. 2026 – nov. 2026</span></div>
+          <ul><li>Para automatizar serviços públicos do DF, entreguei protótipos de IA em nível de produção (PyTorch, TensorFlow, scikit-learn), reduzindo o processamento manual.</li><li>Para acelerar a adoção segura de IA, converti requisitos de política em critérios de conformidade e guias de implementação; falei em 4 sessões públicas do CIIA.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">Ministério dos Transportes, Portos e Aviação Civil</span><span>Brasília, DF (Híbrido)</span></div>
+          <div class="row"><span class="title">Estagiário de Ciência de Dados</span><span>fev. 2026 – set. 2026</span></div>
+          <ul><li>Para dar aos servidores busca semântica segura em documentos internos, apoiei a construção de um pipeline RAG soberano, implementando em Python a ingestão no banco vetorial.</li><li>Desenvolvi ETL em Python/SQL para o Datalake Nacional de Transportes (RNDT) e mensageria assíncrona com Kafka (EnvIA).</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">INESC-ID</span><span>Lisboa, Portugal (Presencial)</span></div>
+          <div class="row"><span class="title">Estagiário de Pesquisa de Verão, grupo MLKD</span><span>jul. 2026</span></div>
+          <ul><li>Em 3 semanas, reformulei a plataforma web com IA do grupo; todas as funcionalidades foram integradas e avaliadas como "em todos os aspetos, excelente" na carta de recomendação do líder do grupo.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">Liia – Laboratório de Inovação em Inteligência Artificial</span><span>São Paulo, SP (Remoto)</span></div>
+          <div class="row"><span class="title">Tech Lead de Dados</span><span>set. 2025 – jan. 2026</span></div>
+          <ul><li>Para entregar o BBSIA no prazo, liderei o backend e orientei uma equipe de estudantes em code reviews e sprints.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">Psychomeasure</span><span>Aveiro, Portugal (Remoto)</span></div>
+          <div class="row"><span class="title">Desenvolvedor de Software (por projeto)</span><span>jun. 2026</span></div>
+          <ul><li>Para uma startup de saúde digital, construí funcionalidades com grafos e dashboards interativos para explorar melhor os dados.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">UnDTECH – Empresa Júnior</span><span>Brasília, DF</span></div>
+          <div class="row"><span class="title">Vice-presidente</span><span>ago. 2024 – set. 2025</span></div>
+          <ul><li>Coordenei 10+ desenvolvedores com Scrum, acelerando entregas em 20% e reduzindo em 30% os ciclos de code review.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">CNPq – Bolsa de Iniciação Científica</span><span>Brasília, DF</span></div>
+          <div class="row"><span class="title">Bolsista: "Lógica Proposicional como Fundamento do Conhecimento em IA"</span><span>fev. 2025 – jan. 2026</span></div>
+          <ul><li>Comparei um agente de lógica proposicional (Z3) e um agente RAG (FAISS, LLM) em 20 episódios cada; benchmark aberto.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">Save the Children e Associação MerTerre</span><span>Barcelona, Espanha e Marselha, França</span></div>
+          <div class="row"><span class="title">Engenheiro de IA e de Software pro bono</span><span>nov. 2025 – dez. 2025</span></div>
+          <ul><li>Para 2 ONGs em 2 países, criei IA generativa que transforma desenhos infantis em animações 3D e um dashboard geoespacial.</li></ul>
+        </div>
+
+        <h2>Projetos Selecionados</h2>
+        <div class="item">
+          <div class="row"><span class="org">Sovereign AI para Documentos Sensíveis</span><span>Estudo de caso</span></div>
+          <div class="row"><span class="title">RAG com inferência local (Ollama, banco vetorial)</span><span>2026</span></div>
+          <ul><li>Para usar LLMs em documentos institucionais sem expor dados, projetei embeddings locais, recuperação auditável e inferência controlada.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">Plataforma de Informação de Pesquisa com IA – MLKD / INESC-ID</span><span>Lisboa, Portugal</span></div>
+          <div class="row"><span class="title">Projeto em equipe (Next.js, FastAPI, pgvector, LiteLLM)</span><span>jul. 2026</span></div>
+          <ul><li>Para tornar a produção científica explorável, construí APIs, ingestão OpenAlex e busca semântica híbrida em uma plataforma de 3 serviços.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">Projeto Hermes – NIAUnDF com CIIA-DF</span><span>Brasília, DF</span></div>
+          <div class="row"><span class="title">Gerente de LangGraph e Infraestrutura (Python, LangGraph, Docker, GitHub Actions)</span><span>set. 2026 – atual</span></div>
+          <ul><li>Para medir agentes antes de automatizar a análise de processos públicos, lidero o LangGraph e a infraestrutura de um benchmark de 2 orquestradores (6 ferramentas comuns, 15 tarefas piloto).</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><span class="org">Banco Brasileiro de Soluções de IA para a Gestão Pública (BBSIA)</span><span>Brasil</span></div>
+          <div class="row"><span class="title">Líder de backend e busca semântica (Liia)</span><span>set. 2025 – jan. 2026</span></div>
+          <ul><li>Para ajudar gestores a encontrar soluções de IA, liderei busca semântica e backend, com interoperabilidade IBICT.</li></ul>
+        </div>
+
         <h2>Formação</h2>
         <div class="item">
           <div class="row"><span class="org">Universidade do Distrito Federal (UnDF)</span><span>Brasília, DF</span></div>
           <div class="row"><span class="title">Bacharelado em Engenharia de Software</span><span>2024 – 2028 (previsão)</span></div>
         </div>
 
-        <h2>Experiência</h2>
-        <div class="item">
-          <div class="row"><span class="org">Mirante Tecnologia</span><span>Brasília, DF (Híbrido)</span></div>
-          <div class="row"><span class="title">Engenheiro de Software</span><span>out. 2026 – atual</span></div>
-          <ul><li>Responsável por modernizar software com IA em projetos de inovação, construo e testo soluções da prototipação à implementação, entregando sistemas confiáveis e fáceis de manter.</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">CIIA – Centro Integrado de Inteligência Artificial</span><span>Brasília, DF (Remoto)</span></div>
-          <div class="row"><span class="title">Desenvolvedor de Inteligência Artificial</span><span>mar. 2026 – nov. 2026</span></div>
-          <ul><li>Para automatizar serviços públicos do Governo do Distrito Federal, entreguei protótipos de IA em nível de produção com PyTorch, TensorFlow e scikit-learn, reduzindo o processamento manual.</li><li>Para acelerar a adoção segura de IA, converti requisitos de política pública em critérios técnicos de conformidade, escrevi guias de implementação e participei de 4 sessões públicas de CIIA Talk e webinário.</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">Ministério dos Transportes, Portos e Aviação Civil</span><span>Brasília, DF (Híbrido)</span></div>
-          <div class="row"><span class="title">Estagiário de Ciência de Dados</span><span>fev. 2026 – set. 2026</span></div>
-          <ul><li>Para dar aos servidores busca semântica segura em documentos internos, apoiei a construção de um pipeline RAG soberano, implementando em Python a ingestão no banco vetorial.</li><li>Em outras 2 iniciativas de dados, desenvolvi scripts de ETL em Python e SQL para o Datalake Nacional de Transportes (RNDT) e mensageria assíncrona com Apache Kafka para envio confiável de eventos (EnvIA).</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">INESC-ID</span><span>Lisboa, Portugal (Presencial)</span></div>
-          <div class="row"><span class="title">Estagiário de Pesquisa de Verão, grupo MLKD</span><span>jul. 2026</span></div>
-          <ul><li>Com 3 semanas para reformular a plataforma web com IA do grupo de pesquisa, traduzi as necessidades dos investigadores em funcionalidades implementadas; todas foram integradas e o resultado foi avaliado como "em todos os aspetos, excelente" na carta de recomendação do líder do grupo.</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">Liia – Laboratório de Inovação em Inteligência Artificial</span><span>São Paulo, SP (Remoto)</span></div>
-          <div class="row"><span class="title">Tech Lead de Dados</span><span>set. 2025 – jan. 2026</span></div>
-          <ul><li>Responsável pelo backend do Banco Brasileiro de Soluções de IA (BBSIA), liderei a arquitetura do motor de busca semântica e orientei uma equipe de estudantes em code reviews e sprints, atendendo aos padrões de interoperabilidade governamental (IBICT).</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">Psychomeasure</span><span>Aveiro, Portugal (Remoto)</span></div>
-          <div class="row"><span class="title">Desenvolvedor de Software (por projeto)</span><span>jun. 2026</span></div>
-          <ul><li>Para uma startup de saúde digital, avaliei opções de arquitetura e construí funcionalidades baseadas em grafos e dashboards interativos, melhorando a exploração e a apresentação dos dados.</li></ul>
-        </div>
-
-        <h2>Liderança e Pesquisa</h2>
-        <div class="item">
-          <div class="row"><span class="org">Projeto Hermes – NIAUnDF com CIIA-DF</span><span>Brasília, DF</span></div>
-          <div class="row"><span class="title">Gerente de LangGraph e Infraestrutura</span><span>set. 2026 – atual</span></div>
-          <ul><li>Para medir agentes antes de automatizar a análise de processos públicos, lidero a frente de LangGraph e a infraestrutura de um benchmark que compara 2 orquestradores com 6 ferramentas comuns e 15 tarefas piloto, com implantação contínua.</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">UnDTECH – Empresa Júnior</span><span>Brasília, DF</span></div>
-          <div class="row"><span class="title">Vice-presidente</span><span>ago. 2024 – set. 2025</span></div>
-          <ul><li>À frente da estratégia técnica, coordenei mais de 10 desenvolvedores com Scrum e reestruturei os fluxos de trabalho, acelerando as entregas em 20% e reduzindo em 30% os ciclos de code review.</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">CNPq – Bolsa de Iniciação Científica</span><span>Brasília, DF</span></div>
-          <div class="row"><span class="title">Bolsista: "Lógica Proposicional como Fundamento do Conhecimento em IA"</span><span>fev. 2025 – jan. 2026</span></div>
-          <ul><li>Para estudar como a lógica formal estrutura o conhecimento em IA, construí e comparei um agente de lógica proposicional (Z3) e um agente RAG (FAISS, LLM) em 20 episódios simulados cada, publicando um benchmark aberto.</li></ul>
-        </div>
-        <div class="item">
-          <div class="row"><span class="org">Save the Children e Associação MerTerre</span><span>Barcelona, Espanha e Marselha, França</span></div>
-          <div class="row"><span class="title">Engenheiro de IA e de Software pro bono</span><span>nov. 2025 – dez. 2025</span></div>
-          <ul><li>Para 2 ONGs em 2 países, desenvolvi uma ferramenta de IA generativa que transforma desenhos de crianças em animações em estilo 3D e um protótipo de dashboard geoespacial para missões de limpeza ambiental.</li></ul>
-        </div>
-
         <h2>Competências</h2>
         <div class="skills">
           <p><b>IA e Machine Learning:</b> RAG, aplicações com LLM, agentes (LangGraph), avaliação, FAISS, pgvector, scikit-learn, PyTorch</p>
           <p><b>Programação e Dados:</b> Python, SQL, Java, Go, TypeScript; FastAPI, Flask, Spring Boot, PostgreSQL, Apache Kafka, ETL, Streamlit</p>
-          <p><b>Ferramentas:</b> Docker, Git, GitHub Actions (CI/CD), Linux, Scrum</p>
-          <p><b>Idiomas:</b> Português (nativo)</p>
+          <p><b>Ferramentas e Idiomas:</b> Docker, Git, GitHub Actions (CI/CD), Linux, Scrum; português e inglês (profissional)</p>
         </div>
       </div>
     </main>
