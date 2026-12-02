@@ -773,7 +773,7 @@
     // background: a field of digits that flickers, rains and lights up near the cursor
     const cv = $("[data-hero-digits]");
     if (cv && cv.getContext && !reduceMotion) {
-      const ctx = cv.getContext("2d"), CELL = 22, DIG = "0123456789ABCDEF";
+      const ctx = cv.getContext("2d"), TOUCH = matchMedia("(pointer: coarse)").matches, CELL = TOUCH ? 28 : 22, STEP = TOUCH ? 100 : 55, DIG = "0123456789ABCDEF";
       let w = 0, hh = 0, cols = 0, rows = 0, cells = [], drops = [], raf = null, vis = true, last = 0; const mouse = { x: -999, y: -999 };
       const size = () => {
         const r = hero.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2);
@@ -784,7 +784,7 @@
       };
       const frame = (t) => {
         raf = vis && !document.hidden ? requestAnimationFrame(frame) : null;
-        if (t - last < 55) return; last = t;
+        if (t - last < STEP) return; last = t;
         ctx.clearRect(0, 0, w, hh); ctx.font = "500 13px 'IBM Plex Mono', ui-monospace, monospace"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
         drops.forEach((d) => { d.y += d.v; if (d.y > rows + 6) { d.y = -4; d.c = Math.floor(Math.random() * cols); } const r0 = Math.floor(d.y); if (r0 >= 0 && r0 < rows) { const c = cells[r0 * cols + d.c]; c.b = 1; c.ch = DIG[Math.floor(Math.random() * 16)]; } });
         for (let i = 0; i < 26; i++) { const c = cells[Math.floor(Math.random() * cells.length)]; c.ch = DIG[Math.floor(Math.random() * 16)]; }
