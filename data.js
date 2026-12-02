@@ -6,10 +6,10 @@ window.PROJECTS = [
     title: "Wumpus RAG Agent",
     repo: "enoGuarana/wumpus-rag-agent",
     tags: ["ai"],
-    stack: ["Python", "FAISS", "Flask", "LLM"],
+    stack: ["Python", "Z3", "FAISS", "LLM", "Flask"],
     role: "Author",
-    pt: "Iniciação científica que compara um agente RAG (LLM + índice FAISS) com um agente de lógica proposicional no Wumpus World.",
-    en: "Scientific-initiation project comparing a RAG agent (LLM + FAISS index) with a propositional-logic agent in the Wumpus World."
+    pt: "Iniciação científica que compara um agente RAG (LLM + índice FAISS) com um agente de lógica proposicional (solver Z3) no Wumpus World. Resultados preliminares.",
+    en: "Scientific-initiation project comparing a RAG agent (LLM + FAISS index) with a propositional-logic agent (Z3 solver) in the Wumpus World. Preliminary results."
   },
   {
     id: "pikachu",
@@ -89,10 +89,10 @@ window.PROJECTS = [
     title: "CanineVision AI",
     repo: "enoGuarana/CanineVision-AI",
     tags: ["ai", "social"],
-    stack: ["Python", "3D CNN", "Pose Estimation"],
-    role: "Author",
-    pt: "Ferramenta de apoio à decisão que avalia a aptidão de cães de serviço a partir de vídeos de treino. O modelo fornece dados; o instrutor decide.",
-    en: "Decision-support tool assessing service-dog aptitude from training videos. The model provides data; the instructor decides."
+    stack: ["Python", "OpenCV", "Video models (planned)"],
+    role: "Concept",
+    pt: "Proposta de projeto: apoio à decisão para avaliar a aptidão de cães de serviço a partir de vídeos de treino. Problema, arquitetura e roteiro documentados; o modelo ainda não foi treinado.",
+    en: "Project proposal: decision support for assessing service-dog aptitude from training videos. Problem, architecture and roadmap documented; the model has not been trained yet."
   },
   {
     id: "cargotrack",
@@ -140,11 +140,11 @@ window.PROJECTS = [
     id: "poc-tcu",
     title: "Code Auditor (TCU guidelines)",
     repo: "enoGuarana/poc_tcu",
-    tags: ["ai", "data"],
-    stack: ["Python", "Streamlit", "Static analysis"],
+    tags: ["backend", "data"],
+    stack: ["Python", "Streamlit", "Bandit", "Pylint"],
     role: "Author",
-    pt: "Auditor automático de código Python segundo diretrizes do TCU: tratamento de erros, logs, documentação e vulnerabilidades, com dashboard.",
-    en: "Automatic Python code auditor following TCU guidelines: error handling, logging, documentation and vulnerabilities, with a dashboard."
+    pt: "Prova de conceito de auditoria automática de código Python: integra Bandit, Pylint e Safety em um dashboard com histórico e exportação.",
+    en: "Proof of concept for automated Python code auditing: integrates Bandit, Pylint and Safety into a dashboard with history and export."
   },
   {
     id: "taiga",
