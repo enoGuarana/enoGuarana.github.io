@@ -1030,3 +1030,49 @@ mark { background: color-mix(in srgb, var(--warn) 35%, transparent); color: inhe
 }
 
 .section-heading > p.muted { margin: 12px 0 0; max-width: 68ch; }
+
+/* ===== Round 2: hero fx, Wumpus World ===== */
+.hero { position: relative; }
+.hero-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.hero > :not(.hero-canvas) { position: relative; z-index: 1; }
+.avatar { border-radius: 50%; border: 2px solid var(--accent); display: block; margin-bottom: 18px; object-fit: cover; box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 14%, transparent); }
+.hero h1 { margin-bottom: 18px; }
+.typed-line { font-size: clamp(1.1rem, 2.2vw, 1.5rem); color: var(--muted); margin: 0 0 18px; min-height: 1.6em; }
+.typed-line b { color: var(--accent); font-weight: 700; }
+.caret { display: inline-block; width: 2px; height: 1.1em; background: var(--accent); margin-left: 3px; vertical-align: text-bottom; animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.tech-readout .button { margin-top: 12px; }
+
+.w-shell { display: grid; grid-template-columns: minmax(260px, 420px) 1fr; gap: 24px; background: color-mix(in srgb, var(--panel) 92%, transparent); border: 1px solid var(--line); border-radius: 8px; padding: 22px; }
+.w-board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; aspect-ratio: 1; }
+.w-cell { background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; color: var(--muted); font: 700 0.95rem ui-monospace, Consolas, monospace; cursor: default; display: grid; place-items: center; padding: 0; transition: background .25s, border-color .25s, transform .15s; }
+.w-cell.visited { background: color-mix(in srgb, var(--accent-2) 14%, var(--panel)); font-size: 1.25rem; }
+.w-cell.safe { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); }
+.w-cell.risk { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 45%, var(--line)); }
+.w-cell.reach { cursor: pointer; }
+.w-cell.reach:hover { transform: scale(1.04); border-color: var(--accent); }
+.w-cell.agent { background: color-mix(in srgb, var(--accent) 22%, var(--panel)); border-color: var(--accent); font-size: 1.5rem; }
+.w-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.w-controls .button.active { outline: 2px solid var(--accent); }
+.w-right { display: grid; gap: 12px; align-content: start; min-width: 0; }
+.w-right .button { justify-self: start; }
+.w-status { margin: 0; font-weight: 700; }
+.w-status.good, .w-log .good { color: var(--accent); }
+.w-status.bad, .w-log .bad { color: var(--danger); }
+.w-log { background: var(--panel-2); border-radius: 8px; padding: 12px 14px; height: 250px; overflow: auto; font: 0.84rem/1.5 ui-monospace, Consolas, monospace; }
+.w-log p { margin: 0 0 4px; }
+.w-log .muted { color: var(--muted); }
+.w-log .infer { color: var(--accent-2); }
+@media (max-width: 980px) { .w-shell { grid-template-columns: 1fr; } .w-board { max-width: 420px; } }
+.w-board { grid-template-rows: repeat(4, 1fr); }
+[data-theme="light"] .chip.active { color: #fff; }
+@media (max-width: 980px) {
+  .system-hero { aspect-ratio: auto; min-height: 400px; width: 100%; min-width: 0; }
+  .hero > * { min-width: 0; }
+}
+@media (max-width: 560px) {
+  .stats { grid-template-columns: 1fr 1fr; padding-inline: 18px; }
+  .proj-tools .search { max-width: none; flex-basis: 100%; }
+  .w-shell, .ask-box { padding: 14px; }
+  .w-controls .button { flex: 1 1 auto; }
+}

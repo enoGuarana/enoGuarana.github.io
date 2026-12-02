@@ -54,7 +54,7 @@
       }), { threshold: 0.12 })
     : null;
   function reveal(root = document) {
-    $$(".section-heading, .case-card, .build-grid article, .timeline article, .writing-grid a, .proj-card, .stat, .ask-box, .terminal", root)
+    $$(".section-heading, .case-card, .build-grid article, .timeline article, .writing-grid a, .proj-card, .stat, .ask-box, .terminal, .w-shell", root)
       .forEach((n) => {
         if (n.classList.contains("reveal")) return;
         n.classList.add("reveal");
@@ -170,6 +170,12 @@
     reveal(grid);
   }
   search?.addEventListener("input", renderProjects);
+  window.__countProjects = (q) => PROJECTS.filter((p) => haystack(p).includes(q.toLowerCase())).length;
+  window.__searchProjects = (q) => {
+    activeFilter = "all"; if (search) search.value = q;
+    renderFilters(); renderProjects();
+    document.querySelector("#projects")?.scrollIntoView();
+  };
 
   /* ---------- project dialog ---------- */
   const dlg = $("[data-proj-dialog]");
@@ -370,7 +376,7 @@
   const palIn = $("[data-palette-input]");
   const palList = $("[data-palette-list]");
   let palItems = [], palSel = 0;
-  const sections = [["#top", "Home"], ["#systems", "Systems"], ["#work", "Case studies"], ["#projects", "Projects"], ["#experience", "Experience"], ["#stack", "Stack"], ["#ask", "Ask my portfolio"], ["#terminal", "Terminal"], ["#writing", "Writing"], ["#contact", "Contact"]];
+  const sections = [["#top", "Home"], ["#systems", "Systems"], ["#work", "Case studies"], ["#projects", "Projects"], ["#experience", "Experience"], ["#stack", "Stack"], ["#ask", "Ask my portfolio"], ["#wumpus", "Wumpus World (play)"], ["#terminal", "Terminal"], ["#writing", "Writing"], ["#contact", "Contact"]];
   function buildPalette() {
     return [
       ...sections.map(([h, l]) => ({ group: "Go to", label: l, run: () => { location.hash = h; } })),
