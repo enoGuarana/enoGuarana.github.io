@@ -4,7 +4,7 @@
    Tracked: page views, referrer (use ?ref=name on shared links), country, device. No cookies, no personal data.
    Respects the browser's Do Not Track setting. */
 (function () {
-  var GC_CODE = "";
+  var GC_CODE = "joaoenomoto";
   if (!GC_CODE || navigator.doNotTrack === "1" || /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) return;
 
   window.goatcounter = { no_onload: false, allow_local: false };
