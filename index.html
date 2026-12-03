@@ -9,10 +9,37 @@
     <meta property="og:title" content="João Enomoto | AI Engineer · Data Scientist · Forward Deployed Engineer" />
     <meta property="og:description" content="Interactive portfolio: ask it questions, play Wumpus World against a logic agent, explore the projects." />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="João Enomoto" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="João Enomoto, AI Engineer · Data Scientist · Forward Deployed Engineer. Non attendere il destino. Costruiscilo." />
     <meta property="og:url" content="https://enoguarana.github.io/" />
     <meta property="og:image" content="https://enoguarana.github.io/assets/og.png" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://enoguarana.github.io/assets/og.png" />
+    <meta name="author" content="João Victor Rikio Enomoto" />
     <link rel="canonical" href="https://enoguarana.github.io/" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "João Victor Rikio Enomoto",
+      "alternateName": "João Enomoto",
+      "url": "https://enoguarana.github.io/",
+      "jobTitle": "AI Engineer · Data Scientist · Forward Deployed Engineer",
+      "description": "AI and data systems from prototype to production: RAG, agents, data pipelines and backend.",
+      "email": "mailto:contato.joaoenomoto@gmail.com",
+      "address": { "@type": "PostalAddress", "addressLocality": "Brasília", "addressCountry": "BR" },
+      "nationality": [{ "@type": "Country", "name": "Brazil" }, { "@type": "Country", "name": "Italy" }],
+      "knowsLanguage": ["pt", "en"],
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidade do Distrito Federal (UnDF)" },
+      "worksFor": { "@type": "Organization", "name": "Mirante Tecnologia" },
+      "knowsAbout": ["Retrieval-Augmented Generation", "LLM agents", "LangGraph", "Machine learning", "Data engineering", "Apache Kafka", "PostgreSQL", "pgvector"],
+      "sameAs": ["https://www.linkedin.com/in/joaoenomoto/", "https://github.com/enoGuarana"]
+    }
+    </script>
     <title>João Enomoto | AI Engineer · Data Scientist · Forward Deployed Engineer</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -65,7 +92,8 @@
                 <a class="btn solid" href="#work" data-i18n="heroProjects">Ver projetos</a>
                 <a class="btn" href="https://github.com/enoGuarana" target="_blank" rel="noreferrer">GitHub</a>
                 <a class="btn" href="https://www.linkedin.com/in/joaoenomoto/" target="_blank" rel="noreferrer">LinkedIn</a>
-                <a class="btn" href="cv.html">CV</a>
+                <a class="btn" href="assets/joao-enomoto-curriculo-pt.pdf" download data-track="cv-pt" data-i18n="heroCvPt">CV PT ↓</a>
+                <a class="btn" href="assets/joao-enomoto-resume-en.pdf" download data-track="cv-en" data-i18n="heroCvEn">CV EN ↓</a>
               </div>
             </div>
             <figure class="hv" data-hero-video>
@@ -137,6 +165,11 @@
           <h2 data-i18n="workTitle">Projetos apresentados como decisões de engenharia.</h2>
         </div>
         <div class="bento" data-featured></div>
+
+        <div class="cases-wrap" id="cases">
+          <div class="index-head"><h3 data-i18n="casesTitle">Estudos de caso</h3><p class="hint" data-i18n="casesHint">Situação, tarefa, ação e resultado.</p></div>
+          <div class="cases" data-cases></div>
+        </div>
 
         <div class="index-head" id="projects">
           <h3 data-i18n="indexTitle">Índice completo</h3>
@@ -352,10 +385,10 @@
       </div>
     </div>
 
-    <script src="analytics.js"></script>
-    <script src="data.js"></script>
-    <script src="app.js"></script>
-    <script src="wumpus.js"></script>
-    <script src="graph.js"></script>
+    <script src="analytics.js" defer></script>
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+    <script src="wumpus.js" defer></script>
+    <script src="graph.js" defer></script>
   </body>
 </html>

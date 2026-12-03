@@ -41,7 +41,7 @@
       writeKicker: "Escrita & palestras", writeTitle: "Ideias técnicas explicadas com clareza.",
       articles: "Artigos", talks: "Palestras e ensino",
       talk1: "Previsão de Séries Temporais Epidemiológicas na Prática", talk3k: "Minicurso", talk3: "RAG na prática",
-      euBadge: "Cidadania italiana · direito de trabalho na UE", contactKicker: "Contato", contactTitle: "Vamos construir algo útil.",
+      casesTitle: "Estudos de caso", casesHint: "Situação, tarefa, ação e resultado.", heroCvPt: "CV PT ↓", heroCvEn: "CV EN ↓", euBadge: "Cidadania italiana · direito de trabalho na UE", contactKicker: "Contato", contactTitle: "Vamos construir algo útil.",
       footNote: "Feito à mão em HTML, CSS e JavaScript. Sem framework. Estatísticas anônimas de visita, sem cookies.", backTop: "Voltar ao topo ↑",
       palHint: "Buscar ou ir para… (Ctrl+K)",
       videosTitle: "Vídeos no canal do CIIA",
@@ -76,7 +76,7 @@
       writeKicker: "Writing & talks", writeTitle: "Technical ideas explained clearly.",
       articles: "Articles", talks: "Talks and teaching",
       talk1: "Epidemiological Time Series Forecasting in Practice", talk3k: "Mini-course", talk3: "RAG in practice",
-      euBadge: "Italian citizen · EU work authorization", contactKicker: "Contact", contactTitle: "Let's build something useful.",
+      casesTitle: "Case studies", casesHint: "Situation, task, action and result.", heroCvPt: "CV PT ↓", heroCvEn: "CV EN ↓", euBadge: "Italian citizen · EU work authorization", contactKicker: "Contact", contactTitle: "Let's build something useful.",
       footNote: "Hand-built with HTML, CSS and JavaScript. No framework. Anonymous visit stats, no cookies.", backTop: "Back to top ↑",
       palHint: "Search or jump to… (Ctrl+K)",
       videosTitle: "Videos on the CIIA channel",
@@ -885,6 +885,31 @@
       link.addEventListener("click", decode);
     }
   }
+
+
+  /* ---------- case studies (situation / task / action / result) ---------- */
+  const casesEl = $("[data-cases]");
+  const paintCases = () => {
+    if (!casesEl) return;
+    const L = { pt: ["Situação", "Tarefa", "Ação", "Resultado", "Ver projeto →"], en: ["Situation", "Task", "Action", "Result", "See project →"] }[lang()];
+    casesEl.textContent = "";
+    (window.CASES || []).forEach((c) => {
+      const card = el("article", "case"), head = el("header");
+      head.append(el("h4", null, c.title), el("small", null, tr(c.role)));
+      const dl = el("dl");
+      [["s", 0], ["t", 1], ["a", 2], ["r", 3]].forEach(([k, i]) => { dl.append(el("dt", null, L[i]), el("dd", null, tr(c[k]))); });
+      const foot = el("footer"), tags = el("div", "tags"); c.stack.forEach((t) => tags.append(el("span", "tag", t))); foot.append(tags);
+      if (c.project && PROJECTS.find((p) => p.id === c.project)) { const b = el("button", "link-btn", L[4]); b.type = "button"; b.addEventListener("click", () => openProject(c.project)); foot.append(b); }
+      card.append(head, dl, foot); casesEl.append(card);
+    });
+  };
+  paintCases(); addEventListener("langchange", paintCases);
+
+
+  /* keyboard access: horizontally scrollable regions must be focusable */
+  [["[data-recs]", "Recommendations"], ["[data-ideas]", "Ideas"], ["[data-videos]", "Videos"], [".graph-stage", "Connection graph"], ["[data-cases]", "Case studies"]].forEach(([sel, label]) => {
+    const n = $(sel); if (n) { n.tabIndex = 0; n.setAttribute("role", "region"); n.setAttribute("aria-label", label); }
+  });
 
   /* ---------- videos (click to load) ---------- */
   const vidsEl = $("[data-videos]");

@@ -378,3 +378,31 @@ window.VIDEOS = [
   { id: "9m8LYc1ZKa4", tag: "Webinário", title: "Como a IA Encontra Informações: Fundamentos de RAG e Embeddings" },
   { id: "Ge8bnZswxsk", tag: "CIIA Talk", title: "Desafio de desenvolver a IA que entrega resultado de impacto real para as organizações no Brasil" }
 ];
+
+/* Case studies: situation -> task -> action -> result. Only facts already documented in the projects and experience entries. */
+window.CASES = [
+  { id: "hermes", project: "hermes", title: "Hermes Benchmark · CIIA-DF", role: { pt: "Gerente de LangGraph e infraestrutura", en: "LangGraph & infrastructure lead" },
+    stack: ["LangGraph", "Python", "Docker", "GitHub Actions"],
+    s: { pt: "Analisar processos públicos extensos consome tempo, e testar IA nisso arrisca expor dados e não separar erro do modelo de erro do orquestrador.", en: "Analysing long public processes is slow, and testing AI on them risks exposing data and mixing model errors with orchestrator errors." },
+    t: { pt: "Comparar dois orquestradores de agentes (Hermes e LangGraph) de forma justa, com dado dentro de casa.", en: "Compare two agent orchestrators (Hermes and LangGraph) fairly, keeping data in-house." },
+    a: { pt: "Lidero a frente de LangGraph e a infraestrutura: seis ferramentas comuns por API, o mesmo modelo nos dois, correção cega e implantação contínua.", en: "I lead the LangGraph track and the infrastructure: six shared tools through an API, the same model for both, blind grading and continuous deployment." },
+    r: { pt: "Plataforma no ar com portal de resultados; 15 tarefas piloto, 9 exigindo a resposta \"não encontrei\"; pôster na 23ª SNCT.", en: "Platform live with a results portal; 15 pilot tasks, 9 requiring a \"not found\" answer; poster at the 23rd SNCT." } },
+  { id: "mlkd", project: "mlkd-portal", title: "AI-Enhanced Research Platform · MLKD / INESC-ID", role: { pt: "Estagiário de pesquisa, backend e IA", en: "Research intern, backend and AI" },
+    stack: ["FastAPI", "pgvector", "LiteLLM", "Next.js"],
+    s: { pt: "A produção científica do grupo estava espalhada, difícil de explorar e de manter editorialmente.", en: "The group's scientific output was scattered, hard to explore and hard to maintain editorially." },
+    t: { pt: "Reformular a plataforma web com IA do grupo de pesquisa em 3 semanas.", en: "Redesign the research group's AI-augmented web platform in 3 weeks." },
+    a: { pt: "Backend e APIs, ingestão OpenAlex, recuperação vetorial com pgvector e integração do serviço de IA à interface.", en: "Backend and APIs, OpenAlex ingestion, pgvector retrieval and integration of the AI service into the interface." },
+    r: { pt: "Todas as funcionalidades foram integradas; a carta de recomendação do líder do grupo avalia o trabalho como \"em todos os aspetos, excelente\".", en: "All features were integrated; the group leader's recommendation letter rates the work \"excellent in every respect\"." } },
+  { id: "bbsia", project: null, title: "Brazilian AI Solutions Bank · BBSIA", role: { pt: "Tech Lead de Dados (Liia)", en: "Data Tech Lead (Liia)" },
+    stack: ["Backend", "Busca semântica", "APIs", "IBICT"],
+    s: { pt: "Gestores públicos precisam encontrar soluções de IA já existentes em vez de reinventá-las.", en: "Public managers need to find existing AI solutions instead of reinventing them." },
+    t: { pt: "Entregar o backend e a busca semântica do banco seguindo padrões de interoperabilidade governamental.", en: "Deliver the bank's backend and semantic search following government interoperability standards." },
+    a: { pt: "Liderei a arquitetura do backend e do motor de busca, validei contratos de API (IBICT) e orientei uma equipe de estudantes em code reviews e sprints.", en: "I led the backend and search-engine architecture, validated API contracts (IBICT) and mentored a student team through code reviews and sprints." },
+    r: { pt: "Backend e busca semântica entregues dentro dos padrões de interoperabilidade exigidos.", en: "Backend and semantic search delivered within the required interoperability standards." } },
+  { id: "sovereign", project: "sovereign", title: "Sovereign AI for Sensitive Documents", role: { pt: "Estudo de caso", en: "Case study" },
+    stack: ["Local LLM", "RAG", "Ollama", "pgvector"],
+    s: { pt: "Aplicar LLMs em ambientes institucionais sem expor dados internos a APIs externas.", en: "Applying LLMs in institutional environments without exposing internal data to external APIs." },
+    t: { pt: "Desenhar um pipeline de RAG com controle total dos dados e rastreabilidade.", en: "Design a RAG pipeline with full data control and traceability." },
+    a: { pt: "Embeddings locais, banco vetorial, recuperação auditável e inferência controlada, com governança como requisito de arquitetura.", en: "Local embeddings, vector database, auditable retrieval and controlled inference, with governance as an architecture requirement." },
+    r: { pt: "Arquitetura sem dependência de API externa, com cada resposta ligada às fontes recuperadas (estudo de caso, não sistema em produção).", en: "Architecture with no external API dependency, every answer tied to the retrieved sources (case study, not a production system)." } }
+];
