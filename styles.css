@@ -703,3 +703,15 @@ body { overflow-x: clip; }
 .case .tags { display: flex; flex-wrap: wrap; gap: 6px; }
 @media (max-width: 960px) { .cases { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .case { padding: 18px; } .case dl { grid-template-columns: 1fr; gap: 2px; } .case dd { margin-bottom: 8px; } }
+
+/* ---------- motion layer (fx.js) ---------- */
+.card, .case, .rec, .idea, .video { position: relative; will-change: transform; }
+.card.fx-on, .case.fx-on, .rec.fx-on, .idea.fx-on, .video.fx-on { transition: transform .08s linear, border-color .25s, box-shadow .25s; }
+.card.fx-on::after, .case.fx-on::after, .rec.fx-on::after, .idea.fx-on::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%); }
+.hero-glow { will-change: transform; }
+.hero-actions .btn { transition: transform .18s ease-out, border-color .2s, background .2s, color .2s; }
+.wm .hl { background-size: 200% 100%; animation: wm-shine 6s ease-in-out infinite alternate; }
+@keyframes wm-shine { to { background-position: 100% 0; } }
+.status.eu { position: relative; }
+.status.eu::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); display: inline-block; margin-right: 8px; animation: eu-pulse 2.2s ease-out infinite; }
+@keyframes eu-pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 55%, transparent); } 100% { box-shadow: 0 0 0 10px transparent; } }

@@ -8,7 +8,7 @@ const ok = (c, msg) => { if (!c) { failures++; console.error("FAIL  " + msg); } 
 const read = (f) => readFileSync(f, "utf8");
 
 // 1. JavaScript syntax
-for (const f of ["app.js", "data.js", "graph.js", "wumpus.js", "analytics.js"]) {
+for (const f of ["app.js", "data.js", "graph.js", "wumpus.js", "analytics.js", "fx.js"]) {
   try { execFileSync(process.execPath, ["--check", f], { stdio: "pipe" }); ok(true, `${f} parses`); }
   catch (e) { ok(false, `${f} parses: ${e.stderr}`); }
 }
