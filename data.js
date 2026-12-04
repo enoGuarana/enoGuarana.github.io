@@ -10,12 +10,12 @@ window.PROJECTS = [
     tags: ["ai"],
     stack: ["Python", "Z3", "FAISS", "LLM", "Flask"],
     role: "Author",
-    pt: "Iniciação científica que compara um agente RAG (LLM + índice FAISS) com um agente de lógica proposicional (solver Z3) no Wumpus World. Resultados preliminares.",
-    en: "Scientific-initiation project comparing a RAG agent (LLM + FAISS index) with a propositional-logic agent (Z3 solver) in the Wumpus World. Preliminary results."
+    metric: { pt: "500 mapas por grade · 2.000 episódios pareados · lógico: 33,8% vs. reativo: 13,6% no 4×4", en: "500 maps per grid · 2,000 paired episodes · logic: 33.8% vs reactive: 13.6% on 4×4" },
+    pt: "Benchmark reproduzível de agentes em mapas parcialmente observáveis: o agente lógico venceu em 33,8% dos mundos 4×4 contra 13,6% do baseline reativo. Inclui replay, intervalos de confiança e arquivos por episódio; o RAG com LLM real segue sem medição.",
+    en: "Reproducible benchmark of agents in partially observable maps: the logic agent found gold in 33.8% of 4×4 worlds versus 13.6% for the reactive baseline. Includes replay, confidence intervals and per-episode artifacts; real-LLM RAG remains unmeasured."
   },
   {
     id: "pikachu",
-    featured: 4,
     art: "bars",
     title: "Pikachu: Linear Algebra vs CNN",
     repo: "enoGuarana/pikachu-algebra-linear",
@@ -69,7 +69,7 @@ window.PROJECTS = [
   },
   {
     id: "hermes",
-    featured: 5,
+    featured: 4,
     art: "network",
     title: "Hermes Benchmark (CIIA-DF)",
     repo: "CIIA-DF/benchmark-ciia-hermes",
@@ -86,7 +86,6 @@ window.PROJECTS = [
   },
   {
     id: "wellness",
-    featured: 6,
     art: "layers",
     title: "Corporate Wellness Platform",
     repo: null,
@@ -181,9 +180,10 @@ window.PROJECTS = [
     stack: ["Python", "Streamlit", "SQLite"],
     role: "Volunteer",
     preview: "assets/projects/merterre.png",
-    metric: { pt: "Kg removidos · ações concluídas · kg por hora", en: "Kg removed · completed cleanups · kg per hour" },
-    pt: "Planeje limpezas, registre o peso dos resíduos e acompanhe os pontos no mapa. Dados salvos localmente, com filtros e exportação.",
-    en: "Plan cleanups, record waste weight and explore locations on a map. Local storage, filters and exports."
+    featured: 5,
+    metric: { pt: "Kg em ações concluídas · ações planejadas · kg por hora", en: "Kg from completed cleanups · planned cleanups · kg per hour" },
+    pt: "Protótipo local para planejar limpezas, registrar pesagens concluídas e explorar locais no mapa. Separa planos de resíduos efetivamente removidos; valores são informados pelo operador.",
+    en: "Local prototype to plan cleanups, record completed weigh-ins and explore locations on a map. Separates planned work from waste actually removed; values are operator-reported."
   },
   {
     id: "espigoladors",
@@ -193,9 +193,10 @@ window.PROJECTS = [
     stack: ["Python", "Streamlit", "SQLite"],
     role: "Volunteer",
     preview: "assets/projects/espigoladors.png",
-    metric: { pt: "Kg recuperados · taxa de entrega · saldo a conferir", en: "Kg recovered · delivery rate · balance to check" },
-    pt: "Acompanhe o alimento da coleta à entrega. Registre quantidades, confira o saldo e exporte os resultados do período.",
-    en: "Track food from collection to delivery. Record quantities, check the balance and export results for the selected period."
+    featured: 6,
+    metric: { pt: "Kg recuperados · taxa entregue · saldo a conferir", en: "Kg recovered · delivered rate · balance to check" },
+    pt: "Protótipo local para acompanhar alimentos recuperados e entregues, sinalizar saldo a conferir e exportar períodos. Dados são informados pelo operador; não são resultados oficiais da organização.",
+    en: "Local prototype to track recovered and delivered food, flag balances for review and export date ranges. Operator-reported data; not official organizational results."
   },
   {
     id: "imagina",
@@ -205,9 +206,10 @@ window.PROJECTS = [
     stack: ["Python", "Streamlit", "SQLite"],
     role: "Volunteer",
     preview: "assets/projects/imagina.png",
-    metric: { pt: "Atividades · devoluções · tempo de facilitação", en: "Activities · returned creations · facilitation time" },
-    pt: "Organize oficinas e compare desenhos com os resultados enviados. Acompanhe cada atividade até a devolução. A geração automática por IA ainda não está integrada.",
-    en: "Organize workshops and compare drawings with uploaded results. Track each activity through delivery. Automatic AI generation is not integrated yet."
+    featured: 4,
+    metric: { pt: "Atividades registradas · taxa de devolução · tempo", en: "Activities logged · return rate · facilitation time" },
+    pt: "Protótipo local para organizar oficinas criativas com códigos anônimos, anexar desenho e resultado, corrigir registros e medir devoluções. A geração por IA não está integrada; dados de demonstração são fictícios.",
+    en: "Local prototype for running creative workshops with anonymous codes, storing original and returned artwork, correcting records and measuring returns. AI generation is not integrated; demo data is fictional."
   },
   {
     id: "poc-tcu",
